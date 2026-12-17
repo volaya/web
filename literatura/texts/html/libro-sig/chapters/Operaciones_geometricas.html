@@ -22,7 +22,7 @@
 <body lang="es">
 <div class="main">
 <div class="g960" id="chapter">
-<h1>
+<h1 id="Operaciones_geometricas">
      Operaciones geométricas con datos vectoriales
     </h1>
 <h2 id="Introducción">
@@ -30,9 +30,7 @@
     </h2>
 <p>
      El análisis de los datos ráster se basa fundamentalmente en el análisis de sus valores. Esto es debido a que las entidades geográficas asociadas a esos valores (las celdas) presentan una regularidad estructural propia del formato, de la cual no se puede derivar nueva información. Más aún, según vimos en el capítulo
-     <a href="Algebra_de_mapas.html#Algebra_de_mapas">
-      Algebra_de_mapas
-     </a>
+     <a href="Algebra_de_mapas.html#Algebra_de_mapas">21</a>
      , resulta necesario homogeneizar dicha estructura, lo cual centra la atención del análisis en los valores recogidos y no en las formas geométricas a las que dichos valores caracterizan.
     </p>
 <p>
@@ -68,7 +66,7 @@
      .
     </p>
 <p>
-     Como se muestra en la figura \ref{Fig:Zona_influencia_circular}, este análisis se puede realizar de dos formas distintas, según se considere la influencia ejercida por las distintas antenas o la recibida por el punto de análisis. En el caso a), se calculan las zonas de influencia correspondiente a cada una de las antenas, y posteriormente se comprueba si el punto analizado se encuentra en el interior de alguna de ellas. En el caso b), por el contrario, el planteamiento es opuesto. Tomando el punto donde nos encontramos, calculamos una zona de influencia alrededor de dicho punto, y después comprobamos si alguna de las antenas cae dentro de esta zona. En ambos casos, si esa comprobación tiene un resultado positivo nos encontramos en un punto de cobertura. Si el resultado es negativo, estamos fuera del alcance de las antenas.
+     Como se muestra en la figura <a href="#Fig:Zona_influencia_circular">16.1</a>, este análisis se puede realizar de dos formas distintas, según se considere la influencia ejercida por las distintas antenas o la recibida por el punto de análisis. En el caso a), se calculan las zonas de influencia correspondiente a cada una de las antenas, y posteriormente se comprueba si el punto analizado se encuentra en el interior de alguna de ellas. En el caso b), por el contrario, el planteamiento es opuesto. Tomando el punto donde nos encontramos, calculamos una zona de influencia alrededor de dicho punto, y después comprobamos si alguna de las antenas cae dentro de esta zona. En ambos casos, si esa comprobación tiene un resultado positivo nos encontramos en un punto de cobertura. Si el resultado es negativo, estamos fuera del alcance de las antenas.
     </p>
 <p>
      El hecho de poder plantear este análisis de dos formas distintas es debido a que, según lo visto en
@@ -76,25 +74,23 @@
       Calculos_espaciales_basicos
      </a>
      , en un espacio métrico se tiene que, para dos puntos A y B, la distancia entre A y B ($d_{AB}$) es igual a la distancia entre B y A ($d_{BA}$). Pueden calcularse zonas de influencia basadas en otro tipo de medidas que no cumplen la anterior propiedad, aunque las operaciones correspondientes se llevan a cabo sobre capas en formato ráster, y las estudiaremos en el capítulo
-     <a href="Costes.html#Costes">
-      Costes
-     </a>
+     <a href="Costes.html#Costes">17</a>
      .
     </p>
 <p>
 <figure>
 <img alt="Zona_influencia_circular" src="../img/Zona_influencia_circular.png" width="90.0%"/>
-<figcaption>
+<figcaption>Figura 16.1: 
        Zona de influencia a partir de puntos. La influencia puede analizarse a partir de los puntos que la ejercen (a) o los que la reciben (b)
       </figcaption>
-      $$\label{Fig:Zona_influencia_circular}$$
+      <a id="Fig:Zona_influencia_circular"></a>
      </figure>
 </p>
 <p>
      Calcular una zona de influencia de un punto es un procedimiento sumamente sencillo, ya que esta zona es simplemente un circulo centrado en el punto y con radio la distancia máxima de influencia. En el caso de considerar líneas en lugar de puntos, la operación es conceptualmente similar, aunque el algoritmo subyacente es notablemente más complejo. No obstante, la interpretación es idéntica.
     </p>
 <p>
-     En la figura \ref{Fig:Zona_influencia_lineas} podemos ver cómo el trazado de un cauce se transforma en un área que engloba todos aquellos puntos que se sitúan a una distancia del cauce menor que el umbral establecido.
+     En la figura <a href="#Fig:Zona_influencia_lineas">16.3</a> podemos ver cómo el trazado de un cauce se transforma en un área que engloba todos aquellos puntos que se sitúan a una distancia del cauce menor que el umbral establecido.
     </p>
 <p>
      Podemos utilizar este tipo de zonas de influencia para, por ejemplo, estudiar qué industrias pueden afectar la calidad de las aguas de un río. Teniendo el trazado de este río y el emplazamiento de las industrias, podemos hacer una zona de influencia del cauce para una distancia máxima de influencia y ver cuáles de estas últimas se sitúan dentro de ella.
@@ -105,14 +101,14 @@
 <p>
 <figure>
 <img alt="Zona_influencia_poligonos" src="../img/Zona_influencia_poligonos.png" width="70.0%"/>
-<figcaption>
+<figcaption>Figura 16.2: 
        Zona de influencia a partir de polígonos. a) Hacia el exterior,b) hacia el interior.
       </figcaption>
-      $$\label{Fig:Zona_influencia_poligonos}$$
+      <a id="Fig:Zona_influencia_poligonos"></a>
      </figure>
 </p>
 <p>
-     En el caso de polígonos, y puesto que ya conforman regiones, las zonas de influencia pueden establecerse no solo hacia el exterior, sino también hacia el interior de la geometría (Figura \ref{Fig:Zona_influencia_poligonos}). En el caso de extender el área del polígono, la interpretación es la misma que en los ejemplos anteriores. Por ejemplo, para un polígono que delimita el perímetro de un núcleo urbano, su zona de influencia puede indicar la extensión de territorio al que los habitantes de ese núcleo podrían desplazarse en busca de algún servicio, o bien la de la región de procedencia de quienes pueden acudir a la ciudad en busca del mismo. Una zona de influencia hacia el interior, sin embargo, nos indicaría, por ejemplo, qué habitantes no es probable que salgan del núcleo urbano en busca de un servicio dado, ya que este desplazamiento es demasiado costoso.
+     En el caso de polígonos, y puesto que ya conforman regiones, las zonas de influencia pueden establecerse no solo hacia el exterior, sino también hacia el interior de la geometría (Figura <a href="#Fig:Zona_influencia_poligonos">16.2</a>). En el caso de extender el área del polígono, la interpretación es la misma que en los ejemplos anteriores. Por ejemplo, para un polígono que delimita el perímetro de un núcleo urbano, su zona de influencia puede indicar la extensión de territorio al que los habitantes de ese núcleo podrían desplazarse en busca de algún servicio, o bien la de la región de procedencia de quienes pueden acudir a la ciudad en busca del mismo. Una zona de influencia hacia el interior, sin embargo, nos indicaría, por ejemplo, qué habitantes no es probable que salgan del núcleo urbano en busca de un servicio dado, ya que este desplazamiento es demasiado costoso.
     </p>
 <p>
      Otro uso habitual de este tipo de zonas de influencia la encontramos en la gestión de costas. Si consideramos una zona de protección costera de una distancia dada, el polígono de influencia calculado hacia el interior con esa distancia representa las zonas a más de dicha distancia de la costa. Por tanto, representa a aquellas zonas fuera de la zona de protección, que serán aquellas sobre las que puedan establecerse actividades tales como la edificación o la implantación de infraestructuras.
@@ -120,10 +116,10 @@
 <p>
 <figure>
 <img alt="Zona_influencia_lineas" src="../img/Zona_influencia_lineas.png" width="60.0%"/>
-<figcaption>
+<figcaption>Figura 16.3: 
        Zona de influencia a partir de elementos lineales (cauces).
       </figcaption>
-      $$\label{Fig:Zona_influencia_lineas}$$
+      <a id="Fig:Zona_influencia_lineas"></a>
      </figure>
 </p>
 <p>
@@ -145,19 +141,19 @@
      Tanto el caudal del cauce como la potencia de la antena son atributos de la entidad que estarán en su correspondiente tabla de atributos. Utilizando estos, pueden crearse capas de influencia variables que tengan en cuenta las características puntuales de cada elemento geográfico. Es decir, se toma en cada caso la dimensión del área de influencia de la tabla de atributos, en lugar de ser un valor fijo.
     </p>
 <p>
-     La figura \ref{Fig:Zona_influencia_variable} muestra el aspecto de una zona de influencia calculada a partir de una red de drenaje, cuya dimensión se establece en función del orden jerárquico de cada tramo.
+     La figura <a href="#Fig:Zona_influencia_variable">16.4</a> muestra el aspecto de una zona de influencia calculada a partir de una red de drenaje, cuya dimensión se establece en función del orden jerárquico de cada tramo.
     </p>
 <p>
 <figure>
 <img alt="Zona_influencia_variable" src="../img/Zona_influencia_variable.png" width="60.0%"/>
-<figcaption>
+<figcaption>Figura 16.4: 
       Zonas de influencia variable establecidas en función de los ordenes de los cauces.
      </figcaption>
-     $$\label{Fig:Zona_influencia_variable}$$
+     <a id="Fig:Zona_influencia_variable"></a>
      </figure>
 </p>
 <p>
-     Otra de las modificaciones que se pueden plantear a la creación de zonas de influencia es la simplificación de estas cuando existen solapes. En el resultado del caso a) la figura \ref{Fig:Zona_influencia_circular} puede verse cómo las distintas zonas de influencia se solapan en algunos puntos. No obstante la zona global que se ve afectada por la presencia de los puntos (antenas según suponíamos para el ejemplo), puede recogerse de igual modo con un único polígono, ya que, puesto que existe contacto entre las zonas, puede simplemente considerarse el contorno del conjunto.
+     Otra de las modificaciones que se pueden plantear a la creación de zonas de influencia es la simplificación de estas cuando existen solapes. En el resultado del caso a) la figura <a href="#Fig:Zona_influencia_circular">16.1</a> puede verse cómo las distintas zonas de influencia se solapan en algunos puntos. No obstante la zona global que se ve afectada por la presencia de los puntos (antenas según suponíamos para el ejemplo), puede recogerse de igual modo con un único polígono, ya que, puesto que existe contacto entre las zonas, puede simplemente considerarse el contorno del conjunto.
     </p>
 <p>
      En general, todas las entidades geográficas se prestan a la creación de zonas de influencia sin ninguna consideración especial. No obstante, en el caso de curvas o polígonos muy convolucionados, pueden en ocasiones darse formas incoherentes.
@@ -213,15 +209,15 @@
      en inglés y es habitual verla así citada o implementada en los SIG.
     </p>
 <p>
-     En la figura \ref{Fig:Recorte_vectorial} podemos ver cómo la capa de entrada con polígonos, líneas y puntos se restringe a una extensión menor manteniendo dentro de dicha zona la misma información original. Se considera en este ejemplo un único polígono de recorte, pero pueden ser varios, e incluso polígonos con huecos interiores, sin que exista diferencia alguna en la operación.
+     En la figura <a href="#Fig:Recorte_vectorial">16.5</a> podemos ver cómo la capa de entrada con polígonos, líneas y puntos se restringe a una extensión menor manteniendo dentro de dicha zona la misma información original. Se considera en este ejemplo un único polígono de recorte, pero pueden ser varios, e incluso polígonos con huecos interiores, sin que exista diferencia alguna en la operación.
     </p>
 <p>
 <figure>
 <img alt="Recorte_vectorial" src="../img/Recorte_vectorial.png" width="100%"/>
-<figcaption>
+<figcaption>Figura 16.5: 
        Recorte vectorial de un conjunto de capas de puntos, líneas y polígonos, con una capa de polígonos.
       </figcaption>
-      $$\label{Fig:Recorte_vectorial}$$
+      <a id="Fig:Recorte_vectorial"></a>
      </figure>
 </p>
 <p>
@@ -278,15 +274,15 @@
      A diferencia del recorte, la información empleada para crear la tabla resultante no proviene únicamente de una capa (la capa recortada), sino de ambas capas de origen. Por ello, se producen modificaciones en las geometrías, que se dividen (se «trocean») según sea la intersección con las geometrías de la otra capa, y también en las tablas de atributos. Los atributos de cada una de las nuevas entidades son todos los asociados a las entidades que han dado lugar a dicha entidad intersección. Puesto que solo se mantienen en la capa resultante las entidades donde exista coincidencia, siempre habrá información en ellas sobre ambas capas. Es decir, la tabla de atributos resultante tiene tantos campos como el conjunto de las dos capas de partida.
     </p>
 <p>
-     Puede verse un sencillo ejemplo en la figura \ref{Fig:Interseccion_vectorial}.
+     Puede verse un sencillo ejemplo en la figura <a href="#Fig:Interseccion_vectorial">16.6</a>.
     </p>
 <p>
 <figure>
 <img alt="Interseccion_vectorial" src="../img/Interseccion_vectorial.png" width="100%"/>
-<figcaption>
+<figcaption>Figura 16.6: 
        Interseccion entre dos capas de polígonos, mostrando las geometrías y la tabla de atributos resultante.
       </figcaption>
-      $$\label{Fig:Interseccion_vectorial}$$
+      <a id="Fig:Interseccion_vectorial"></a>
      </figure>
 </p>
 <p>
@@ -321,15 +317,15 @@
      La tabla de atributos correspondiente es igual a la de la intersección, con tantos campos como el conjunto de las dos capas de partida. En esta ocasión, no obstante, y por existir polígonos resultantes que no aparecerían en la intersección (zonas donde solo uno de los fenómenos representados se produce), aparecerán campos sin información, ya que no existen información suficiente para asignarse en esos casos.
     </p>
 <p>
-     La figura \ref{Fig:Union_vectorial} muestra un ejemplo de unión de capas vectoriales.
+     La figura <a href="#Fig:Union_vectorial">16.7</a> muestra un ejemplo de unión de capas vectoriales.
     </p>
 <p>
 <figure>
 <img alt="Union_vectorial" src="../img/Union_vectorial.png" width="100%"/>
-<figcaption>
+<figcaption>Figura 16.7: 
        Unión de dos capas de polígonos, mostrando las geometrías y la tabla de atributos resultante.
       </figcaption>
-      $$\label{Fig:Union_vectorial}$$
+      <a id="Fig:Union_vectorial"></a>
      </figure>
 </p>
 <h3 id="Polígonos espúreos">
@@ -368,15 +364,15 @@
      </li>
 </ul>
 <p>
-     La figura \ref{Fig:Poligonos_espureos} muestra un ejemplo de la aparición de este tipo de polígonos.
+     La figura <a href="#Fig:Poligonos_espureos">16.8</a> muestra un ejemplo de la aparición de este tipo de polígonos.
     </p>
 <p>
 <figure>
 <img alt="Poligonos_espureos" src="../img/Poligonos_espureos.png" width="65.0%"/>
-<figcaption>
+<figcaption>Figura 16.8: 
        Aparición de polígonos espúreos de pequeño tamaño tras el solape entre capas con discrepancias.
       </figcaption>
-      $$\label{Fig:Poligonos_espureos}$$
+      <a id="Fig:Poligonos_espureos"></a>
      </figure>
 </p>
 <h2 id="Juntar capas">
@@ -398,15 +394,15 @@
      La tabla de la capa resultante contiene tantos elementos como existan en el conjunto de capas de partida. Si estas contienen respectivamente $n$ y $m$ elementos, la capa resultante tendrá $n + m$ entidades. Para cada elemento se recogen tantos campos como campos diferentes aparezcan entre las dos tablas. Las entidades de una de las capas, si no tienen valores para los campos provenientes de la otra —por no aparecer este campo en ambas— no tendrán valor alguno. Algunos SIG dan la opción de seleccionar qué capa es la capa principal, cuyos campos se emplearan para la capa definitiva. La información de las otras capas que se recoja en campos no existentes en dicha capa principal se perderá en la capa resultante. Con independencia de la implementación, el concepto es similar en todos los casos.
     </p>
 <p>
-     Para comprender mejor esta operación, puede verse un ejemplo en la figura \ref{Fig:Ejemplo_juntar_capas}.
+     Para comprender mejor esta operación, puede verse un ejemplo en la figura <a href="#Fig:Ejemplo_juntar_capas">16.9</a>.
     </p>
 <p>
 <figure>
 <img alt="Juntar_capas" src="../img/Juntar_capas.png" width="100%"/>
-<figcaption>
+<figcaption>Figura 16.9: 
        Ejemplo de las tablas y entidades resultantes tras juntar dos capas.
       </figcaption>
-      $$\label{Fig:Ejemplo_juntar_capas}$$
+      <a id="Fig:Ejemplo_juntar_capas"></a>
      </figure>
 </p>
 <p>
@@ -426,9 +422,7 @@
     </p>
 <p>
      Si la paleta de colores no es de tipo absoluta y no utiliza una tabla de asignación, sino que adapta una rampa de colores entre los valores mínimos y máximos del campo utilizado para asignar los colores, es absolutamente necesario unir las capas que queramos para conseguir un resultado coherente. De otro modo, la misma rampa de colores no representará lo mismo en cada capa, ya que los máximos y mínimos entre los que se adapta serán distintos para cada parte (cada capa), y en el caso más habitual distintos asimismo de los correspondientes al total de los datos de la zona de estudio. Veremos un ejemplo de esto en el capítulo
-     <a href="SIGs_escritorio.html#SIGs_escritorio">
-      SIGs_escritorio
-     </a>
+     <a href="SIGs_escritorio.html#SIGs_escritorio">23</a>
      .
     </p>
 <p>
@@ -457,15 +451,15 @@
      No obstante, pueden disolverse las entidades según distintos grupos, tantos como valores distintos de un atributo existan en la capa. Un ejemplo muy representativo en este sentido es obtener a partir de una capa con provincias una nueva con polígonos que representen comunidades autónomas. Es decir, agrupar un tipo de división en otra a una escala mayor. Para ello, por supuesto, debe existir información sobre a qué comunidad autónoma pertenece cada provincia, para poder aplicar la condición que permita seleccionar los polígonos a disolver.
     </p>
 <p>
-     En la figura \ref{Fig:Disolver} se muestra un ejemplo de lo anterior.
+     En la figura <a href="#Fig:Disolver">16.10</a> se muestra un ejemplo de lo anterior.
     </p>
 <p>
 <figure>
 <img alt="Disolver" src="../img/Disolver.png" width="100%"/>
-<figcaption>
+<figcaption>Figura 16.10: 
        Obtención de una capa de comunidades autónomas a partir de una de provincias mediante un proceso de disolución. En la capa original se han representado los polígonos en función de la comunidad a la que pertenecen. Aunque aparecen con el mismo color, son polígonos independientes.
       </figcaption>
-      $$\label{Fig:Disolver}$$
+      <a id="Fig:Disolver"></a>
      </figure>
 </p>
 <p>
@@ -514,14 +508,14 @@
 <p>
 <figure>
 <img alt="Convex_hull" src="../img/Convex_hull.png" width="70.0%"/>
-<figcaption>
+<figcaption>Figura 16.11: 
        Contorno convexo mínimo.
       </figcaption>
-      $$\label{Fig:Convex_hull}$$
+      <a id="Fig:Convex_hull"></a>
      </figure>
 </p>
 <p>
-     Resulta fácil visualizar el concepto de esta envolvente si suponemos que rodeamos los puntos con una banda elástica. La forma que define dicha banda es la envolvente mínima convexa. Como puede verse en la figura \ref{Fig:Convex_hull}, es sencillo trazar este polígono visualmente a partir de los puntos, pero su cálculo numérico es sumamente más complejo de implementar de lo que en apariencia puede pensarse. Los detalles acerca de algoritmos para el cálculo de esta envolvente pueden encontrarse, por ejemplo, en[
+     Resulta fácil visualizar el concepto de esta envolvente si suponemos que rodeamos los puntos con una banda elástica. La forma que define dicha banda es la envolvente mínima convexa. Como puede verse en la figura <a href="#Fig:Convex_hull">16.11</a>, es sencillo trazar este polígono visualmente a partir de los puntos, pero su cálculo numérico es sumamente más complejo de implementar de lo que en apariencia puede pensarse. Los detalles acerca de algoritmos para el cálculo de esta envolvente pueden encontrarse, por ejemplo, en[
      <a href="../bib.htm#Rourke1998Cambridge">
       Rourke1998Cambridge
      </a>
@@ -529,9 +523,7 @@
     </p>
 <p>
      La envolvente convexa delimita el área dentro de la cual se puede inferir el comportamiento de una variable a partir de una serie de muestras. Por ejemplo, en el caso de interpolar un conjunto de valores tal y como vimos en el capítulo
-     <a href="Creacion_capas_raster.html#Creacion_capas_raster">
-      Creacion_capas_raster
-     </a>
+     <a href="Creacion_capas_raster.html#Creacion_capas_raster">14</a>
      , los valores estimados dentro de la envolvente convexa mínima son producto de una interpolación, mientras que estimar valores fuera de dicha envolvente constituye en realidad un proceso de extrapolación.
     </p>
 <p>
@@ -640,18 +632,16 @@
     </p>
 <p>
      Algo similar sucede cuando las operaciones de vectorización se realizan de forma automática, tales como las que vimos en en capítulo
-     <a href="Creacion_capas_vectoriales.html#Creacion_capas_vectoriales">
-      Creacion_capas_vectoriales
-     </a>
-     . El suavizado de las líneas mejora en tal caso la calidad de estas, no solo en su aspecto estético, sino también en su similitud con el objeto modelizado, ya que se trata de formas más naturales(Figura \ref{Fig:Suavizar_digitalizado}).
+     <a href="Creacion_capas_vectoriales.html#Creacion_capas_vectoriales">15</a>
+     . El suavizado de las líneas mejora en tal caso la calidad de estas, no solo en su aspecto estético, sino también en su similitud con el objeto modelizado, ya que se trata de formas más naturales(Figura <a href="#Fig:Suavizar_digitalizado">16.12</a>).
     </p>
 <p>
 <figure>
 <img alt="Suavizar_digitalizado" src="../img/Suavizar_digitalizado.png" width="50.0%"/>
-<figcaption>
+<figcaption>Figura 16.12: 
        Suavizado de una línea procedente de vectorización a partir de una capa ráster. En negro, línea original con esquinas angulosas. En rojo, línea suavizada.
       </figcaption>
-      $$\label{Fig:Suavizar_digitalizado}$$
+      <a id="Fig:Suavizar_digitalizado"></a>
      </figure>
 </p>
 <h3 id="Métodos">
@@ -661,14 +651,14 @@
      Los algoritmos para la generalización de líneas son muy diversos y tienen cada uno sus propias características de precisión y rendimiento. La forma más simple de generalización consiste sencillamente en eliminar puntos sin considerar la relevancia de estos dentro de la línea. Esta eliminación puede realizarse de forma sistemática (eliminar un punto de cada $n$), o bien aleatoria. La magnitud del proceso de generalización se mide por el número total de puntos eliminados.
     </p>
 <p>
-     No obstante, no todos los puntos de un línea tienen la misma importancia y aportan la misma cantidad de información. Algunos puntos pueden resultar redundantes, mientras que otros pueden ser cruciales para la forma del trazado. Como puede verse en la figura \ref{Fig:Simplificacion_importancia_ptos}, eliminar algunos puntos puede no tener apenas efectos sobre la línea original o bien resultar en una variación drástica de su forma. Un mismo número de puntos eliminados puede dar lugar a líneas muy similares o muy distintas a la original, según sea el caso, por lo que esta medida de la simplificación no es una medida de cuan fidedigna es la línea resultante.
+     No obstante, no todos los puntos de un línea tienen la misma importancia y aportan la misma cantidad de información. Algunos puntos pueden resultar redundantes, mientras que otros pueden ser cruciales para la forma del trazado. Como puede verse en la figura <a href="#Fig:Simplificacion_importancia_ptos">16.13</a>, eliminar algunos puntos puede no tener apenas efectos sobre la línea original o bien resultar en una variación drástica de su forma. Un mismo número de puntos eliminados puede dar lugar a líneas muy similares o muy distintas a la original, según sea el caso, por lo que esta medida de la simplificación no es una medida de cuan fidedigna es la línea resultante.
     </p>
 <p>
 <img alt="Simplificacion_importancia_ptos" src="../img/Simplificacion_importancia_ptos.png" width="60%"/>
-<figcaption>
+<figcaption>Figura 16.13: 
       La eliminación de puntos de la línea original (a) puede dar lugar a líneas muy similares (b) o muy distintas (c), ya que no todos los puntos tienen la misma importancia.
      </figcaption>
-     $$\label{Fig:Simplificacion_importancia_ptos}$$
+     <a id="Fig:Simplificacion_importancia_ptos"></a>
      
 </p>
 <p>
@@ -722,19 +712,19 @@
      ], que pertenece al grupo de los globales. La intensidad del proceso de generalización se establece mediante un valor de tolerancia que indica la máxima desviación que se permite entre la línea original y la simplificada.
     </p>
 <p>
-     En la figura \ref{Fig:Generalizacion} puede verse cómo una línea original se simplifica de diversas formas al aplicar tolerancias crecientes con este algoritmo.
+     En la figura <a href="#Fig:Generalizacion">16.14</a> puede verse cómo una línea original se simplifica de diversas formas al aplicar tolerancias crecientes con este algoritmo.
     </p>
 <p>
 <figure>
 <img alt="Simplificacion_lineas" src="../img/Simplificacion_lineas.png" width="100%"/>
-<figcaption>
+<figcaption>Figura 16.14: 
        Generalización de un conjunto de líneas (en trazo punteado) mediante el algoritmo de [
        <a href="../bib.htm#Douglas1973TAC">
         Douglas1973TAC
        </a>
        ] para valores de tolerancia de 10 (a), 20 (b) y 50 metros (c).
       </figcaption>
-      $$\label{Fig:Generalizacion}$$
+      <a id="Fig:Generalizacion"></a>
      </figure>
 </p>
 <p>

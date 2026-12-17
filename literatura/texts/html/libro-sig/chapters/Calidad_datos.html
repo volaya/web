@@ -19,7 +19,7 @@
 <body lang="es">
 <div class="main">
 <div class="g960" id="chapter">
-<h1>La calidad de los datos espaciales</h1>
+<h1 id="Calidad_datos">La calidad de los datos espaciales</h1>
 
 <h2 id="Introducción">Introducción</h2>
 <p>
@@ -160,7 +160,7 @@
                     sobre una serie de aspectos relativos a estos, entre ellos
                     aquellos que afectan a la calidad. Los metadatos se tratan
                     con gran profundidad dentro de este libro en el capítulo
-                    <a href="Metadatos.html#Metadatos"> Metadatos </a>
+                    <a href="Metadatos.html#Metadatos">9</a>
                     .
                 </p>
 <h2 id="Conceptos y definiciones sobre calidad de datos">
@@ -197,7 +197,7 @@
 <p>
 <figure>
 <img alt="Imprecision_exactitud" src="../img/Imprecision_exactitud.png" width="80.0%"/>
-<figcaption>
+<figcaption>Figura 7.1: 
                             Diferencia entre precisión y exactitud (Tomado de [
                             <a href="../bib.htm#Heywood1998Longman">
                                 Heywood1998Longman
@@ -206,7 +206,7 @@
                             en c) y d) es baja. Por su parte, en a) y c) la
                             exactitud es baja, siendo alta en b) y d).
                         </figcaption>
-                        $$\label{Fig:Imprecision_exactitud}$$
+                        <a id="Fig:Imprecision_exactitud"></a>
                     </figure>
 </p>
 <p>
@@ -233,7 +233,7 @@
                     Es posible, no obstante, que un dato sea muy preciso pero
                     poco exacto, ya que las magnitudes de los distintos tipos de
                     errores pueden ser muy distintas. Este hecho puede verse
-                    claramente en la figura \ref{Fig:Imprecision_exactitud}.
+                    claramente en la figura <a href="#Fig:Imprecision_exactitud">7.1</a>.
                 </p>
 <p>
                     Por último, un parámetro relativo al error es la
@@ -333,13 +333,9 @@
                         conversión entre los modelos ráster y vectorial, también
                         pueden tener como consecuencia la aparición de errores.
                         Los capítulos
-                        <a href="Creacion_capas_raster.html#Creacion_capas_raster">
-                            Creacion_capas_raster
-                        </a>
+                        <a href="Creacion_capas_raster.html#Creacion_capas_raster">14</a>
                         y
-                        <a href="Creacion_capas_vectoriales.html#Creacion_capas_vectoriales">
-                            Creacion_capas_vectoriales
-                        </a>
+                        <a href="Creacion_capas_vectoriales.html#Creacion_capas_vectoriales">15</a>
                         tratan estos procesos de conversión, y se verán en su
                         momento los posibles errores que pueden aparecer en cada
                         caso y las razones por las que lo hacen. Igualmente, se
@@ -355,9 +351,7 @@
                         objeto de análisis contiene de por sí errores, o bien el
                         proceso no es por completo correcto. Veremos en el
                         capítulo
-                        <a href="Geomorfometria.html#Geomorfometria">
-                            Geomorfometria
-                        </a>
+                        <a href="Geomorfometria.html#Geomorfometria">18</a>
                         cómo a partir de un MDE podemos calcular una capa con
                         valores de pendiente, y cómo existen varios algoritmos
                         distintos para realizar este cálculo. Ninguno de esos
@@ -491,19 +485,19 @@
                     componente $z$ (o de atributo de tipo continuo, si lo
                     consideramos como tal) también puede dar lugar a un error
                     cualitativo, como se muestra en la figura
-                    \ref{Fig:Error_cualitativo_elevacion}.
+                    <a href="#Fig:Error_cualitativo_elevacion">7.2</a>.
                 </p>
 <p>
 <figure>
 <img alt="Error_cualitativo_elevacion" src="../img/Error_cualitativo_elevacion.png" width="75.0%"/>
-<figcaption>
+<figcaption>Figura 7.2: 
                             a) MDE con valores reales. b) y c) Dos MDE con
                             errores posicionales en $z$. En el caso c), el error
                             no solo es cualitativo, sino también cuantitativo,
                             ya que modifica la forma del terreno, pasando de ser
                             una depresión a ser un pico.
                         </figcaption>
-                        $$\label{Fig:Error_cualitativo_elevacion}$$
+                        <a id="Fig:Error_cualitativo_elevacion"></a>
                     </figure>
 </p>
 <p>
@@ -528,9 +522,7 @@
                     importancia para muchos análisis, en particular para los
                     relacionados con el comportamiento hidrológico del terreno,
                     que estudiaremos en el capítulo
-                    <a href="Geomorfometria.html#Geomorfometria">
-                        Geomorfometria
-                    </a>
+                    <a href="Geomorfometria.html#Geomorfometria">18</a>
                     .
                 </p>
 <p>
@@ -546,28 +538,26 @@
                     en este sentido son los procesos de digitalización,
                     especialmente si son de tipo manual. Junto a los errores que
                     vimos en el capítulo
-                    <a href="Fuentes_datos.html#Fuentes_datos">
-                        Fuentes_datos
-                    </a>
+                    <a href="Fuentes_datos.html#Fuentes_datos">6</a>
                     (véase
                     <a href="Fuentes_datos.html#Condiciones_digitalizacion">
                         Condiciones_digitalizacion
                     </a>
                     ), existen otros que pueden aparecer al crear una capa
                     vectorial, tales como los que se muestran en la figura
-                    \ref{Fig:Errores_digitalizacion} para el caso de digitalizar
+                    <a href="#Fig:Errores_digitalizacion">7.3</a> para el caso de digitalizar
                     una línea.
                 </p>
 <p>
 <figure>
 <img alt="Errores_digitalizacion" src="../img/Errores_digitalizacion.png" width="70.0%"/>
-<figcaption>
+<figcaption>Figura 7.3: 
                             Algunos errores que aparecen en la digitalización de
                             lineas. a) Registro inexacto, b) puntos mal
                             situados, c) desplazamientos por vértices
                             insuficientes, d) errores de registro.
                         </figcaption>
-                        $$\label{Fig:Errores_digitalizacion}$$
+                        <a id="Fig:Errores_digitalizacion"></a>
                     </figure>
 </p>
 <p>
@@ -608,16 +598,14 @@
                     satélite. Los procesos que clasifican cada píxel de la
                     imagen en función de sus Niveles Digitales (los cuales
                     veremos en el capítulo
-                    <a href="Estadistica_avanzada.html#Estadistica_avanzada">
-                        Estadistica_avanzada
-                    </a>
+                    <a href="Estadistica_avanzada.html#Estadistica_avanzada">20</a>
                     ) introducen frecuentemente errores, y aparecen píxeles mal
                     clasificados cuyo valor de clase no es correcto.
                 </p>
 <p>
                     Los errores posicionales en las capas ráster se presentan de
                     forma distinta a lo mostrado en la figura
-                    \ref{Fig:Errores_digitalizacion}. Las entidades tales como
+                    <a href="#Fig:Errores_digitalizacion">7.3</a>. Las entidades tales como
                     líneas van a tener una representación errónea debido a la
                     resolución de la capa ráster, que no va a permitir registrar
                     con fidelidad su forma real. Por otra parte, la
@@ -628,9 +616,7 @@
                     transformación realizada no supone un error constante.
                     Veremos estas funciones con más detalle también en el
                     capítulo
-                    <a href="Imagenes.html#Procesado_imagenes">
-                        Procesado_imagenes
-                    </a>
+                    <a href="Imagenes.html#Procesado_imagenes">19</a>
                     , donde se tratan los dos principales errores que afectan a
                     las imágenes: errores geométricos y errores radiométricos
                     (básicamente, errores posicionales y errores en los Niveles
@@ -648,7 +634,7 @@
                     como tales lo hacen.
                 </p>
 <p>
-                    Como muestra la figura \ref{Fig:Sinergia_errores}, dos
+                    Como muestra la figura <a href="#Fig:Sinergia_errores">7.4</a>, dos
                     errores sistemáticos de igual magnitud en sendas capas
                     pueden tener efectos distintos sobre el resultado
                     dependiendo de sus signos.
@@ -656,7 +642,7 @@
 <p>
 <figure>
 <img alt="Sinergias_errores" src="../img/Sinergias_errores.png" width="95.0%"/>
-<figcaption>
+<figcaption>Figura 7.4: 
                             Un error $e$ pueden tener distintas consecuencias
                             según interactúen con los errores de otros datos
                             espaciales ($e'$). En a) los errores casi se anulan,
@@ -664,7 +650,7 @@
                             resultado erróneo. Los elementos en negro y gris
                             indican la posición real.
                         </figcaption>
-                        $$\label{Fig:Sinergia_errores}$$
+                        <a id="Fig:Sinergia_errores"></a>
                     </figure>
 </p>
 <p>
@@ -718,9 +704,7 @@
                     detección (y corrección) puede automatizarse. Errores de
                     este tipo son, por ejemplo, las conexiones imprecisas entre
                     segmentos, que ya vimos en el capítulo
-                    <a href="Fuentes_datos.html#Fuentes_datos">
-                        Fuentes_datos
-                    </a>
+                    <a href="Fuentes_datos.html#Fuentes_datos">6</a>
                     . La función de
                     <i> snapping </i>
                     (ajuste por tolerancias), que se utiliza a la hora de
@@ -834,7 +818,7 @@
                     espacial y sin utilizar la componente temática, se tiene la
                     detección de
                     <i> outliers </i>
-                    espaciales. La figura \ref{Fig:Deteccion_outliers} muestra
+                    espaciales. La figura <a href="#Fig:Deteccion_outliers">7.5</a> muestra
                     un esquema de esta clasificación y las metodologías más
                     habituales. En [
                     <a href="../bib.htm#Shekhard2003Unified">
@@ -845,12 +829,12 @@
 <p>
 <figure>
 <img alt="Deteccion_outliers" src="../img/Deteccion_outliers.png" width="70.0%"/>
-<figcaption>
+<figcaption>Figura 7.5: 
                             Clasificación de métodos para la detección de
                             observaciones inconsistentes
                             <i> (outliers) </i>
 </figcaption>
-                        $$\label{Fig:Deteccion_outliers}$$
+                        <a id="Fig:Deteccion_outliers"></a>
                     </figure>
 </p>
 <p>
@@ -929,9 +913,7 @@
                     estudio de la propagación de errores es el trabajo con
                     Modelos Digitales de Elevaciones. Como veremos en el
                     capítulo
-                    <a href="Geomorfometria.html#Geomorfometria">
-                        Geomorfometria
-                    </a>
+                    <a href="Geomorfometria.html#Geomorfometria">18</a>
                     , los MDE son un dato de primer orden, ya que resultan de
                     utilidad en prácticamente cualquier tipo de proyecto SIG, y
                     son muy numerosos los distintos parámetros que podemos
@@ -1018,9 +1000,7 @@
                             correctamente su distribución, tales como
                             semivariogramas o correlogramas (estudiaremos estos
                             en detalle en el capítulo
-                            <a href="Estadistica_espacial.html#Estadistica_espacial">
-                                Estadistica_espacial
-                            </a>
+                            <a href="Estadistica_espacial.html#Estadistica_espacial">13</a>
                             , dedicado a la estadística espacial).
                         </p>
 
@@ -1054,33 +1034,31 @@
                     </li>
 </ul>
 <p>
-                    En la figura \ref{Fig:Esquema_MonteCarlo} se muestra un
+                    En la figura <a href="#Fig:Esquema_MonteCarlo">7.6</a> se muestra un
                     esquema gráfico de esta metodología.
                 </p>
 <p>
 <figure>
 <img alt="Esquema_MonteCarlo" src="../img/Esquema_MonteCarlo.png" width="50.0%"/>
-<figcaption>
+<figcaption>Figura 7.6: 
                             Esquema de la modelación de errores mediante
                             simulaciones de Monte Carlo
                         </figcaption>
-                        $$\label{Fig:Esquema_MonteCarlo}$$
+                        <a id="Fig:Esquema_MonteCarlo"></a>
                     </figure>
                     Para ver con más claridad el efecto de este proceso, la
-                    figura \ref{Fig:Simulaciones_MonteCarlo} muestra
+                    figura <a href="#Fig:Simulaciones_MonteCarlo">7.7</a> muestra
                     respectivamente los resultados obtenidos a partir de un MDE,
                     y la media de 20 y 50 simulaciones obtenidas según lo
                     explicado anteriormente para el calculo de la curvatura
                     horizontal (esté parámetro se explica en el capítulo
-                    <a href="Geomorfometria.html#Geomorfometria">
-                        Geomorfometria
-                    </a>
+                    <a href="Geomorfometria.html#Geomorfometria">18</a>
                     ).
                 </p>
 <p>
 <figure>
 <img alt="Simulaciones_MonteCarlo" src="../img/Simulaciones_MonteCarlo.png" width="80.0%"/>
-<figcaption>
+<figcaption>Figura 7.7: 
                             De izquierda a derecha, curvatura horizontal
                             obtenida a partir del MDE original o como media de
                             20 y 50 simulaciones de Monte Carlo (tomado de [
@@ -1089,7 +1067,7 @@
                             </a>
                             ])
                         </figcaption>
-                        $$\label{Fig:Simulaciones_MonteCarlo}$$
+                        <a id="Fig:Simulaciones_MonteCarlo"></a>
                     </figure>
 </p>
 <p>
@@ -1196,9 +1174,7 @@
                     su falta de errores. Si bien existen muchas ventajas
                     asociadas a los datos digitales, tal y como vimos en el
                     capítulo
-                    <a href="Fuentes_datos.html#Fuentes_datos">
-                        Fuentes_datos
-                    </a>
+                    <a href="Fuentes_datos.html#Fuentes_datos">6</a>
                     , la precisión no ha de ser necesariamente una de ellas, o
                     al menos no como para poder asumir que su naturaleza digital
                     implica que un dato es de calidad suficiente. En ocasiones,

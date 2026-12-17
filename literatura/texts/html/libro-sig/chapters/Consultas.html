@@ -22,7 +22,7 @@
 <body lang="es">
 <div class="main">
 <div class="g960" id="chapter">
-<h1>
+<h1 id="Consultas">
      Consultas y operaciones con bases de datos
     </h1>
 
@@ -52,20 +52,14 @@
     </p>
 <p>
      En las capas vectoriales, y como vimos en los capítulos
-     <a href="Tipos_datos.html#Tipos_datos">
-      Tipos_datos
-     </a>
+     <a href="Tipos_datos.html#Tipos_datos">5</a>
      y
-     <a href="Bases_datos.html#Bases_datos">
-      Bases_datos
-     </a>
+     <a href="Bases_datos.html#Bases_datos">8</a>
      , la división entre la componente temática y espacial es más patente, existiendo incluso una división a nivel de archivos y de los elementos tecnológicos empleados para el trabajo con cada una de ellas dentro de un SIG. En el caso de las consultas, se mantiene un enfoque similar, y encontramos esa misma separación. Los lenguajes de consulta, que en breve veremos con más detalle y que resultan básicos para elaborar consultas y obtener resultados, han seguido una evolución paralela a la de los propios sistemas gestores de bases de datos en su adaptación al entorno espacial de los SIG.
     </p>
 <p>
      Siguiendo este mismo enfoque, estudiaremos en primer lugar los conceptos fundamentales relativos a consultas en bases de datos, sin tratar por el momento la componente espacial. Posteriormente extenderemos estos conceptos para ver la verdadera potencia de estas dentro del ámbito SIG, que resulta de añadir la componente espacial y los conceptos sobre relaciones espaciales que vimos en el capítulo
-     <a href="Analisis_espacial.html#Analisis_espacial">
-      Analisis_espacial
-     </a>
+     <a href="Analisis_espacial.html#Analisis_espacial">11</a>
      .
     </p>
 <p>
@@ -89,15 +83,15 @@
      . De todos los registros de la tabla de datos, aquellos que cumplen el criterio indicado se marcan como seleccionados, y posteriormente pueden utilizarse únicamente estos como base de otro análisis, o simplemente el usuario puede ver cuáles han sido los seleccionados para así obtener la respuesta a su consulta.
     </p>
 <p>
-     Como veremos más en detalle en las siguientes secciones, las consultas pueden hacerse sobre la componente temática de los datos, sobre la espacial, o sobre ambas. En cualquier caso, sabemos ya que estas en un SIG se encuentran vinculadas, con lo que el resultado de la consulta afecta a ambas. La selección se hace patente sobre ambas componentes, con independencia de cuál de ellas haya sido la encargada de aplicar el criterio de selección. En el entorno habitual de un SIG, con su interfaz gráfica, tanto la tabla de atributos como la representación visual de la componente espacial se ven afectadas por la realización de una consulta. La figura \ref{Fig:Seleccion} muestra gráficamente este hecho.
+     Como veremos más en detalle en las siguientes secciones, las consultas pueden hacerse sobre la componente temática de los datos, sobre la espacial, o sobre ambas. En cualquier caso, sabemos ya que estas en un SIG se encuentran vinculadas, con lo que el resultado de la consulta afecta a ambas. La selección se hace patente sobre ambas componentes, con independencia de cuál de ellas haya sido la encargada de aplicar el criterio de selección. En el entorno habitual de un SIG, con su interfaz gráfica, tanto la tabla de atributos como la representación visual de la componente espacial se ven afectadas por la realización de una consulta. La figura <a href="#Fig:Seleccion">12.1</a> muestra gráficamente este hecho.
     </p>
 <p>
 <figure>
 <img alt="Seleccion" src="../img/Seleccion.png" width="100%"/>
-<figcaption>
+<figcaption>Figura 12.1: 
        El resultado de una consulta temática en un SIG es una selección de entidades, que implica tanto a la componente temática como a la espacial de cada una de ellas. En ambos casos, el color amarillo indica los elementos seleccionados.
       </figcaption>
-      $$\label{Fig:Seleccion}$$
+      <a id="Fig:Seleccion"></a>
      </figure>
 </p>
 <p>
@@ -141,7 +135,7 @@
      Antes de la aparición de los SIG, la componente temática (el anuario estadístico) y la espacial (el mapa político) iban por separado. Hoy en día, y gracias a los SIG, podemos trabajar con ellas de forma conjunta, pues es fácil ver que existe una relación entre ambas.
     </p>
 <p>
-     Por un momento, dejemos de lado la componente espacial de cada país, y pensemos que solo conocemos de él algunas variables socio--económicas tales como el PIB, la población, el idioma que se habla o el nombre de su moneda, tal y como se recogen en la tabla de la figura \ref{Fig:Seleccion}
+     Por un momento, dejemos de lado la componente espacial de cada país, y pensemos que solo conocemos de él algunas variables socio--económicas tales como el PIB, la población, el idioma que se habla o el nombre de su moneda, tal y como se recogen en la tabla de la figura <a href="#Fig:Seleccion">12.1</a>
     </p>
 <h3 id="Mecanismos de consulta y operaciones básicas">
      Mecanismos de consulta y operaciones básicas
@@ -223,9 +217,7 @@
       reclasificación
      </i>
      . Veremos con detalle estas operaciones en el capitulo
-     <a href="Algebra_de_mapas.html#Algebra_de_mapas">
-      Algebra_de_mapas
-     </a>
+     <a href="Algebra_de_mapas.html#Algebra_de_mapas">21</a>
      , enteramente dedicado a ellas.
     </p>
 <p>
@@ -307,22 +299,20 @@
      <i>
       diagramas de Venn
      </i>
-     , que muestran de forma gráfica y muy intuitiva el significado de dichas operaciones. En la figura \ref{Fig:Venn} pueden verse los diagramas correspondientes a las operaciones que hemos visto hasta el momento.
+     , que muestran de forma gráfica y muy intuitiva el significado de dichas operaciones. En la figura <a href="#Fig:Venn">12.2</a> pueden verse los diagramas correspondientes a las operaciones que hemos visto hasta el momento.
     </p>
 <p>
      Más adelante volveremos a encontrar esquemas similares a estos, en particular al estudiar las operaciones de solape entre capas vectoriales, en el capítulo
-     <a href="Operaciones_geometricas.html#Operaciones_geometricas">
-      Operaciones_geometricas
-     </a>
+     <a href="Operaciones_geometricas.html#Operaciones_geometricas">16</a>
      .
     </p>
 <p>
 <figure>
 <img alt="Venn" src="../img/Venn.png" width="60.0%"/>
-<figcaption>
+<figcaption>Figura 12.2: 
        Diagramas de Venn.
       </figcaption>
-      $$\label{Fig:Venn}$$
+      <a id="Fig:Venn"></a>
      </figure>
 </p>
 <p>
@@ -336,7 +326,7 @@
      Lógicamente, si la información se encuentra disponible en una serie de tablas, pero las entidades geométricas que contienen la componente espacial del dato solo tienen asociada una de ellas, es necesario algún elemento adicional que permita relacionar a todas esas tablas. Este elemento son las operaciones de unión, que pueden efectuarse entre varias capas (cada una aporta su tabla de atributos) o también con tablas aisladas, sin necesidad de que estas tengan asociada una componente espacial.
     </p>
 <p>
-     Veamos un ejemplo de una unión entre tablas para comprender el significado de esta operación. En el cuadro \ref{Tabla:Tablas_base_union} se muestran dos tablas. En la primera de ellas, que supondremos que se encuentra asociada a una capa de polígonos, encontramos un valor numérico que identifica cada entidad (
+     Veamos un ejemplo de una unión entre tablas para comprender el significado de esta operación. En el cuadro <a href="#Tabla:Tablas_base_union">12.1</a> se muestran dos tablas. En la primera de ellas, que supondremos que se encuentra asociada a una capa de polígonos, encontramos un valor numérico que identifica cada entidad (
      <tt>
       ID
      </tt>
@@ -488,19 +478,17 @@
 </tr>
 </tbody>
 </table>
-<figcaption>
+<figcaption>Tabla 12.1: 
      Unas sencillas tablas para efectuar una unión en función de su campo común
      <tt>
       TIPO_SUELO
      </tt>
      .
     </figcaption>
-    $$\label{Tabla:Tablas_base_union}$$
+    <a id="Tabla:Tablas_base_union"></a>
     <p>
      En estas tablas existe un campo común, que es el que contiene el código numérico del tipo de suelo (en el ejemplo tiene el mismo nombre en ambas tablas, pero esto no ha de ser necesariamente así, basta con que la variable que contengan ambos campos sea la misma), y que podemos emplear para establecer la relación entre las dos tablas. Si un polígono tiene asociado un suelo de tipo 1, y gracias a la tabla adicional sabemos que el suelo de tipo 1 es un fluvisol y que su aptitud es 5, entonces podemos decir que dentro de ese polígono el suelo es de tipo fluvisol y tiene dicha aptitud, aunque en la tabla asociada no se encuentre directamente esta información. Esta forma de proceder debe resultar ya familiar, pues la unión se basa en el uso de un atributo clave, que ya vimos en el capítulo
-     <a href="Bases_datos.html#Bases_datos">
-      Bases_datos
-     </a>
+     <a href="Bases_datos.html#Bases_datos">8</a>
      dedicado a las bases de datos.
     </p>
 <p>
@@ -508,7 +496,7 @@
      <i>
       pasamos
      </i>
-     la información de una tabla a la otra, en la medida en que esto sea coherente con las coincidencias existentes entre ellas. El resultado es una nueva tabla que extiende la tabla original, incorporando información de otra tabla adicional. En el cuadro \ref{Tabla:Resultado_union} puede verse la tabla resultante de la anterior unión.
+     la información de una tabla a la otra, en la medida en que esto sea coherente con las coincidencias existentes entre ellas. El resultado es una nueva tabla que extiende la tabla original, incorporando información de otra tabla adicional. En el cuadro <a href="#Tabla:Resultado_union">12.2</a> puede verse la tabla resultante de la anterior unión.
     </p>
 
 <table border="1">
@@ -623,14 +611,14 @@
 </tr>
 </tbody>
 </table>
-<figcaption>
+<figcaption>Tabla 12.2: 
      Resultado de la unión de tablas en base a su campo común
      <tt>
       TIPO_SUELO
      </tt>
      .
     </figcaption>
-    $$\label{Tabla:Resultado_union}$$
+    <a id="Tabla:Resultado_union"></a>
     <p>
      Mantener la información dividida en varias tablas de la forma anterior tiene muchas ventajas, como ya en su momento comenzamos a ver en el apartado
      <a href="Bases_datos.html#DisenoBaseDatos">
@@ -919,9 +907,7 @@ WHERE Moneda = 'Euro'
     </p>
 <p>
      Al hacer esto, estamos empleando las relaciones espaciales que veíamos en el capítulo
-     <a href="Analisis_espacial.html#Analisis_espacial">
-      Analisis_espacial
-     </a>
+     <a href="Analisis_espacial.html#Analisis_espacial">11</a>
      , y en particular en este caso la inclusión de un punto dentro de un polígono. Al efectuar la consulta, el SIG comprueba si el punto definido por nuestro clic de ratón se encuentra dentro de los polígonos que representan cada país. Si eso es así, el país en cuestión queda seleccionado.
     </p>
 <p>
@@ -929,24 +915,22 @@ WHERE Moneda = 'Euro'
     </p>
 <p>
      Como veremos en el capítulo
-     <a href="Cliente_servidor.html#Servidores_y_clientes_remotos">
-      Servidores_y_clientes_remotos
-     </a>
+     <a href="Cliente_servidor.html#Servidores_y_clientes_remotos">24</a>
      dedicado a servicios remotos, algunos de estos servicios nos permiten realizar consultas igualmente sobre datos ráster y coberturas. En cada punto de la cobertura tenemos una información compleja, que podemos recuperar del mismo modo que para otro tipo de capas, sin más que preguntar a dicha cobertura acerca los datos correspondientes a un punto dado.
     </p>
 <p>
      La consulta sobre capas no vectoriales es, sin embargo, menos interesante, pues el mayor interés aparece cuando consideramos entidades en el modelo geográfico y efectuamos consultas sobre las propiedades espaciales de dichas entidades. El modelo vectorial es el mejor adaptado a las consultas, no solo cuando trabajamos con la componente temática, como ya vimos, sino igualmente cuando se trata de consultas puramente espaciales.
     </p>
 <p>
-     La consulta sobre un punto concreto que hemos descrito la incorporan la gran mayoría de los SIG y es una herramienta de primer orden, sumamente sencilla, que nos permite hacer un uso simple aunque muy práctico de los datos geográficos. No obstante, una consulta espacial de este tipo puede ser más compleja e incorporar en el criterio algo más que un único punto. Por ejemplo, podemos seleccionar todas las entidades dentro de un área rectangular, o bien dentro de un polígono cualquiera que podríamos definir directamente sobre la propia representación en pantalla (Figura \ref{Fig:Seleccion_rectangulo}).
+     La consulta sobre un punto concreto que hemos descrito la incorporan la gran mayoría de los SIG y es una herramienta de primer orden, sumamente sencilla, que nos permite hacer un uso simple aunque muy práctico de los datos geográficos. No obstante, una consulta espacial de este tipo puede ser más compleja e incorporar en el criterio algo más que un único punto. Por ejemplo, podemos seleccionar todas las entidades dentro de un área rectangular, o bien dentro de un polígono cualquiera que podríamos definir directamente sobre la propia representación en pantalla (Figura <a href="#Fig:Seleccion_rectangulo">12.3</a>).
     </p>
 <p>
 <figure>
 <img alt="Seleccion_rectangulo" src="../img/Seleccion_rectangulo.png" width="80.0%"/>
-<figcaption>
+<figcaption>Figura 12.3: 
        Consulta mediante rectángulo. Los países que intersecan con los limites definidos por dicho rectángulo quedan seleccionados.
       </figcaption>
-      $$\label{Fig:Seleccion_rectangulo}$$
+      <a id="Fig:Seleccion_rectangulo"></a>
      </figure>
 </p>
 <p>
@@ -1002,9 +986,7 @@ WHERE Moneda = 'Euro'
     </p>
 <p>
      El aspecto más importante para el contenido de este apartado no es el modelo de datos u otras características de la base de datos en sí (vimos esto ya con más detalle en el capítulo
-     <a href="Bases_datos.html#Bases_datos">
-      Bases_datos
-     </a>
+     <a href="Bases_datos.html#Bases_datos">8</a>
      ), sino la forma en que esto afecta a la realización de consultas. Por ello, la parte de mayor interés son los métodos que esos tipos implementan, y que pueden emplearse para dar forma a consultas espaciales como las que veíamos en el apartado previo.
     </p>
 <p>
@@ -1123,9 +1105,7 @@ WHERE Cross(Rios.Shape, Paises.Shape)
     </p>
 <p>
      Los índices espaciales no deben resultarnos desconocidos, ya que los vimos en el capítulo
-     <a href="Tipos_datos.html#Tipos_datos">
-      Tipos_datos
-     </a>
+     <a href="Tipos_datos.html#Tipos_datos">5</a>
      , estudiando en su momento los tipos existentes y su proceso de creación. Ahora en este capítulo veremos el verdadero uso práctico de estos, y así podremos comprender mejor la necesidad de su existencia.
     </p>
 <p>
@@ -1137,7 +1117,7 @@ WHERE Cross(Rios.Shape, Paises.Shape)
 <p>
 <figure>
 <img alt="Ej_indices_espaciales" src="../img/Ej_indices_espaciales.png" width="50.0%"/>
-<figcaption>
+<figcaption>Figura 12.4: 
        Para calcular los diez puntos más cercanos a una coordenada dada (en rojo), nuestra intuición espacial nos ayuda a decidir que estos se han de buscar en un subconjunto reducido tal como el de los situados dentro del circulo azul de la figura. Este proceso de
        <i>
         filtrado
@@ -1148,7 +1128,7 @@ WHERE Cross(Rios.Shape, Paises.Shape)
        </i>
        ahorra operaciones, y es el fundamento conceptual de los índices espaciales.
       </figcaption>
-      $$\label{Fig:Ej_indices_espaciales}$$
+      <a id="Fig:Ej_indices_espaciales"></a>
      </figure>
 </p>
 <p>
@@ -1177,13 +1157,11 @@ WHERE Cross(Rios.Shape, Paises.Shape)
     </p>
 <p>
      Por ejemplo, las funciones de interpolación, que veremos en el capítulo
-     <a href="Creacion_capas_raster.html#Creacion_capas_raster">
-      Creacion_capas_raster
-     </a>
+     <a href="Creacion_capas_raster.html#Creacion_capas_raster">14</a>
      , para calcular el valor en una coordenada concreta, y a partir de los valores de una capa de puntos, habitualmente utilizan los $n$ puntos más cercanos a dicha coordenada. Para saber cuáles son estos $n$ puntos, podrían calcularse las distancias desde todos los puntos de la capa hasta la coordenada en cuestión, y después tomar los $n$ para los cuales esa distancia es menor. Esta forma de proceder, sin embargo, requiere un número de cálculos demasiado elevado, que haría imposible ejecutar en un tiempo lógico dichos algoritmos de interpolación cuando los puntos de la capa sean numerosos (lo cual es muy frecuente).
     </p>
 <p>
-     Si vemos la figura \ref{Fig:Ej_indices_espaciales}, para calcular cuales son los diez puntos (en negro) más cercanos a una coordenada dada (en rojo), no mediríamos las distancias de todos ellos. Mirando a simple vista podemos estimar que esos puntos van a estar dentro de un círculo aproximadamente como el representado en la figura, y podemos prescindir de los restantes a la hora de calcular las distancias exactas. Dentro de ese circulo hay más de diez puntos, con lo cual debe
+     Si vemos la figura <a href="#Fig:Ej_indices_espaciales">12.4</a>, para calcular cuales son los diez puntos (en negro) más cercanos a una coordenada dada (en rojo), no mediríamos las distancias de todos ellos. Mirando a simple vista podemos estimar que esos puntos van a estar dentro de un círculo aproximadamente como el representado en la figura, y podemos prescindir de los restantes a la hora de calcular las distancias exactas. Dentro de ese circulo hay más de diez puntos, con lo cual debe
      <i>
       refinarse
      </i>
@@ -1191,9 +1169,7 @@ WHERE Cross(Rios.Shape, Paises.Shape)
     </p>
 <p>
      Otros procesos en los que son vitales los índices espaciales son las operaciones de solape entre capas de polígonos, que veremos en el capítulo
-     <a href="Operaciones_geometricas.html#Operaciones_geometricas">
-      Operaciones_geometricas
-     </a>
+     <a href="Operaciones_geometricas.html#Operaciones_geometricas">16</a>
      . Sin ellos, el rendimiento de estas operaciones espaciales sería mucho menor o incluso, como en el caso de la interpolación, totalmente insuficiente para que tales operaciones se puedan aplicar en la mayoría de los casos.
     </p>
 <h2 id="Resumen">

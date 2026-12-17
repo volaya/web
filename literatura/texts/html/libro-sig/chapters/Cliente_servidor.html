@@ -19,7 +19,7 @@
 <body lang="es">
 <div class="main">
 <div class="g960" id="chapter">
-<h1>Servidores remotos y clientes. Web Mapping</h1>
+<h1 id="Servidores_y_clientes_remotos">Servidores remotos y clientes. Web Mapping</h1>
 <p>
 <i> Olaya, Víctor; Turton, Ian; Fonts, Oscar </i>
 </p>
@@ -194,17 +194,17 @@
 <li>El cliente recibe la página y la representa.</li>
 </ol>
 <p>
-                    La figura \ref{Fig:Asi_funciona_internet} muestra un esquema
+                    La figura <a href="#Fig:Asi_funciona_internet">24.1</a> muestra un esquema
                     de este proceso.
                 </p>
 <p>
 <figure>
 <img alt="Asi_funciona_internet" src="../img/Asi_funciona_internet.png" width="95.0%"/>
-<figcaption>
+<figcaption>Figura 24.1: 
                             Esquema del proceso de consulta de una página Web
                             desde un navegador.
                         </figcaption>
-                        $$\label{Fig:Asi_funciona_internet}$$
+                        <a id="Fig:Asi_funciona_internet"></a>
                     </figure>
 </p>
 <h2 id="El valor de las tecnologías SIG Web">
@@ -331,9 +331,7 @@
                         transmitir la información de forma inmediata y flexible.
                         A las ventajas de los datos digitales sobre los
                         analógicos en este sentido, que ya vimos en el capítulo
-                        <a href="Introduccion_datos.html#Introduccion_datos">
-                            Introduccion_datos
-                        </a>
+                        <a href="Introduccion_datos.html#Introduccion_datos">4</a>
                         , hay que sumar que la sencillez de acceso que aporta
                         una interfaz Web hace todavía más accesible la
                         información geográfica más reciente.
@@ -454,18 +452,18 @@
                     lo cual cualquier servidor o cliente actual ofrece soporte.
                 </p>
 <p>
-                    La figura \ref{Fig:XeroxPARC} muestra una imagen de una
+                    La figura <a href="#Fig:XeroxPARC">24.2</a> muestra una imagen de una
                     primigenia cartografía Web presentada a través del visor
                     Xerox PARC Map Viewer.
                 </p>
 <p>
 <figure>
 <img alt="XeroxPARC" src="../img/XeroxPARC.png" width="60%"/>
-<figcaption>
+<figcaption>Figura 24.2: 
                             Visor de mapas Xerox PARC Map Viewer, uno de los
                             primeros en su campo.
                         </figcaption>
-                        $$\label{Fig:XeroxPARC}$$
+                        <a id="Fig:XeroxPARC"></a>
                     </figure>
 </p>
 
@@ -579,7 +577,7 @@
                     de escritorio.
                 </p>
 <p>
-                    La figura \ref{Fig:Tiger} muestra el aspecto de una
+                    La figura <a href="#Fig:Tiger">24.3</a> muestra el aspecto de una
                     aplicación de
                     <i> Web Mapping </i>
                     previa a la introducción de esta clase de tecnologías.
@@ -587,10 +585,10 @@
 <p>
 <figure>
 <img alt="tiger" src="../img/tiger.png" width="65%"/>
-<figcaption>
+<figcaption>Figura 24.3: 
                             Interfaz de TIGER MapServer (año 1997).
                         </figcaption>
-                        $$\label{Fig:Tiger}$$
+                        <a id="Fig:Tiger"></a>
                     </figure>
 </p>
 <p>
@@ -660,7 +658,7 @@
                     de destino y la aplicación Web calcula la ruta que optimiza
                     el tiempo empleado o la distancia total recorrida, según lo
                     explicado en el capítulo
-                    <a href="Costes.html#Costes"> Costes </a>
+                    <a href="Costes.html#Costes">17</a>
                     .
                 </p>
 <p>
@@ -837,7 +835,7 @@
                             región de interés. En función de la respuesta, puede
                             o no realizarse posteriormente el acceso a los datos
                             en sí. Como ya vimos en el capítulo
-                            <a href="Metadatos.html#Metadatos"> Metadatos </a>
+                            <a href="Metadatos.html#Metadatos">9</a>
                             , los
                             <i> metadatos </i>
                             son de gran utilidad para conseguir que este tipo de
@@ -863,7 +861,7 @@
                         emplearse datos en un servidor distinto, a los que el
                         servidor de procesos puede acceder si estos están
                         disponibles, convirtiéndose en cliente de ese segundo
-                        servidor (Figura \ref{Fig:Datos_y_procesos_remotos}).
+                        servidor (Figura <a href="#Fig:Datos_y_procesos_remotos">24.4</a>).
                         <p>
                             Las posibilidades que estos servicios brindan son
                             muy numerosas. Por una parte, pueden añadirse
@@ -885,14 +883,14 @@
 <p>
 <figure>
 <img alt="Datos_y_procesos_remotos" src="../img/Datos_y_procesos_remotos.png" width="95.0%"/>
-<figcaption>
+<figcaption>Figura 24.4: 
                                     Esquema de acceso a un servicio de procesos
                                     remotos, el cual a su vez utiliza datos de
                                     un segundo servidor. El encadenamiento de
                                     procesos permite ampliar notablemente la
                                     utilidad de estos.
                                 </figcaption>
-                                $$\label{Fig:Datos_y_procesos_remotos}$$
+                                <a id="Fig:Datos_y_procesos_remotos"></a>
                             </figure>
 </p>
 
@@ -929,9 +927,7 @@
                     forma típica de un visor en el que se permite cambiar la
                     escala y desplazar la vista, tal y como ya vimos en el
                     capítulo
-                    <a href="SIGs_escritorio.html#SIGs_escritorio">
-                        SIGs_escritorio
-                    </a>
+                    <a href="SIGs_escritorio.html#SIGs_escritorio">23</a>
                     . No obstante, pueden variar de un cliente a otro, desde el
                     mínimo necesario para simplemente representar los datos
                     obtenidos del servidor hasta conjuntos de funcionalidades
@@ -1143,7 +1139,7 @@
                     <i> cacheo </i>
                     puede disminuir sensiblemente el volumen de datos a
                     transmitir para, por ejemplo, modificar el encuadre de un
-                    mapa en una aplicación SIG Web. La figura \ref{Fig:Tiling}
+                    mapa en una aplicación SIG Web. La figura <a href="#Fig:Tiling">24.5</a>
                     muestra un ejemplo sencillo que servirá para comprender el
                     ahorro de datos que puede conseguirse con el uso conjunto de
                     estas técnicas.
@@ -1151,7 +1147,7 @@
 <p>
 <figure>
 <img alt="Tiling" src="../img/Tiling.png" width="90.0%"/>
-<figcaption>
+<figcaption>Figura 24.5: 
                             Esquema del uso de
                             <i> tiling </i>
                             y
@@ -1159,7 +1155,7 @@
                             para optimizar la transmisión de datos en una
                             aplicación SIG Web
                         </figcaption>
-                        $$\label{Fig:Tiling}$$
+                        <a id="Fig:Tiling"></a>
                     </figure>
 </p>
 <p>
@@ -1488,17 +1484,17 @@
                     Para tener una noción de lo que en la práctica realmente
                     significa el uso de estándares abiertos en el campo de los
                     SIG, podemos ver la figura
-                    \ref{Fig:Esquema_no_interoperable}, donde se representa el
+                    <a href="#Fig:Esquema_no_interoperable">24.6</a>, donde se representa el
                     esquema de una arquitectura no interoperable. Es decir, una
                     arquitectura que no se basa en este tipo de estándares.
                 </p>
 <p>
 <figure>
 <img alt="Esquema_no_interoperable" src="../img/Esquema_no_interoperable.png" width="40.0%"/>
-<figcaption>
+<figcaption>Figura 24.6: 
                             Esquema de una arquitectura no interoperable.
                         </figcaption>
-                        $$\label{Fig:Esquema_no_interoperable}$$
+                        <a id="Fig:Esquema_no_interoperable"></a>
                     </figure>
 </p>
 
@@ -1563,15 +1559,15 @@
                     En contraste con lo anterior, tenemos una situación de plena
                     interoperabilidad basada en estándares abiertos como la
                     representada en el esquema de la figura
-                    \ref{Fig:Esquema_interoperable}.
+                    <a href="#Fig:Esquema_interoperable">24.7</a>.
                 </p>
 <p>
 <figure>
 <img alt="Esquema_interoperable" src="../img/Esquema_interoperable.png" width="40.0%"/>
-<figcaption>
+<figcaption>Figura 24.7: 
                             Esquema de una arquitectura interoperable.
                         </figcaption>
-                        $$\label{Fig:Esquema_interoperable}$$
+                        <a id="Fig:Esquema_interoperable"></a>
                     </figure>
 </p>
 <p>
@@ -1759,7 +1755,7 @@
                 </h4>
 <p id="SimpleFeatures">
                     Sabemos del capítulo
-                    <a href="Consultas.html#Consultas"> Consultas </a>
+                    <a href="Consultas.html#Consultas">12</a>
                     que el lenguaje SQL en su forma básica no sirve para recoger
                     las geometrías que forman la parte espacial de una entidad,
                     sino únicamente los datos no espaciales de esta. Sin
@@ -1854,9 +1850,7 @@
                     información con la que trabajamos de un SIG, del mismo modo
                     que utilizamos cualquiera de los formatos de archivo que
                     vimos en el capítulo
-                    <a href="Fuentes_datos.html#Fuentes_datos">
-                        Fuentes_datos
-                    </a>
+                    <a href="Fuentes_datos.html#Fuentes_datos">6</a>
                     . Es decir, sin que tengan que mediar servicios en ningún
                     momento.
                 </p>
@@ -1946,7 +1940,7 @@
                     Ya conocemos elementos que permiten realizar ese tipo de
                     consultas para trabajar con un subgrupo de las entidades de
                     una capa. En el capítulo
-                    <a href="Consultas.html#Consultas"> Consultas </a>
+                    <a href="Consultas.html#Consultas">12</a>
                     vimos el lenguaje SQL, mediante el cual podían definirse
                     consultas de esta clase.
                 </p>
@@ -1972,7 +1966,7 @@
                     referencia a la parte temática de la información geográfica.
                     Es decir, que permiten recoger toda la variabilidad de las
                     consultas espaciales que vimos en el capítulo
-                    <a href="Consultas.html#Consultas"> Consultas </a>
+                    <a href="Consultas.html#Consultas">12</a>
 </p>
 <p>
                     Además de emplear estas expresiones para consultar servicios

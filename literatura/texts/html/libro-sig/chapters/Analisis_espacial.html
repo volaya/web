@@ -19,7 +19,7 @@
 <body lang="es">
 <div class="main">
 <div class="g960" id="chapter">
-<h1>Conceptos básicos para el análisis espacial</h1>
+<h1 id="Analisis_espacial">Conceptos básicos para el análisis espacial</h1>
 <h2 id="Introducción">Introducción</h2>
 <p>
                     Trabajar con datos espaciales tiene una serie de
@@ -110,7 +110,7 @@
                 </p>
 <p>
                     Por ejemplo, sea el conjunto de puntos de la figura
-                    \ref{Fig:Estructura_escalas}. En el ejemplo a) se ve que los
+                    <a href="#Fig:Estructura_escalas">11.1</a>. En el ejemplo a) se ve que los
                     puntos se agrupan en conglomerados en zonas concretas del
                     espacio. Esto es lo que denominaremos una estructura
                     <i> agregada </i>
@@ -127,11 +127,11 @@
 <p>
 <figure>
 <img alt="Estructura_escalas" src="../img/Estructura_escalas.png" width="55.00000000000001%"/>
-<figcaption>
+<figcaption>Figura 11.1: 
                             Dependiendo de la escala de análisis, la estructura
                             de un conjunto de puntos puede ser distinta.
                         </figcaption>
-                        $$\label{Fig:Estructura_escalas}$$
+                        <a id="Fig:Estructura_escalas"></a>
                     </figure>
 </p>
 <p>
@@ -155,7 +155,7 @@
                     influye en los movimientos de las masas de aire a nivel de
                     todo el planeta, no tiene sentido estudiar las formas del
                     relieve a este último nivel de máximo detalle. Como se
-                    muestra en la figura \ref{Fig:Escalas_formas_terreno}, si
+                    muestra en la figura <a href="#Fig:Escalas_formas_terreno">11.2</a>, si
                     para definir las formas de relieve en un punto dado lo
                     hacemos considerando dicho punto y los valores de elevación
                     a su alrededor, la caracterización que hagamos varía en
@@ -168,12 +168,12 @@
 <p>
 <figure>
 <img alt="Escalas_formas_terreno" src="../img/Escalas_formas_terreno.png" width="50.0%"/>
-<figcaption>
+<figcaption>Figura 11.2: 
                             Dependiendo de la escala de análisis, un mismo
                             relieve puede ser caracterizado como cima (a) o
                             fondo de valle (b)
                         </figcaption>
-                        $$\label{Fig:Escalas_formas_terreno}$$
+                        <a id="Fig:Escalas_formas_terreno"></a>
                     </figure>
 </p>
 
@@ -215,7 +215,7 @@
                     condiciona los resultados obtenidos. Supóngase un elemento
                     lineal tal como un camino o el contorno de una finca cuyo
                     perímetro quiere medirse. Como puede verse en la figura
-                    \ref{Fig:Medida_linea_fractal}, la unidad de medida empleada
+                    <a href="#Fig:Medida_linea_fractal">11.3</a>, la unidad de medida empleada
                     provoca que se obtengan resultados distintos. Para medir la
                     longitud de la línea utilizamos una unidad mínima, que
                     podemos asimilar a una especie de «vara de medir». Todos los
@@ -230,11 +230,11 @@
 <p>
 <figure>
 <img alt="Medida_linea_fractal" src="../img/Medida_linea_fractal.png" width="50.0%"/>
-<figcaption>
+<figcaption>Figura 11.3: 
                             La unidad de medida empleada modifica el resultado
                             obtenido.
                         </figcaption>
-                        $$\label{Fig:Medida_linea_fractal}$$
+                        <a id="Fig:Medida_linea_fractal"></a>
                     </figure>
 </p>
 <p>
@@ -500,19 +500,19 @@
                     mutuamente, si que tenga influencia de la distancia.
                 </p>
 <p>
-                    La figura \ref{Fig:Autocorrelacion_espacial} muestra unas
+                    La figura <a href="#Fig:Autocorrelacion_espacial">11.4</a> muestra unas
                     sencillas capas ráster en las que se presentan los tres
                     tipos de autocorrelación espacial anteriores.
                 </p>
 <p>
 <figure>
 <img alt="Autocorrelacion_espacial" src="../img/Autocorrelacion_espacial.png" width="100%"/>
-<figcaption>
+<figcaption>Figura 11.4: 
                             a) Autocorrelación espacial positiva. b)
                             Autocorrelación espacial negativa. c) Ausencia de
                             autocorrelación espacial (independencia)
                         </figcaption>
-                        $$\label{Fig:Autocorrelacion_espacial}$$
+                        <a id="Fig:Autocorrelacion_espacial"></a>
                     </figure>
 </p>
 <p>
@@ -542,9 +542,7 @@
                     emplearse para estimar su valor, siendo este el fundamento
                     principal de los distintos métodos de interpolación
                     (Capítulo
-                    <a href="Creacion_capas_raster.html#Creacion_capas_raster">
-                        Creacion_capas_raster
-                    </a>
+                    <a href="Creacion_capas_raster.html#Creacion_capas_raster">14</a>
                     ).
                 </p>
 <p>
@@ -555,9 +553,7 @@
                     puede servir para juzgar si procede la aplicación de métodos
                     estadísticos que no consideren la dependencia espacial. Como
                     veremos en el capítulo
-                    <a href="Estadistica_espacial.html#Estadistica_espacial">
-                        Estadistica_espacial
-                    </a>
+                    <a href="Estadistica_espacial.html#Estadistica_espacial">13</a>
                     , si a través de los valores de los indicadores
                     correspondientes podemos aceptar la hipótesis nula de
                     ausencia de dependencia espacial, entonces los
@@ -599,7 +595,7 @@
                     Tanto la disposición de los datos como las propiedades de la
                     variable estudiada (por ejemplo, la propia autocorrelación
                     espacial como propiedad intrínseca), exhiben una estructura
-                    determinada. En la figura \ref{Fig:Estructura_espacial}
+                    determinada. En la figura <a href="#Fig:Estructura_espacial">11.5</a>
                     pueden verse dos conjuntos de puntos distintos, sobre los
                     cuales cabe plantearse si los resultados obtenidos de su
                     análisis pueden darse como igual de fiables. Puesto que la
@@ -610,12 +606,12 @@
 <p>
 <figure>
 <img alt="Estructura_espacial" src="../img/Estructura_espacial.png" width="45.0%"/>
-<figcaption>
+<figcaption>Figura 11.5: 
                             Dos estructuras distintas con diferentes
                             implicaciones a la hora del análisis de los datos
                             que representan
                         </figcaption>
-                        $$\label{Fig:Estructura_espacial}$$
+                        <a id="Fig:Estructura_espacial"></a>
                     </figure>
 </p>
 
@@ -707,19 +703,19 @@
                 </p>
 <p>
                     Imaginemos un caso como este segundo y observemos la figura
-                    \ref{Fig:Efecto_borde}.
+                    <a href="#Fig:Efecto_borde">11.6</a>.
                 </p>
 <p>
 <figure>
 <img alt="Efecto_borde" src="../img/Efecto_borde.png" width="50.0%"/>
-<figcaption>
+<figcaption>Figura 11.6: 
                             Representación del efecto borde y cómo este afecta
                             en mayor o menor medida en función de la escala de
                             análisis. Las zonas en trazo continuo no se ven
                             afectadas. Las zonas en trazo punteado están
                             afectadas de efecto de borde en diferente grado.
                         </figcaption>
-                        $$\label{Fig:Efecto_borde}$$
+                        <a id="Fig:Efecto_borde"></a>
                     </figure>
 </p>
 <p>
@@ -743,7 +739,7 @@
                     El efecto de borde no es independiente de otros elementos
                     como la escala, ya que la escala de análisis tiene un
                     influencia directa en él. Como se ve en la propia figura
-                    \ref{Fig:Efecto_borde}, el porcentaje del círculo de
+                    <a href="#Fig:Efecto_borde">11.6</a>, el porcentaje del círculo de
                     análisis que queda fuera de la zona de bosque es distinto en
                     función del tamaño de dicho círculo.
                 </p>
@@ -819,7 +815,7 @@
                     Para cada una de estas unidades, se tiene un valor de la
                     variable estudiada, pero lo que dicho valor representa en el
                     territorio puede variar en función del criterio establecido.
-                    Como se recoge en la figura \ref{Fig:Support_size}, en la
+                    Como se recoge en la figura <a href="#Fig:Support_size">11.7</a>, en la
                     cual la variable recogida es la elevación, el valor de cada
                     celda puede ser la elevación en el centro de la celda o bien
                     el valor medio de toda ella, entre otras opciones posibles.
@@ -827,12 +823,12 @@
 <p>
 <figure>
 <img alt="Support_size" src="../img/Support_size.png" width="45.0%"/>
-<figcaption>
+<figcaption>Figura 11.7: 
                             El valor recogido en una unidad puede interpretarse
                             con distintos criterios. a) Media de la celda. b)
                             Valor en el punto medio.
                         </figcaption>
-                        $$\label{Fig:Support_size}$$
+                        <a id="Fig:Support_size"></a>
                     </figure>
 </p>
 <p>
@@ -919,7 +915,7 @@
                     anteriormente mencionada distancia de Manhattan.
                 </p>
 <p>
-                    En la figura \ref{Fig:Distancia_raster} pueden verse los
+                    En la figura <a href="#Fig:Distancia_raster">11.8</a> pueden verse los
                     valores de distancia entre una celda central y sus
                     circundantes según las definiciones de distancia anteriores,
                     junto con otras como la distancia
@@ -937,18 +933,18 @@
 <p>
 <figure>
 <img alt="Distancia_raster" src="../img/Distancia_raster.png" width="60.0%"/>
-<figcaption>
+<figcaption>Figura 11.8: 
                             Distintos tipos de distancia ráster: a) tablero de
                             ajedrez, b) Manhattan, c) ortogonal, d) Chamfer 3--4
                         </figcaption>
-                        $$\label{Fig:Distancia_raster}$$
+                        <a id="Fig:Distancia_raster"></a>
                     </figure>
 </p>
 <p>
                     El análisis de costes se lleva a cabo en un SIG
                     esencialmente en formato ráster, por lo que lo anterior es
                     de importancia al respecto, y se detallará en el capítulo
-                    <a href="Costes.html#Costes"> Costes </a>
+                    <a href="Costes.html#Costes">17</a>
                     .
                 </p>
 <p>
@@ -991,7 +987,7 @@
                     la fórmula
                 </p>
 <p>
-                    \begin{equation} \label{Eq:Area_poligono}
+                    <a id="Eq:Area_poligono"></a>\begin{equation} \label{Eq:Area_poligono}
                     A=\left|\frac{1}{2}\sum_{i=1}^n x_iy_{i+1}-x_{i+1}y_i\right|
                     \end{equation}
                 </p>
@@ -1070,19 +1066,19 @@
                     </li>
 </ul>
 <p>
-                    En la figura \ref{Fig:Punto_en_poligono} se muestra un
+                    En la figura <a href="#Fig:Punto_en_poligono">11.9</a> se muestra un
                     ejemplo de lo anterior.
                 </p>
 <p>
 <figure>
 <img alt="Punto_en_poligono" src="../img/Punto_en_poligono.png" width="50%"/>
-<figcaption>
+<figcaption>Figura 11.9: 
                             Pertenencia de un punto al interior de un polígono
                             en función del numero de cortes entre la frontera de
                             dicho polígono y una semirecta con extremo en dicho
                             punto.
                         </figcaption>
-                        $$\label{Fig:Punto_en_poligono}$$
+                        <a id="Fig:Punto_en_poligono"></a>
                     </figure>
 </p>
 
@@ -1093,18 +1089,18 @@
                     frontera o bien la semirecta coincide en algún tramo con el
                     contorno, en cuyo caso resulta imposible el cálculo del
                     número de cortes (Figura
-                    \ref{Fig:Problema_punto_en_poligono}).
+                    <a href="#Fig:Problema_punto_en_poligono">11.10</a>).
                 </p>
 <p>
 <figure>
 <img alt="Problema_punto_en_poligono" src="../img/Problema_punto_en_poligono.png" width="45.0%"/>
-<figcaption>
+<figcaption>Figura 11.10: 
                             Problemas de la metodología para determinar si un
                             punto se encuentra en el interior de un polígono
                             cuando la semirecta coincide parcialmente con la
                             frontera.
                         </figcaption>
-                        $$\label{Fig:Problema_punto_en_poligono}$$
+                        <a id="Fig:Problema_punto_en_poligono"></a>
                     </figure>
 </p>
 <h2 id="Relaciones espaciales">Relaciones espaciales</h2>

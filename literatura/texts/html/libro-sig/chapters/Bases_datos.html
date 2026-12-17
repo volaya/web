@@ -19,7 +19,7 @@
 <body lang="es">
 <div class="main">
 <div class="g960" id="chapter">
-<h1>Bases de datos</h1>
+<h1 id="Bases_datos">Bases de datos</h1>
 
 <h2 id="Introducción">Introducción</h2>
 <p>
@@ -392,19 +392,19 @@
                     </li>
 </ul>
 <p>
-                    La figura \ref{Fig:Comparacion_BBDD} muestra una comparación
+                    La figura <a href="#Fig:Comparacion_BBDD">8.1</a> muestra una comparación
                     esquemática de los anteriores modelos de bases de datos.
                 </p>
 <p>
 <figure>
 <img alt="ComparacionModelos" src="../img/ComparacionModelos.png" width="99.0%"/>
-<figcaption>
+<figcaption>Figura 8.1: 
                             Comparación entre algunos modelos de base de datos
                             más frecuentes (adaptado de [
                             <a href="../bib.htm#USDT2001"> USDT2001 </a>
                             ]).
                         </figcaption>
-                        $$\label{Fig:Comparacion_BBDD}$$
+                        <a id="Fig:Comparacion_BBDD"></a>
                     </figure>
 </p>
 <h3 id="Bases de datos relacionales">
@@ -498,10 +498,10 @@
 <p>
 <figure>
 <img alt="ElementosModeloRelacional" src="../img/ElementosModeloRelacional.png" width="90.0%"/>
-<figcaption>
+<figcaption>Figura 8.2: 
                             Elementos del modelo relacional.
                         </figcaption>
-                        $$\label{Fig:ElementosModeloRelacional}$$
+                        <a id="Fig:ElementosModeloRelacional"></a>
                     </figure>
 </p>
 <p>
@@ -515,7 +515,7 @@
                     esquema.
                 </p>
 <p>
-                    En la figura \ref{Fig:ElementosModeloRelacional} puede verse
+                    En la figura <a href="#Fig:ElementosModeloRelacional">8.2</a> puede verse
                     un esquema de los elementos fundamentales del modelo
                     relacional.
                 </p>
@@ -573,7 +573,7 @@
                     ser utilizado como clave, este puede incorporarse al esquema
                     de la relación, añadiendo por ejemplo un nuevo atributo con
                     un código arbitrario. Un ejemplo de esto lo podemos
-                    encontrar en el cuadro \ref{Tabla:clavePrimaria}, donde se
+                    encontrar en el cuadro <a href="#Tabla:clavePrimaria">8.1</a>, donde se
                     incorpora un atributo que hace la función de clave a una
                     tabla con información sobre personas pero que no contiene el
                     DNI de estas entre esa información y, por tanto, carece de
@@ -740,7 +740,7 @@
 </tr>
 </tbody>
 </table>
-<figcaption>
+<figcaption>Tabla 8.1: 
                     Adición de un campo para crear una clave. La tabla a)
                     contiene un atributo único (DNI). La tabla b) no contiene un
                     atributo único entre sus datos, pero se añade el campo ID
@@ -748,7 +748,7 @@
                     El nombre en este caso no sirve como atributo único, ya que
                     hay dos personas en la tabla con el mismo nombre.
                 </figcaption>
-                $$\label{Tabla:clavePrimaria}$$
+                <a id="Tabla:clavePrimaria"></a>
                 <p>
                     El empleo de estas claves permite relacionar tablas entre
                     sí, siempre que estas compartan algún atributo común. Por
@@ -903,7 +903,7 @@
                         más sencillo, ocultando aspectos que no sean relevantes
                         para dicho trabajo. Procedimientos como las consultas
                         que veremos en el capítulo
-                        <a href="Consultas.html#Consultas"> Consultas </a>
+                        <a href="Consultas.html#Consultas">12</a>
                         se realizan a través del SGBD, que es quien se encarga
                         de interpretar dichas consultas, aplicarlas sobre la
                         base de datos y devolver el resultado correspondiente.
@@ -957,15 +957,15 @@
 <p>
 <figure>
 <img alt="SGBD" src="../img/SGBD.png" width="90.0%"/>
-<figcaption>
+<figcaption>Figura 8.3: 
                             Representación esquemática del papel de un Sistema
                             Gestor de Base de Datos.
                         </figcaption>
-                        $$\label{Fig:SGBD}$$
+                        <a id="Fig:SGBD"></a>
                     </figure>
 </p>
 <p>
-                    La figura \ref{Fig:SGBD} esquematiza el papel que el SGBD
+                    La figura <a href="#Fig:SGBD">8.3</a> esquematiza el papel que el SGBD
                     juega en el manejo y empleo de los datos. Tanto los
                     distintos usuarios (en el caso de nuestro supuesto de
                     gestión forestal pueden ser desde el gestor forestal al
@@ -1144,17 +1144,17 @@
 <p>
 <figure>
 <img alt="SimbolosER" src="../img/SimbolosER.png" width="100%"/>
-<figcaption>
+<figcaption>Figura 8.4: 
                             Simbología empleada en el modelo entidad--relación.
                         </figcaption>
-                        $$\label{Fig:SimbolosER}$$
+                        <a id="Fig:SimbolosER"></a>
                     </figure>
 </p>
 <p>
 <figure>
 <img alt="EjemploDiagramaER" src="../img/EjemploDiagramaER.png" width="90.0%"/>
-<figcaption>Ejemplo de diagrama E-R.</figcaption>
-                        $$\label{Fig:EjemploDiagramaER}$$
+<figcaption>Figura 8.5: Ejemplo de diagrama E-R.</figcaption>
+                        <a id="Fig:EjemploDiagramaER"></a>
                     </figure>
 </p>
 <p>
@@ -1165,7 +1165,7 @@
                     interior. Cuando un atributo es un identificador, se
                     representa con su nombre subrayado, del mismo modo que en la
                     definición de esquemas que ya vimos anteriormente (Figura
-                    \ref{Fig:SimbolosER}).
+                    <a href="#Fig:SimbolosER">8.4</a>).
                 </p>
 <p>
                     Si el número de atributos es elevado o el diagrama es
@@ -1178,7 +1178,7 @@
                     ciudades que venimos manejando, así como la relación «nacido
                     en» existente entre ambas, se expresarían según el modelo
                     entidad-relación con un diagrama tal como el mostrado en la
-                    figura \ref{Fig:EjemploDiagramaER}.
+                    figura <a href="#Fig:EjemploDiagramaER">8.5</a>.
                 </p>
 <p>
                     El modelo E-R presenta algunas limitaciones semánticas, y no
@@ -1283,14 +1283,14 @@
 </tr>
 </tbody>
 </table>
-<figcaption>
+<figcaption>Tabla 8.2: 
                     La información de las tablas
                     <tt> PERSONAS </tt>
                     y
                     <tt> CIUDADES </tt>
                     puede recogerse en una única tabla
                 </figcaption>
-                $$\label{Tabla:TablaConjunta}$$
+                <a id="Tabla:TablaConjunta"></a>
                 <p>
                     Tras el diseño lógico, el diseño físico de la base de datos
                     ha de llevar el modelo conceptual a la práctica y crear un
@@ -1315,7 +1315,7 @@
                     y
                     <tt> CIUDADES </tt>
                     , puede implementarse utilizando únicamente una tabla como
-                    la mostrada en el cuadro \ref{Tabla:TablaConjunta}. Esta
+                    la mostrada en el cuadro <a href="#Tabla:TablaConjunta">8.2</a>. Esta
                     tabla contiene la misma información que las dos tablas
                     anteriores, y en principio permite realizar operaciones
                     similares. Si quisiéramos saber la población de la ciudad
@@ -1436,7 +1436,7 @@
 <p>
                     En lugar de adentrarnos en la complejidad de las bases de
                     datos espaciales (aunque en el capítulo
-                    <a href="Consultas.html#Consultas"> Consultas </a>
+                    <a href="Consultas.html#Consultas">12</a>
                     veremos bastante más en lo que a las operaciones y
                     posibilidades de estas respecta), veremos las distintas
                     etapas que podemos encontrar a lo largo de la historia de
@@ -1556,7 +1556,7 @@
 <p>
                     Existen, por tanto, dos subsistemas encargados de la gestión
                     de los datos, cada uno de los cuales se encarga de un tipo
-                    de información (Figura \ref{Fig:ArquitecturaDual}). Esta
+                    de información (Figura <a href="#Fig:ArquitecturaDual">8.6</a>). Esta
                     arquitectura en la que datos espaciales y datos no
                     espaciales se encuentran separados tiene ciertas ventajas,
                     puesto que permite reutilizar información ya existente de
@@ -1573,11 +1573,11 @@
 <p>
 <figure>
 <img alt="ArquitecturaDual" src="../img/ArquitecturaDual.png" width="65.0%"/>
-<figcaption>
+<figcaption>Figura 8.6: 
                             Arquitectura dual con subsistemas distintos para el
                             manejo de datos espaciales y no espaciales.
                         </figcaption>
-                        $$\label{Fig:ArquitecturaDual}$$
+                        <a id="Fig:ArquitecturaDual"></a>
                     </figure>
 </p>
 <p>
@@ -1730,7 +1730,7 @@
                     se traduce en consultas más rápidas en comparación con una
                     base de datos relacional (veremos más sobre consultas en
                     bases de datos espaciales en el capítulo
-                    <a href="Consultas.html#Consultas"> Consultas </a>
+                    <a href="Consultas.html#Consultas">12</a>
                     ). Por el contrario, carece de la base matemática de esta,
                     por lo que el soporte para esas consultas es menos robusto.
                     Para saber más sobre bases de datos orientadas a objetos,

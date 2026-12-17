@@ -22,7 +22,7 @@
 <body lang="es">
 <div class="main">
 <div class="g960" id="chapter">
-<h1>
+<h1 id="Geomorfometria">
      Geomorfometría y análisis del terreno
     </h1>
 <h2 id="Introducción">
@@ -86,9 +86,7 @@
 </ol>
 <p>
      Los dos primeros puntos no son estrictamente necesarios, puesto que ya hemos visto que puede obtenerse directamente un MDE a partir de tecnologías como el LiDAR, que hace innecesario tanto la toma de datos puntuales como la interpolación en base a estos. En caso de que esta última se lleve a cabo, ya vimos en el capítulo
-     <a href="Creacion_capas_raster.html#Creacion_capas_raster">
-      Creacion_capas_raster
-     </a>
+     <a href="Creacion_capas_raster.html#Creacion_capas_raster">14</a>
      las distintas técnicas existentes, aunque en este ampliaremos esa información para tratar las consideraciones específicas que deben tenerse en cuenta cuando la variable interpolada es la elevación.
     </p>
 <h2 id="El Modelo Digital de Elevaciones">
@@ -134,16 +132,12 @@
       Burrough1986Oxford
      </a>
      ], por ejemplo, un MDE es «una representación matricial regular de la variación continua del relieve en el espacio». Al igual que ya vimos en el capítulo
-     <a href="Algebra_de_mapas.html#Algebra_de_mapas">
-      Algebra_de_mapas
-     </a>
+     <a href="Algebra_de_mapas.html#Algebra_de_mapas">21</a>
      para el caso del álgebra de mapas genérico, la estructural regular de una malla ráster favorece la implementación de algoritmos de forma eficiente y sumamente más sencilla. Los algoritmos de análisis geomorfométrico no son una excepción a esto, y las formulaciones para capas ráster son mucho más abundantes que las basadas en otros modelos de almacenamiento, existentes de igual modo.
     </p>
 <p>
      Junto a la información desarrollada en el capítulo
-     <a href="Tipos_datos.html#Tipos_datos">
-      Tipos_datos
-     </a>
+     <a href="Tipos_datos.html#Tipos_datos">5</a>
      acerca de los distintos modelos de representación espacial, podemos ampliar esta y ver cómo dichos modelos se adaptan de modo particular a la representación del relieve.
     </p>
 <p>
@@ -329,7 +323,7 @@
      Sea una función que represente a nuestro Modelo Digital de Elevaciones, de la forma.
     </p>
 <p>
-     \begin{equation} \label{Eq:Caracterizacion_MDE}
+     <a id="Eq:Caracterizacion_MDE"></a>\begin{equation} \label{Eq:Caracterizacion_MDE}
 z=f(x,y)
 \end{equation}
     </p>
@@ -351,7 +345,7 @@ z=f(x,y)
      ] (veremos en breve qué significan estos parámetros y cómo se calculan).
     </p>
 <p>
-     \begin{eqnarray}
+     <a id="Eq:Cuadratica"></a>\begin{eqnarray}
 \label{Eq:Cuadratica}
 f(x,y)&amp;=&amp;a x^2  y^2+b  x^2  y+c  x  y^2\nonumber\\&amp;&amp;+d  x^2+e  y^2\nonumber\\&amp;&amp;+f  x  y+g  x+h  y+k\nonumber\\
 \end{eqnarray}
@@ -364,7 +358,7 @@ f(x,y)&amp;=&amp;a x^2  y^2+b  x^2  y+c  x  y^2\nonumber\\&amp;&amp;+d  x^2+e  y
      ] propone el caso particular
     </p>
 <p>
-     \begin{equation} \label{Eq:Evans}
+     <a id="Eq:Evans"></a>\begin{equation} \label{Eq:Evans}
 z = \frac{{r  x^2 }}{2} + s  x  y + \frac{{t  y^2
 }}{2} + p  x + q  y + z_0 \end{equation}
     </p>
@@ -382,7 +376,7 @@ z = \frac{{r  x^2 }}{2} + s  x  y + \frac{{t  y^2
   r &amp;=&amp; (z_1  + z_3  + z_4  + z_6  + z_7  + z_9 \nonumber\\ &amp;&amp; -2(z_2  + z_5  + z_8 )) / 3
 {\Delta s}^2  \nonumber
 \end{eqnarray}
-\begin{eqnarray}
+<a id="Eq:Parametros_Evans"></a>\begin{eqnarray}
   s &amp;=&amp; \frac{{ - z_1  + z_3  + z_7  - z_9 }}{{4  {\Delta s}^2 }} \nonumber \\
   t &amp;=&amp; (z_1  + z_2  + z_3  + z_7  + z_8  + z_9  \nonumber\\ &amp;&amp; -2(z_4  + z_5  + z_6 ) / 3
 {\Delta s}^2  \nonumber \\
@@ -398,10 +392,10 @@ z = \frac{{r  x^2 }}{2} + s  x  y + \frac{{t  y^2
      <a href="../bib.htm#Zevenbergen1987ESPL">
       Zevenbergen1987ESPL
      </a>
-     ] propone utilizar la expresión completa de \ref{Eq:Cuadratica}, que expresaremos como sigue para que los cálculos posteriores resulten más sencillos:
+     ] propone utilizar la expresión completa de <a href="#Eq:Cuadratica">la ecuación anterior</a>, que expresaremos como sigue para que los cálculos posteriores resulten más sencillos:
     </p>
 <p>
-     \begin{eqnarray}
+     <a id="Eq:Zevenbergen"></a>\begin{eqnarray}
 \label{Eq:Zevenbergen}
 z &amp;=&amp; A  x^2   y^2  + B  x^2   y + C x  y^2 + \frac{{r  x^2 }}{2} \nonumber\\ &amp;&amp; + s  x  y + \frac{{t  y^2}}{2} + p  x + q  y + D\nonumber \\
 \end{eqnarray}
@@ -413,7 +407,7 @@ z &amp;=&amp; A  x^2   y^2  + B  x^2   y + C x  y^2 + \frac{{r  x^2 }}{2} \nonum
      En este caso, los valores de los coeficientes son los siguientes:
     </p>
 <p>
-     \begin{eqnarray}
+     <a id="Eq:Parametros_Zevenbergen"></a>\begin{eqnarray}
 \label{Eq:Parametros_Zevenbergen}
   p &amp;=&amp; \frac{{z_6  - z_4 }}{{2  \Delta s}} \nonumber \\
   q &amp;=&amp; \frac{{z_2  - z_8 }}{{2  \Delta s}} \nonumber \\
@@ -496,7 +490,7 @@ z &amp;=&amp; A  x^2   y^2  + B  x^2   y + C x  y^2 + \frac{{r  x^2 }}{2} \nonum
      de la superficie. El gradiente es un concepto básico del cálculo vectorial y se expresa en función de las antedichas primeras derivadas parciales, según
     </p>
 <p>
-     \begin{equation}
+     <a id="Eq:Gradiente"></a>\begin{equation}
 \label{Eq:Gradiente}
 \nabla \overline{\mathbf{Z}}=\left(\frac{\partial z}{\partial x},\frac{\partial
 z}{\partial y}\right)
@@ -512,7 +506,7 @@ z}{\partial y}\right)
      La pendiente refleja la variación máxima de la elevación y se define en función del gradiente como
     </p>
 <p>
-     \begin{equation}
+     <a id="Eq:Pendiente"></a>\begin{equation}
 \label{Eq:Pendiente}
 s=\arctan(|\nabla \overline{\mathbf{Z}}|)
 \end{equation}
@@ -524,7 +518,7 @@ s=\arctan(|\nabla \overline{\mathbf{Z}}|)
      La pendiente obtenida de la expresión anterior viene expresada en unidades angulares tales como radianes o grados, aunque es habitual hacerlo en porcentaje. Para ello, utilizamos la expresión
     </p>
 <p>
-     \begin{equation}
+     <a id="Eq:Pendiente2"></a>\begin{equation}
 \label{Eq:Pendiente2}
 s=\tan(s) \cdot 100
 \end{equation}
@@ -537,52 +531,52 @@ s=\tan(s) \cdot 100
      ], derivando la expresión dada obtenemos:
     </p>
 <p>
-     \begin{eqnarray}
+     <a id="Eq:GradienteEvansP"></a>\begin{eqnarray}
 \label{Eq:GradienteEvansP}
 \frac{\partial z}{\partial x} &amp;\approx&amp; \frac{\partial (\frac{{r  x^2 }}{2} + s  x  y + \frac{{t  y^2
 }}{2} + p  x + q  y + z_0)}{\partial x} \nonumber\\&amp;=&amp; rx + sy + p
 \end{eqnarray}
-\begin{eqnarray}
+<a id="Eq:GradienteEvansQ"></a>\begin{eqnarray}
 \label{Eq:GradienteEvansQ}
 \frac{\partial z}{\partial y} &amp;\approx&amp;\frac{\partial (\frac{{r  x^2 }}{2} + s  x  y + \frac{{t  y^2
 }}{2} + p  x + q  y + z_0)}{\partial y} \nonumber\\ &amp;=&amp; ty + sx + q
 \end{eqnarray}
     </p>
 <p>
-     El valor que buscamos es el de la celda central, que representa el origen de coordenadas. Por tanto, $x=y=0$, y según \ref{Eq:Parametros_Evans} tenemos que
+     El valor que buscamos es el de la celda central, que representa el origen de coordenadas. Por tanto, $x=y=0$, y según <a href="#Eq:Parametros_Evans">(5)</a> tenemos que
     </p>
 <p>
-     \begin{equation}
+     <a id="Eq:GradienteEvansP00"></a>\begin{equation}
 \label{Eq:GradienteEvansP00}
 p=\frac{\partial z}{\partial x}=\frac{z_3+z_6+z_9-z_1-z_4-z_7}{6
 \cdot \Delta s}
 \end{equation}
-\begin{equation}
+<a id="Eq:GradienteEvansQ00"></a>\begin{equation}
 \label{Eq:GradienteEvansQ00}
 q=\frac{\partial z}{\partial y}=\frac{z_1+z_2+z_3-z_7-z_8-z_9}{6
 \cdot \Delta s}
 \end{equation}
     </p>
 <p>
-     Con estos valores ya tenemos el vector gradiente, y aplicando la ecuación \ref{Eq:Pendiente} obtenemos el valor de la pendiente en la celda.
+     Con estos valores ya tenemos el vector gradiente, y aplicando la ecuación <a href="#Eq:Pendiente">(10)</a> obtenemos el valor de la pendiente en la celda.
     </p>
 <p>
-     \begin{equation}
+     <a id="Eq:PendienteEvans"></a>\begin{equation}
 \label{Eq:PendienteEvans}
 s=\arctan(\sqrt{p^2+q^2})
 \end{equation}
     </p>
 <p>
-     Si empleamos en su lugar el modelo introducido en \ref{Eq:Zevenbergen}, derivando y haciendo $x=y=0$, se obtiene también que
+     Si empleamos en su lugar el modelo introducido en <a href="#Eq:Zevenbergen">la ecuación anterior</a>, derivando y haciendo $x=y=0$, se obtiene también que
     </p>
 <p>
-     \begin{equation}
+     <a id="Eq:Notacion_derivadas"></a>\begin{equation}
 \label{Eq:Notacion_derivadas}
 p=\frac{\partial z}{\partial x} \ ; \ q=\frac{\partial z}{\partial y}
 \end{equation}
     </p>
 <p>
-     Y según \ref{Eq:Parametros_Zevenbergen}
+     Y según <a href="#Eq:Parametros_Zevenbergen">la ecuación anterior</a>
     </p>
 <p>
      \begin{equation}
@@ -593,15 +587,15 @@ p=\frac{\partial z}{\partial x} \ ; \ q=\frac{\partial z}{\partial y}
 \end{equation}
     </p>
 <p>
-     Como ejemplo, una capa de pendientes resultante de utilizar esta última formulación puede verse en la figura \ref{Fig:Mapa_pendiente}.
+     Como ejemplo, una capa de pendientes resultante de utilizar esta última formulación puede verse en la figura <a href="#Fig:Mapa_pendiente">18.1</a>.
     </p>
 <p>
 <figure>
 <img alt="Pendiente" src="../img/Pendiente.png" width="50.0%"/>
-<figcaption>
+<figcaption>Figura 18.1: 
        Capa de pendientes obtenida a partir del MDE
       </figcaption>
-      $$\label{Fig:Mapa_pendiente}$$
+      <a id="Fig:Mapa_pendiente"></a>
      </figure>
 </p>
 
@@ -659,7 +653,7 @@ A' = \frac{A}{\cos ({s})}
      ]:
     </p>
 <p>
-     \begin{equation}
+     <a id="Eq:Orientacion"></a>\begin{equation}
 \label{Eq:Orientacion}
 a=180 - \arctan \left( \frac{q}{p} \right) + 90 \frac{p}{|p|}
 \end{equation}
@@ -678,7 +672,7 @@ a=180 - \arctan \left( \frac{q}{p} \right) + 90 \frac{p}{|p|}
      ] propone utilizar en su lugar la siguiente fórmula:
     </p>
 <p>
-     \begin{equation}
+     <a id="Eq:Orientacion2"></a>\begin{equation}
 \label{Eq:Orientacion2}
 \begin{split}
 a = &amp;- 90 \cdot \left[1- \mathrm{sign }(q)\right] \cdot
@@ -705,15 +699,15 @@ a = &amp;- 90 \cdot \left[1- \mathrm{sign }(q)\right] \cdot
      En este caso, la orientación no está definida cuando la pendiente es nula.
     </p>
 <p>
-     La figura \ref{Fig:Mapa_orientacion} muestra una capa con valores de orientación.
+     La figura <a href="#Fig:Mapa_orientacion">18.2</a> muestra una capa con valores de orientación.
     </p>
 <p>
 <figure>
 <img alt="Orientacion" src="../img/Orientacion.png" width="50.0%"/>
-<figcaption>
+<figcaption>Figura 18.2: 
       Capa de orientaciones obtenida a partir del MDE.
      </figcaption>
-     $$\label{Fig:Mapa_orientacion}$$
+     <a id="Fig:Mapa_orientacion"></a>
      </figure>
 </p>
 
@@ -728,16 +722,16 @@ a = &amp;- 90 \cdot \left[1- \mathrm{sign }(q)\right] \cdot
      ).
     
 <p>
-     También a la hora de crear una representación gráfica de una capa de orientaciones debe tenerse en cuenta la naturaleza circular del parámetros. Nótese como en la figura \ref{Fig:Mapa_orientacion} la escala de colores también es circular, de tal modo que el valor máximo (360) tiene asociado el mismo color que el mínimo (0), ya que en realidad representan una misma orientación.
-Tanto la orientación como la pendiente pueden representarse de modo simultaneo no como una capa nueva de valores, sino mediante elementos vectoriales (líneas) que representen el gradiente, las cuales pueden acompañar a la propia capa de elevaciones a partir de la cual se calculan (Figura \ref{Fig:Representacion_gradiente}).
+     También a la hora de crear una representación gráfica de una capa de orientaciones debe tenerse en cuenta la naturaleza circular del parámetros. Nótese como en la figura <a href="#Fig:Mapa_orientacion">18.2</a> la escala de colores también es circular, de tal modo que el valor máximo (360) tiene asociado el mismo color que el mínimo (0), ya que en realidad representan una misma orientación.
+Tanto la orientación como la pendiente pueden representarse de modo simultaneo no como una capa nueva de valores, sino mediante elementos vectoriales (líneas) que representen el gradiente, las cuales pueden acompañar a la propia capa de elevaciones a partir de la cual se calculan (Figura <a href="#Fig:Representacion_gradiente">18.3</a>).
     </p>
 <p>
 <figure>
 <img alt="Representacion_gradiente" src="../img/Representacion_gradiente.png" width="65.0%"/>
-<figcaption>
+<figcaption>Figura 18.3: 
        Representación del gradiente mediante elementos lineales. Para una mejor interpretación se han añadido curvas de nivel cada 10 metros.
       </figcaption>
-      $$\label{Fig:Representacion_gradiente}$$
+      <a id="Fig:Representacion_gradiente"></a>
      </figure>
 </p>
 <p>
@@ -767,15 +761,15 @@ Tanto la orientación como la pendiente pueden representarse de modo simultaneo 
      <a href="../bib.htm#Horn1981IEEE">
       Horn1981IEEE
      </a>
-     ], tal y como puede verse en la figura \ref{Fig:Relieve_sombreado}. Empleando transparencias, puede reflejarse en una única imagen la información de una capa ráster y el relieve subyacente.
+     ], tal y como puede verse en la figura <a href="#Fig:Relieve_sombreado">18.4</a>. Empleando transparencias, puede reflejarse en una única imagen la información de una capa ráster y el relieve subyacente.
     </p>
 <p>
 <figure>
 <img alt="Relieve_sombreado" src="../img/Relieve_sombreado.png" width="100%"/>
-<figcaption>
+<figcaption>Figura 18.4: 
        Utilización de una capa de relieve sombreado para mejorar la visualización de una imagen aérea.
       </figcaption>
-      $$\label{Fig:Relieve_sombreado}$$
+      <a id="Fig:Relieve_sombreado"></a>
      </figure>
 </p>
 <p>
@@ -786,7 +780,7 @@ Tanto la orientación como la pendiente pueden representarse de modo simultaneo 
      ]:
     </p>
 <p>
-     \begin{eqnarray}
+     <a id="Eq:Insolacion"></a>\begin{eqnarray}
 \label{Eq:Insolacion}
 F &amp;=&amp; \frac{100\tan(s)}{\sqrt{1+\tan^2(s)}} \nonumber\\ &amp;&amp; \cdot \left [
 \frac{\sin(\theta)}{\tan(s)}-\cos(\theta) \sin(\phi-a) \right ] \nonumber\\
@@ -814,15 +808,15 @@ F &amp;=&amp; \frac{100\tan(s)}{\sqrt{1+\tan^2(s)}} \nonumber\\ &amp;&amp; \cdot
      se detallará lo necesario para llevar a cabo este análisis.
     </p>
 <p>
-     En la figura \ref{Fig:Visibilidad_insolacion} puede verse esto gráficamente.
+     En la figura <a href="#Fig:Visibilidad_insolacion">18.5</a> puede verse esto gráficamente.
     </p>
 <p>
 <figure>
 <img alt="Visibilidad_insolacion" src="../img/Visibilidad_insolacion.png" width="90.0%"/>
-<figcaption>
+<figcaption>Figura 18.5: 
        Zonas en sombra (a) frente a zonas bajo insolación (b), por comparación entre el perfil del terreno y la línea de visión entre la celda problema y el Sol.
       </figcaption>
-      $$\label{Fig:Visibilidad_insolacion}$$
+      <a id="Fig:Visibilidad_insolacion"></a>
      </figure>
 </p>
 <p>
@@ -941,25 +935,25 @@ E=E_0\sum^n_{i=1}\frac{\cos \sigma}{\cos(\pi/2-\gamma_s)}
      <i>
       sección normal
      </i>
-     (Figura \ref{Fig:Seccion_normal}), sobre la cual se estudia la curvatura. La curvatura de la curva plana que representa la sección normal es el inverso del radio del circulo que se ajusta a la curva en el punto dado (Figura \ref{Fig:Concepto_curvatura}). Por tanto, tiene dimensiones  [L$^{-1}$].
+     (Figura <a href="#Fig:Seccion_normal">18.6</a>), sobre la cual se estudia la curvatura. La curvatura de la curva plana que representa la sección normal es el inverso del radio del circulo que se ajusta a la curva en el punto dado (Figura <a href="#Fig:Concepto_curvatura">18.7</a>). Por tanto, tiene dimensiones  [L$^{-1}$].
     </p>
 <p>
 <figure>
 <img alt="Seccion_normal" src="../img/Seccion_normal.png" width="40.0%"/>
-<figcaption>
+<figcaption>Figura 18.6: 
        Una sección normal es la resultante de la intersección de la superficie con un plano que contiene al vector normal a esta en un punto.
       </figcaption>
-      $$\label{Fig:Seccion_normal}$$
+      <a id="Fig:Seccion_normal"></a>
      </figure>
 </p>
 
 <p>
 <figure>
 <img alt="Concepto_curvatura" src="../img/Concepto_curvatura.png" width="50%"/>
-<figcaption>
+<figcaption>Figura 18.7: 
       La curvatura es el inverso del radio ($1/R$)  del círculo que ajusta a la curva en un punto dado. Por convención, es positiva en el caso convexo ($R_2 &gt; 0$) y negativa en el concavo ($R_1 &lt; 0$).
      </figcaption>
-     $$\label{Fig:Concepto_curvatura}$$
+     <a id="Fig:Concepto_curvatura"></a>
      </figure>
 </p>
 
@@ -967,7 +961,7 @@ E=E_0\sum^n_{i=1}\frac{\cos \sigma}{\cos(\pi/2-\gamma_s)}
      Matemáticamente, la curvatura $k$ de la curva $z(x)$ viene dada por:
     </p>
 <p>
-     \begin{equation}
+     <a id="Eq:Curvatura_curva"></a>\begin{equation}
 \label{Eq:Curvatura_curva}
 k=\frac{\frac{\mathrm{d}^2 z}{\mathrm{d}z^2}}{\left [ 1 + \left (
 \frac{\mathrm{d}y}{\mathrm{d}x} \right )^2 \right ]^{1.5}}
@@ -977,10 +971,10 @@ k=\frac{\frac{\mathrm{d}^2 z}{\mathrm{d}z^2}}{\left [ 1 + \left (
      De entre los planos que pueden tomarse, algunos aportan más información que otros. Los planos normales a la superficie que son paralelo y normal a la curva de nivel (mutuamente ortogonales) resultan de especial interés. Estos definen, respectivamente, las curvaturas denominadas horizontal y vertical.
     </p>
 <p>
-     Junto con la notación introducida en \ref{Eq:Notacion_derivadas}, utilizaremos la siguiente para simplificar las expresiones:
+     Junto con la notación introducida en <a href="#Eq:Notacion_derivadas">(17)</a>, utilizaremos la siguiente para simplificar las expresiones:
     </p>
 <p>
-     \begin{eqnarray}
+     <a id="Eq:Notacion_derivadas2"></a>\begin{eqnarray}
 \label{Eq:Notacion_derivadas2}
 r=\frac{\partial^2 z}{\partial x^2}; \qquad s=\frac{\partial^2
 z}{\partial x \partial y}; \qquad t=\frac{\partial^2 z}{\partial y^2}\nonumber\\
@@ -1002,7 +996,7 @@ z}{\partial x \partial y}; \qquad t=\frac{\partial^2 z}{\partial y^2}\nonumber\\
      .
     </p>
 <p>
-     Empleando la notación de \ref{Eq:Notacion_derivadas2}, la fórmula de la curvatura vertical es la siguiente [
+     Empleando la notación de <a href="#Eq:Notacion_derivadas2">la ecuación anterior</a>, la fórmula de la curvatura vertical es la siguiente [
      <a href="../bib.htm#Evans1972Harper">
       Evans1972Harper
      </a>
@@ -1013,7 +1007,7 @@ z}{\partial x \partial y}; \qquad t=\frac{\partial^2 z}{\partial y^2}\nonumber\\
      ]:
     </p>
 <p>
-     \begin{equation}
+     <a id="Eq:Curvatura_vertical"></a>\begin{equation}
 \label{Eq:Curvatura_vertical}
 {kv}=\frac{-p^2 \cdot r+2  p  q  r  s+q^2
 t}{(p^2+q^2)  \sqrt{(1+p^2+q^2)^3}}
@@ -1033,7 +1027,7 @@ t}{(p^2+q^2)  \sqrt{(1+p^2+q^2)^3}}
      ]:
     </p>
 <p>
-     \begin{equation}
+     <a id="Eq:Curvatura_horizontal"></a>\begin{equation}
 \label{Eq:Curvatura_horizontal}
 kh=-\frac{q^2  r- p  q  s+p^2  t}{(p^2+q^2)\sqrt{1+p^2+q^2}}
 \end{equation}
@@ -1152,7 +1146,7 @@ La forma más simple de calcular la rugosidad es empleando la desviación típic
      :
     </p>
 <p>
-     \begin{equation}
+     <a id="Eq:chA06:RoughnessHobson"></a>\begin{equation}
 \label{Eq:chA06:RoughnessHobson}
 R = \frac{{\sqrt {\left( {\sum\limits_{i = 1}^n {{\rm X}_i } } \right)^2  + \left( {\sum\limits_{i = 1}^n {{\rm Y}_i } } \right)^2  + \left( {\sum\limits_{i = 1}^n {{\rm Z}_i } } \right)^2 } }}{n}
 \end{equation}
@@ -1161,7 +1155,7 @@ R = \frac{{\sqrt {\left( {\sum\limits_{i = 1}^n {{\rm X}_i } } \right)^2  + \lef
      siendo $n$ el número de celdas en la ventana de análisis y ${\rm X}_i, {\rm Y}_i$ y ${\rm Z}_i$ las componentes del vector unitario normal a la superficie en cada una de dichas celdas. Estas pueden calcularse a partir de la pendiente y la orientación según las expresiones:
     </p>
 <p>
-     \begin{eqnarray}
+     <a id="Eq:RugosidadHobson1"></a>\begin{eqnarray}
 \label{Eq:RugosidadHobson1}
 {\rm X}_i&amp;=&amp;\sin (s) \cdot \cos (a)\nonumber\\
 {\rm Y}_i&amp;=&amp;\sin (s) \cdot \sin (a)\nonumber\\
@@ -1215,7 +1209,7 @@ R = \frac{{\sqrt {\left( {\sum\limits_{i = 1}^n {{\rm X}_i } } \right)^2  + \lef
      El proceso de cálculo de la dirección de flujo es sencillo, y requiere únicamente el cálculo de una pendiente entre la celda central y las 8 circundantes, la cual se evalúa mediante la expresión
     </p>
 <p>
-     \begin{equation}
+     <a id="Eq:Pendiente_D8"></a>\begin{equation}
 \label{Eq:Pendiente_D8}
 \gamma=\frac{z_5-z_i}{l}; \qquad z = 1, … , 9 ; \qquad i \neq 5
 \end{equation}
@@ -1227,25 +1221,25 @@ R = \frac{{\sqrt {\left( {\sum\limits_{i = 1}^n {{\rm X}_i } } \right)^2  + \lef
      La principal ventaja del método, su simplicidad, es también su principal defecto. La discretización de las direcciones en múltiplos de 45° hace que flujos que presenten rutas ciertamente distintas (con diferencias en orientación tan importantes como esos mismos 45°) puedan quedar englobados dentro de un misma dirección, ya que la dirección real resulta truncada para encajar dentro de uno de los intervalos.
     </p>
 <p>
-     La aparición de segmentos rectilíneos paralelos en zonas llanas (Figura \ref{Fig:Lineas_paralelas_D8}) o la acumulación de errores en pendientes monótonas (\ref{Fig:Acumulacion_error_D8}), son, entre otras, algunas de las consecuencias indeseadas de lo anterior.
+     La aparición de segmentos rectilíneos paralelos en zonas llanas (Figura <a href="#Fig:Lineas_paralelas_D8">18.9</a>) o la acumulación de errores en pendientes monótonas (<a href="#Fig:Acumulacion_error_D8">18.8</a>), son, entre otras, algunas de las consecuencias indeseadas de lo anterior.
     </p>
 <p>
 <figure>
 <img alt="Acumulacion_error_D8" src="../img/Acumulacion_error_D8.png" width="40.0%"/>
-<figcaption>
+<figcaption>Figura 18.8: 
        Propagación de errores de dirección en el modelo D8.La flecha señala la dirección real de la pendiente y las celdas sombreadas la dirección de flujo calculada
       </figcaption>
-      $$\label{Fig:Acumulacion_error_D8}$$
+      <a id="Fig:Acumulacion_error_D8"></a>
      </figure>
 </p>
 
 <p>
 <figure>
 <img alt="Lineas_paralelas_D8" src="../img/Lineas_paralelas_D8.png" width="50%"/>
-<figcaption>
+<figcaption>Figura 18.9: 
       Líneas paralelas de flujo como resultado de la aplicación del modelo D8
      </figcaption>
-     $$\label{Fig:Lineas_paralelas_D8}$$
+     <a id="Fig:Lineas_paralelas_D8"></a>
      </figure>
 </p>
 
@@ -1286,7 +1280,7 @@ p_1= 1 - \frac{15}{45}=\frac{2}{3} \quad &amp;,&amp; \quad p_2=1 - \frac{30}{45}
      ], en el cual el flujo en lugar de verter hacia una única celda, se reparte entre las circundantes. La proporción de flujo asignada a cada una de las 8 celdas vecinas viene dada por
     </p>
 <p>
-     \begin{equation}
+     <a id="Eq:FD8"></a>\begin{equation}
 \label{Eq:FD8}
 f_m=\frac{(\tan s_m)^x}{\sum_{i=1}^{8}(\tan s_i)^x}
 \end{equation}
@@ -1297,13 +1291,13 @@ f_m=\frac{(\tan s_m)^x}{\sum_{i=1}^{8}(\tan s_i)^x}
       Pilesjo1997Geoinf
      </a>
      ] demuestra que este es un valor óptimo, especialmente en terrenos convexos. Autores como [
-     <a href="../bib.htm#Holmgren1994Hydroproc">
+     <a href="../bib.htm#Holmgren1994HydroProc">
       Holmgren1994Hydroproc
      </a>
      ] recomiendan el uso de valores entre 4 y 6, considerando que de este modo se obtiene un adecuado equilibrio entre los enfoques anteriormente comentados.
     </p>
 <p>
-     Por otra parte, los valores de las tangentes pueden obtenerse sencillamente según lo expresado en \ref{Eq:Pendiente_D8}. Sólo deben emplearse aquellas tangentes que sean positivas, esto es, que representen ángulos entre la celda central y celdas de inferior elevación, pues es exclusivamente hacia estas hacia donde va a desplazarse el flujo.
+     Por otra parte, los valores de las tangentes pueden obtenerse sencillamente según lo expresado en <a href="#Eq:Pendiente_D8">(39)</a>. Sólo deben emplearse aquellas tangentes que sean positivas, esto es, que representen ángulos entre la celda central y celdas de inferior elevación, pues es exclusivamente hacia estas hacia donde va a desplazarse el flujo.
     </p>
 <p>
      [
@@ -1331,7 +1325,7 @@ f_b=\frac{\phi_a}{\phi_a+\phi_b}
      siendo $f_a$ y $f_b$ las proporciones de flujo que deben asignarse a cada celda de las anteriores, y $\phi_a$ y $\phi_b$ las diferencias angulares entre la orientación y las direcciones marcadas por dichas celdas.
     </p>
 <p>
-     Aunque muy poco habituales, existen asimismo metodologías no basadas en el modelo D8, en las cuales el flujo no se desplaza entre los centros de una celda y las de su entorno, sino libremente a través de toda la celda sin restringirse a su punto central (Figura \ref{Fig:KRA}). El modelo KRA (
+     Aunque muy poco habituales, existen asimismo metodologías no basadas en el modelo D8, en las cuales el flujo no se desplaza entre los centros de una celda y las de su entorno, sino libremente a través de toda la celda sin restringirse a su punto central (Figura <a href="#Fig:KRA">18.10</a>). El modelo KRA (
      <i>
       Kinematic Routing Algorithm
      </i>
@@ -1352,7 +1346,7 @@ f_b=\frac{\phi_a}{\phi_a+\phi_b}
 <p>
 <figure>
 <img alt="KRAD8" src="../img/KRAD8.png" width="40.0%"/>
-<figcaption>
+<figcaption>Figura 18.10: 
        Cálculo de dirección de flujo según Kinematic Routing Algorithm (KRA)[
        <a href="../bib.htm#Lea1992Chapman">
         Lea1992Chapman
@@ -1363,7 +1357,7 @@ f_b=\frac{\phi_a}{\phi_a+\phi_b}
        </a>
        ] (trazo grueso)
       </figcaption>
-      $$\label{Fig:KRA}$$
+      <a id="Fig:KRA"></a>
      </figure>
 </p>
 
@@ -1414,15 +1408,15 @@ f_b=\frac{\phi_a}{\phi_a+\phi_b}
      </li>
 </ul>
 <p>
-     Respecto a la primera, podemos asimilar la dirección de flujo de la celda a la tendencia en ese sentido de las celdas que vierten sobre ella. Trabajando sobre la metodología del D8 para ello, y entendiendo cada dirección de flujo como un vector que une el centro de la celda origen con el de aquella sobre la que vierte su flujo, una simple suma vectorial de los vectores que representan dichos flujos dará lugar a un nuevo vector, el cual puede utilizarse como dirección de flujo (Figura \ref{Fig:Zonas_planas_dir_flujo}).
+     Respecto a la primera, podemos asimilar la dirección de flujo de la celda a la tendencia en ese sentido de las celdas que vierten sobre ella. Trabajando sobre la metodología del D8 para ello, y entendiendo cada dirección de flujo como un vector que une el centro de la celda origen con el de aquella sobre la que vierte su flujo, una simple suma vectorial de los vectores que representan dichos flujos dará lugar a un nuevo vector, el cual puede utilizarse como dirección de flujo (Figura <a href="#Fig:Zonas_planas_dir_flujo">18.11</a>).
     </p>
 <p>
 <figure>
 <img alt="Zonas_planas_dir_flujo" src="../img/Zonas_planas_dir_flujo.png" width="30.0%"/>
-<figcaption>
+<figcaption>Figura 18.11: 
       Cálculo de dirección de flujo sobre una celda llana (en trazo grueso) como suma vectorial de las direcciones de las celdas que vierten sobre la misma (en trazo fino).
      </figcaption>
-     $$\label{Fig:Zonas_planas_dir_flujo}$$
+     <a id="Fig:Zonas_planas_dir_flujo"></a>
      </figure>
 </p>
 <p>
@@ -1436,19 +1430,19 @@ f_b=\frac{\phi_a}{\phi_a+\phi_b}
      <a href="../bib.htm#Jenson1988PERS">
       Jenson1988PERS
      </a>
-     ] propone una filosofía opuesta empleando las celdas hacia las que vierte la zona llana y que tengan por sí mismas un flujo bien definido. Con ellas, aplicando un proceso iterativo similar al anterior, se define el flujo de las celdas circundantes a las mismas encaminándolo hacia ellas y continuando de este modo hacia las restantes celdas hasta completar la totalidad de la zona llana (Figura \ref{Fig:Zonas_planas_dir_flujo_jenson})
+     ] propone una filosofía opuesta empleando las celdas hacia las que vierte la zona llana y que tengan por sí mismas un flujo bien definido. Con ellas, aplicando un proceso iterativo similar al anterior, se define el flujo de las celdas circundantes a las mismas encaminándolo hacia ellas y continuando de este modo hacia las restantes celdas hasta completar la totalidad de la zona llana (Figura <a href="#Fig:Zonas_planas_dir_flujo_jenson">18.12</a>)
 
     <p>
 <figure>
 <img alt="Zonas_planas_dir_flujo_jenson" src="../img/Zonas_planas_dir_flujo_jenson.png" width="60%"/>
-<figcaption>
+<figcaption>Figura 18.12: 
        Cálculo de direcciones de flujo sobre zonas llanas según [
        <a href="../bib.htm#Jenson1988PERS">
         Jenson1988PERS
        </a>
        ]. La malla de la izquierda representa las alturas del MDE, donde se aprecia la zona llana de elevación 1 (en gris). Las mallas sucesivas presentan las etapas del proceso iterativo de asignación de direcciones de flujo a partir del punto de salida.
       </figcaption>
-     $$\label{Fig:Zonas_planas_dir_flujo_jenson}$$
+     <a id="Fig:Zonas_planas_dir_flujo_jenson"></a>
      </figure>
 </p>
 
@@ -1462,19 +1456,19 @@ f_b=\frac{\phi_a}{\phi_a+\phi_b}
      ] propone establecer dicha modificación aplicando los conceptos de las dos soluciones anteriores. Es decir, considerando que el flujo sigue la dirección marcada por las celdas aguas arriba, alejándose de las zonas altas, y confluyendo hacia la dirección señalada por las celdas aguas abajo.
     </p>
 <p>
-     Para ello, define dos capas de elevaciones modificadas, una reflejando cada uno de los fenómenos anteriores (alejamiento de las zonas altas y direccionamiento hacia las zonas bajas), la suma de las cuales da lugar al MDE modificado sin zonas llanas (Figura \ref{Fig:Zonas_planas_dir_flujo_garbrecht})
+     Para ello, define dos capas de elevaciones modificadas, una reflejando cada uno de los fenómenos anteriores (alejamiento de las zonas altas y direccionamiento hacia las zonas bajas), la suma de las cuales da lugar al MDE modificado sin zonas llanas (Figura <a href="#Fig:Zonas_planas_dir_flujo_garbrecht">18.13</a>)
     </p>
 <p>
 <figure>
 <img alt="Zonas_planas_dir_flujo_garbrecht" src="../img/Zonas_planas_dir_flujo_garbrecht.png" width="60%"/>
-<figcaption>
+<figcaption>Figura 18.13: 
       Modificación del MDE para el cálculo de direcciones de flujo sobre zonas llanas según [
       <a href="../bib.htm#Garbrecht1997JH">
        Garbrecht1997JH
       </a>
       ]. De izquierda a derecha y de arriba a abajo: elevaciones originales, modificación de elevaciones según los dos supuestos considerados y elevaciones finales resultantes.
      </figcaption>
-     $$\label{Fig:Zonas_planas_dir_flujo_garbrecht}$$
+     <a id="Fig:Zonas_planas_dir_flujo_garbrecht"></a>
      </figure>
 </p>
 <h4 id="Depresiones">
@@ -1541,15 +1535,15 @@ f_b=\frac{\phi_a}{\phi_a+\phi_b}
      Al aplicar alguno de los algoritmos anteriores, obtenemos sobre la depresión una zona plana de cota fija, suficiente para que el flujo pueda conducirse fuera de esta con los algoritmos habituales. El MDE resultante puede modificarse nuevamente aplicando los algoritmos ya explicados para la eliminación de zonas llanas, obteniéndose así un nuevo MDE ya hidrológicamente correcto.
     </p>
 <p>
-     La figura \ref{Fig:Llenado_depresiones} presenta un esquema comparativo de los diferentes resultados que se obtienen mediante la aplicación de un simple llenado y de la consideración conjunta de llenado y apertura.
+     La figura <a href="#Fig:Llenado_depresiones">18.14</a> presenta un esquema comparativo de los diferentes resultados que se obtienen mediante la aplicación de un simple llenado y de la consideración conjunta de llenado y apertura.
     </p>
 <p>
 <figure>
 <img alt="Llenado_depresiones" src="../img/Llenado_depresiones.png" width="95.0%"/>
-<figcaption>
+<figcaption>Figura 18.14: 
        De derecha a izquierda, elevaciones originales, eliminación de la depresión mediante llenado, y eliminación de la depresión mediante llenado y modificación de celdas obstáculo. En negro, celda de desagüe. En gris, celdas modificadas.
       </figcaption>
-      $$\label{Fig:Llenado_depresiones}$$
+      <a id="Fig:Llenado_depresiones"></a>
      </figure>
 </p>
 <p>
@@ -1560,19 +1554,19 @@ f_b=\frac{\phi_a}{\phi_a+\phi_b}
      ] propone una solución con un planteamiento radicalmente opuesto. En este caso el algoritmo trabaja «inundando» la totalidad el MDE —elevando la cota de todo él como si hubiera un exceso de agua a lo largo de toda su extensión— y posteriormente retirando dicha capa de agua a excepción de en las depresiones, donde esta se queda y las llena, eliminándolas así.
     </p>
 <p>
-     La figura (\ref{Fig:Planchon}) muestra un sencillo esquema del funcionamiento de esta formulación.
+     La figura (<a href="#Fig:Planchon">18.15</a>) muestra un sencillo esquema del funcionamiento de esta formulación.
     </p>
 <p>
 <figure>
 <img alt="Depresiones_planchon" src="../img/Depresiones_planchon.png" width="85.0%"/>
-<figcaption>
+<figcaption>Figura 18.15: 
        Eliminación de depresiones según [
        <a href="../bib.htm#Planchon2001Catena">
         Planchon2001Catena
        </a>
        ].
       </figcaption>
-      $$\label{Fig:Planchon}$$
+      <a id="Fig:Planchon"></a>
      </figure>
 </p>
 <h3 id="Área acumulada y parámetros derivados">
@@ -1585,19 +1579,19 @@ f_b=\frac{\phi_a}{\phi_a+\phi_b}
      Para una celda cualquiera, su flujo va a desplazarse por efecto de la gravedad a una o varias (en función del método empleado) de sus celdas vecinas. Estas celdas que reciben el flujo lo desplazaran a su vez a las inferiores, y así sucesivamente. El área acumulada de una celda particular representa el área total de aquellas celdas cuyos flujos, siguiendo este mecanismo, acabaran pasando por dicha celda problema. En el caso del D8, se considera que todo el área de la celda es aportada a la celda inferior. En los métodos de flujo bidimensional, como vimos, solo una fracción es aportada a cada una de las inferiores.
     </p>
 <p>
-     El D8 es, por su simplicidad, el más didáctico de los métodos, y permite comprender visualmente el concepto de este parámetro (Figura \ref{Fig:Area_acumulada_D8}).
+     El D8 es, por su simplicidad, el más didáctico de los métodos, y permite comprender visualmente el concepto de este parámetro (Figura <a href="#Fig:Area_acumulada_D8">18.16</a>).
     </p>
 <p>
 <figure>
 <img alt="Area_acumulada_D8" src="../img/Area_acumulada_D8.png" width="50.0%"/>
-<figcaption>
+<figcaption>Figura 18.16: 
        El área acumulada de una celda dada (en rojo) es la suma de las áreas de las celdas conectadas con esta y situadas aguas arriba (en azul). Los trazos indican la conectividad entre celdas según el modelo D8
       </figcaption>
-      $$\label{Fig:Area_acumulada_D8}$$
+      <a id="Fig:Area_acumulada_D8"></a>
      </figure>
 </p>
 <p>
-     La diferencia entre los métodos de asignación de direcciones de flujo se ve de forma gráfica al calcular el área acumulada empleando cada uno de ellos. La figura \ref{Fig:Diferencias_metodos_area_acumulada} muestra los valores de área acumulada para una superficie generada artificialmente con forma de cono, calculados estos con cada uno de los métodos explicados en
+     La diferencia entre los métodos de asignación de direcciones de flujo se ve de forma gráfica al calcular el área acumulada empleando cada uno de ellos. La figura <a href="#Fig:Diferencias_metodos_area_acumulada">18.17</a> muestra los valores de área acumulada para una superficie generada artificialmente con forma de cono, calculados estos con cada uno de los métodos explicados en
      <a href="Geomorfometria.html#Direcciones_flujo">
       Direcciones_flujo
      </a>
@@ -1606,18 +1600,18 @@ f_b=\frac{\phi_a}{\phi_a+\phi_b}
 <p>
 <figure>
 <img alt="Diferencias_metodos_area_acumulada" src="../img/Diferencias_metodos_area_acumulada.png" width="80%"/>
-<figcaption>
+<figcaption>Figura 18.17: 
        Representación del área acumulada sobre un cono circular según los principales algoritmos de asignación de direcciones de flujo (adaptado de [
        <a href="../bib.htm#Conrad2007phd">
         Conrad2007phd
        </a>
        ])
       </figcaption>
-      $$\label{Fig:Diferencias_metodos_area_acumulada}$$
+      <a id="Fig:Diferencias_metodos_area_acumulada"></a>
      </figure>
 </p>
 <p>
-     En la figura \ref{Fig:Area_acumulada} puede verse una capa de área acumulada calculada a partir de un MDE. Como se dijo en
+     En la figura <a href="#Fig:Area_acumulada">18.18</a> puede verse una capa de área acumulada calculada a partir de un MDE. Como se dijo en
      <a href="Algebra_de_mapas.html#Funciones_locales">
       Funciones_locales
      </a>
@@ -1625,10 +1619,10 @@ f_b=\frac{\phi_a}{\phi_a+\phi_b}
     </p>
 <p>
 <img alt="Area_acumulada" src="../img/Area_acumulada.png" width="50.0%"/>
-<figcaption>
+<figcaption>Figura 18.18: 
       Capa de área acumulada. Se ha utilizado una representación logarítmica para aumentar la información visual proporcionada por la imagen.
      </figcaption>
-     $$\label{Fig:Area_acumulada}$$
+     <a id="Fig:Area_acumulada"></a>
      
 </p>
 <p>
@@ -1712,15 +1706,15 @@ f_b=\frac{\phi_a}{\phi_a+\phi_b}
      La elección de un umbral debe realizarse de tal modo que la red de drenaje coincida en la mayor medida posible con la realidad fisiográfica, tanto en la coincidencia de las cabeceras con los puntos reales de nacimiento de los cauces como en el numero de estos.
     </p>
 <p>
-     La figura \ref{Fig:Red_drenaje} muestra tres capas con redes de drenaje extraídas aplicando distintos valores de umbral.
+     La figura <a href="#Fig:Red_drenaje">18.19</a> muestra tres capas con redes de drenaje extraídas aplicando distintos valores de umbral.
     </p>
 <p>
 <figure>
 <img alt="Red_drenaje" src="../img/Red_drenaje.png" width="100%"/>
-<figcaption>
+<figcaption>Figura 18.19: 
        Redes de drenaje extraídas para umbrales de area acumulada de 10ha (a), 1ha (b) y 0,1ha (c)
       </figcaption>
-      $$\label{Fig:Red_drenaje}$$
+      <a id="Fig:Red_drenaje"></a>
      </figure>
 </p>
 <p>
@@ -1774,19 +1768,19 @@ A'=a's^\alpha
      ] basado en una matriz $2\times 2$ que se desplaza a lo largo de todas las celdas de la malla. En cada punto, de las $4$ celdas que componen dicha matriz se señala sobre una nueva malla la celda de mayor elevación. Una vez que se ha desplazado la submalla $2\times 2$ a lo largo del todo el MDE, las celdas que no han sido señaladas representan las celdas de valle cuya influencia debe ser considerada.
     </p>
 <p>
-     La figura \ref{Fig:Celdas_concavas_peucker} muestra gráficamente la aplicación del algoritmo de localización de celdas cóncavas.
+     La figura <a href="#Fig:Celdas_concavas_peucker">18.20</a> muestra gráficamente la aplicación del algoritmo de localización de celdas cóncavas.
     </p>
 <p>
 <figure>
 <img alt="Celdas_concavas_peucker" src="../img/Celdas_concavas_peucker.png" width="90.0%"/>
-<figcaption>
+<figcaption>Figura 18.20: 
        Identificación de celdas de valle según [
        <a href="../bib.htm#Peuker1975CGIP">
         Peuker1975CGIP
        </a>
        ]. En cada pasada se señala la celda más elevada de cada cuatro. Las celdas no señaladas al final del proceso constituyen las celdas de valle.
       </figcaption>
-      $$\label{Fig:Celdas_concavas_peucker}$$
+      <a id="Fig:Celdas_concavas_peucker"></a>
      </figure>
 </p>
 <p>
@@ -1818,14 +1812,14 @@ A'=a's^\alpha
      Delimitación. Cuencas y subcuencas
     </h4>
 <p>
-     Con el conocimiento de las direcciones de flujo y las conexiones entre celdas, el procedimiento para delinear una cuenca vertiente no difiere mucho del cálculo del área acumulada para una celda. Al igual que sucedía en la extracción de cauces, lo general es aplicar el método D8, ya que da lugar a cuencas bien definidas, que pueden representarse mediante capas ráster con dos únicos valores, uno para las celdas que pertenecen a la cuenca vertiente y otro para las que no. Si se aplica otra metodología tal como D$\infty$ o FD8, al dividirse el flujo entre las celdas circundantes, pueden existir celdas que aporten su flujo a la cuenca pero no de forma completa, con lo que su pertenencia a la misma no lo es en el mismo grado que las restantes. La figura \ref{Fig:Comparacion_metodos_cuencas} muestra gráficamente la diferencia entre las cuencas obtenidas utilizando los métodos D8 y FD8 respectivamente.
+     Con el conocimiento de las direcciones de flujo y las conexiones entre celdas, el procedimiento para delinear una cuenca vertiente no difiere mucho del cálculo del área acumulada para una celda. Al igual que sucedía en la extracción de cauces, lo general es aplicar el método D8, ya que da lugar a cuencas bien definidas, que pueden representarse mediante capas ráster con dos únicos valores, uno para las celdas que pertenecen a la cuenca vertiente y otro para las que no. Si se aplica otra metodología tal como D$\infty$ o FD8, al dividirse el flujo entre las celdas circundantes, pueden existir celdas que aporten su flujo a la cuenca pero no de forma completa, con lo que su pertenencia a la misma no lo es en el mismo grado que las restantes. La figura <a href="#Fig:Comparacion_metodos_cuencas">18.21</a> muestra gráficamente la diferencia entre las cuencas obtenidas utilizando los métodos D8 y FD8 respectivamente.
     </p>
 <p>
 <img alt="Comparacion_metodos_cuencas" src="../img/Comparacion_metodos_cuencas.png" width="60.0%"/>
-<figcaption>
+<figcaption>Figura 18.21: 
       Comparación entre una cuenca calculada mediante el método FD8 (a) y otra aplicando el método D8 (b). Las celdas en color gris solo aportan parte de su flujo a la unidad hidrológica. El punto rojo señala el punto de cierre.
      </figcaption>
-     $$\label{Fig:Comparacion_metodos_cuencas}$$
+     <a id="Fig:Comparacion_metodos_cuencas"></a>
      
 </p>
 <p>
@@ -1880,15 +1874,15 @@ A'=a's^\alpha
      , la capa con la cuenca puede usarse como máscara para limitar las celdas con valores válidos de una determinada variable a aquellas dentro de la cuenca. Haciendo esto, el histograma de frecuencia de estos valores o una curva hipsográfica calculada con ellos sirve como descriptor de la cuenca.
     </p>
 <p>
-     Un parámetro de interés es la distancia de flujo desde cada celda hasta el punto de salida. Suponiendo una velocidad media en las celdas de la cuenca, estas distancias pueden convertirse en tiempos de salida. La estimación de la velocidad constante puede hacerse, por ejemplo, utilizando el tiempo de concentración de la cuenca. El histograma de frecuencias de estos puede emplearse para obtener un hidrograma unitario de la cuenca (Figura \ref{Fig:Tiempos_salida}).
+     Un parámetro de interés es la distancia de flujo desde cada celda hasta el punto de salida. Suponiendo una velocidad media en las celdas de la cuenca, estas distancias pueden convertirse en tiempos de salida. La estimación de la velocidad constante puede hacerse, por ejemplo, utilizando el tiempo de concentración de la cuenca. El histograma de frecuencias de estos puede emplearse para obtener un hidrograma unitario de la cuenca (Figura <a href="#Fig:Tiempos_salida">18.22</a>).
     </p>
 <p>
 <figure>
 <img alt="Tiempo_salida" src="../img/Tiempo_salida.png" width="90.0%"/>
-<figcaption>
+<figcaption>Figura 18.22: 
        a) Capa de tiempos de salida suponiendo velocidad constante. b) Histograma de frecuencias asociado.
       </figcaption>
-      $$\label{Fig:Tiempos_salida}$$
+      <a id="Fig:Tiempos_salida"></a>
      </figure>
 </p>
 <p>
@@ -2034,15 +2028,15 @@ LS=\left(\frac{a'}{22,13}\right)^m\left(\frac{\sin \beta}{0,0896}\right)^n
 <p>
 <figure>
 <img alt="Raster_peque" src="../img/Raster_peque.png" width="40.0%"/>
-<figcaption>
+<figcaption>Figura 18.23: 
        Una pequeña capa ráster de ejemplo
       </figcaption>
-      $$\label{Fig:Raster_peque}$$
+      <a id="Fig:Raster_peque"></a>
      </figure>
 </p>
 
 <p>
-     Sobre la capa ráster de la figura \ref{Fig:Raster_peque}, definimos una línea de visión entre las celdas superior e inferior de la columna izquierda. Si suponemos un tamaño de celda igual a 1, los valores de los ángulos y si son visibles o no desde la primera celda (la de la esquina superior izquierda) se presentan en la tabla \ref{Tabla:Visibilidad}.
+     Sobre la capa ráster de la figura <a href="#Fig:Raster_peque">18.23</a>, definimos una línea de visión entre las celdas superior e inferior de la columna izquierda. Si suponemos un tamaño de celda igual a 1, los valores de los ángulos y si son visibles o no desde la primera celda (la de la esquina superior izquierda) se presentan en la tabla <a href="#Tabla:Visibilidad">18.1</a>.
     </p>
 
 <table border="1">
@@ -2166,10 +2160,10 @@ LS=\left(\frac{a'}{22,13}\right)^m\left(\frac{\sin \beta}{0,0896}\right)^n
 </tr>
 </tbody>
 </table>
-<figcaption>
+<figcaption>Tabla 18.1: 
      Análisis de visibilidad sobre una línea de visión.
     </figcaption>
-    $$\label{Tabla:Visibilidad}$$
+    <a id="Tabla:Visibilidad"></a>
     <p>
      Aunque existen similitudes entre el concepto de una cuenca hidrológica y una cuenca visual, esta última no ha de estar necesariamente formada por un único polígono, sino que puede componerse de varios polígonos aislados entre sí. Igualmente, no existe una relación entre las celdas de la cuenca (no han de verse entre sí), al contrario de lo que ocurre en la cuenca hidrológica donde sí se da esta relación.
     </p>
@@ -2177,15 +2171,15 @@ LS=\left(\frac{a'}{22,13}\right)^m\left(\frac{\sin \beta}{0,0896}\right)^n
      En el cálculo de visibilidades, ha de incorporarse asimismo el significado físico del fenómeno analizado. Dos puntos a una distancia de muchos kilómetros, si no existe relieve entre ellos, resultarán como visibles entre sí si efectuamos un análisis como el descrito. No obstante, por las propias limitaciones de la visión humana, así como por efectos atmosféricos y otros factores, no es lógico pensar que tales puntos puedan verse. El análisis visual debe, por tanto, limitarse a una distancia acorde con el proceso modelizado.
     </p>
 <p>
-     En la figura \ref{Fig:Cuenca_visual} puede verse la cuenca visual asociada a una celda concreta.
+     En la figura <a href="#Fig:Cuenca_visual">18.24</a> puede verse la cuenca visual asociada a una celda concreta.
     </p>
 <p>
 <figure>
 <img alt="Cuenca_visual" src="../img/Cuenca_visual.png" width="50.0%"/>
-<figcaption>
+<figcaption>Figura 18.24: 
       Cuenca visual asociada a un punto dado (en rojo). Se ha supuesto una altura del objeto de 20 metros.
      </figcaption>
-     $$\label{Fig:Cuenca_visual}$$
+     <a id="Fig:Cuenca_visual"></a>
      </figure>
 </p>
 <p>
@@ -2202,7 +2196,7 @@ LS=\left(\frac{a'}{22,13}\right)^m\left(\frac{\sin \beta}{0,0896}\right)^n
      Para calcular el tamaño relativo de un objeto de dimensión $h$ visto desde una celda concreta, se utiliza la expresión
     </p>
 <p>
-     \begin{equation}
+     <a id="Eq:chA06:RelativeSize"></a>\begin{equation}
 \label{Eq:chA06:RelativeSize}
 {\sf{TAM}} = \arctan \left({\frac{h}{d_{AB}}}\right)
 \end{equation}
@@ -2225,15 +2219,15 @@ LS=\left(\frac{a'}{22,13}\right)^m\left(\frac{\sin \beta}{0,0896}\right)^n
      <a href="../bib.htm#Berry1996Wiley">
       Berry1996Wiley
      </a>
-     ]. La figura \ref{Fig:Exposicion_visual} muestra el numero de celdas de cauce vistas desde las restantes, sirviendo así para evaluar en cierto modo la belleza paisajística que deriva de la presencia del cauce. Estas celdas a su vez se han ponderado en función de la importancia del cauce.
+     ]. La figura <a href="#Fig:Exposicion_visual">18.25</a> muestra el numero de celdas de cauce vistas desde las restantes, sirviendo así para evaluar en cierto modo la belleza paisajística que deriva de la presencia del cauce. Estas celdas a su vez se han ponderado en función de la importancia del cauce.
     </p>
 <p>
 <figure>
 <img alt="Exposicion_visual" src="../img/Exposicion_visual.png" width="50.0%"/>
-<figcaption>
+<figcaption>Figura 18.25: 
        Capa de exposición visual de un cauce, reflejando el número de celdas pertenecientes a este que son visibles desde cada una de las restantes, ponderadas por su importancia jerárquica en la red de drenaje.
       </figcaption>
-      $$\label{Fig:Exposicion_visual}$$
+      <a id="Fig:Exposicion_visual"></a>
      </figure>
 </p>
 <p>
@@ -2269,15 +2263,15 @@ El número de clases distintas y su significado varía en función del tipo de c
      <a href="../bib.htm#Dikau1989TF">
       Dikau1989TF
      </a>
-     ]. Se establece un valor mínimo en valor absoluto, por debajo del cual las celdas se consideran sin curvatura, es decir, planas. Los valores continuos de curvatura pueden ahora categorizarse en tres clases: convexa, cóncava o plana. Cruzando estos tres grupos para las dos curvaturas, obtenemos el conjunto de las nueve clases posibles (Figura \ref{Fig:Clasificacion_curvaturas}).
+     ]. Se establece un valor mínimo en valor absoluto, por debajo del cual las celdas se consideran sin curvatura, es decir, planas. Los valores continuos de curvatura pueden ahora categorizarse en tres clases: convexa, cóncava o plana. Cruzando estos tres grupos para las dos curvaturas, obtenemos el conjunto de las nueve clases posibles (Figura <a href="#Fig:Clasificacion_curvaturas">18.26</a>).
     </p>
 <p>
 <figure>
 <img alt="Clasificacion_curvaturas" src="../img/Clasificacion_curvaturas.png" width="65.0%"/>
-<figcaption>
+<figcaption>Figura 18.26: 
        Caracterización de procesos de acumulación según los valores de las curvaturas horizontal y vertical asociadas
       </figcaption>
-      $$\label{Fig:Clasificacion_curvaturas}$$
+      <a id="Fig:Clasificacion_curvaturas"></a>
      </figure>
 </p>
 <p>

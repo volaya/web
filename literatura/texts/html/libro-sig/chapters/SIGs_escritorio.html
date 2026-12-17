@@ -19,7 +19,7 @@
 <body lang="es">
 <div class="main">
 <div class="g960" id="chapter">
-<h1>Herramientas de escritorio</h1>
+<h1 id="SIGs_escritorio">Herramientas de escritorio</h1>
 <h2 id="Introducción">Introducción</h2>
 <p>
                     El concepto clásico de un SIG es el de una aplicación
@@ -74,9 +74,7 @@
                     otros SIG. Una razón por la que esto sucede es el gran
                     número de formatos de fichero distintos, la cual no favorece
                     la interoperabilidad, como ya vimos en el capítulo
-                    <a href="Fuentes_datos.html#Fuentes_datos">
-                        Fuentes_datos
-                    </a>
+                    <a href="Fuentes_datos.html#Fuentes_datos">6</a>
                     . Así, cada SIG es capaz de abrir unos u otros formatos de
                     archivo, y mientras que algunos tratan a todos ellos por
                     igual, ciertas aplicaciones trabajan en un formato propio
@@ -94,9 +92,7 @@
                     Otra diferencia importante en la gestión de los datos es la
                     capacidad de conexión a bases de datos o servicios remotos
                     como los que veremos en el capítulo
-                    <a href="Cliente_servidor.html#Servidores_y_clientes_remotos">
-                        Servidores_y_clientes_remotos
-                    </a>
+                    <a href="Cliente_servidor.html#Servidores_y_clientes_remotos">24</a>
                     . Así, algunas aplicaciones tienen únicamente capacidad de
                     abrir archivos, pero no de acceder a servicios remotos,
                     mientras que otras pueden acceder a todo tipo de orígenes de
@@ -104,9 +100,7 @@
                     entran dentro de la denominación de
                     <i> clientes </i>
                     . Los clientes Web que veremos en el capítulo
-                    <a href="Cliente_servidor.html#Servidores_y_clientes_remotos">
-                        Servidores_y_clientes_remotos
-                    </a>
+                    <a href="Cliente_servidor.html#Servidores_y_clientes_remotos">24</a>
                     se conocen como clientes
                     <i> ligeros </i>
                     , mientras que las aplicaciones SIG de escritorio con estas
@@ -116,9 +110,7 @@
                     de funcionalidades que contienen. La funcionalidad que
                     ofrecen en relación al acceso a datos remotos es similar en
                     ambos casos, y la trataremos en el citado capítulo
-                    <a href="Cliente_servidor.html#Servidores_y_clientes_remotos">
-                        Servidores_y_clientes_remotos
-                    </a>
+                    <a href="Cliente_servidor.html#Servidores_y_clientes_remotos">24</a>
                     con detalle.
                 </p>
 <p>
@@ -173,17 +165,17 @@
 <p>
                     Junto a este lienzo existen herramientas de navegación que
                     permiten ampliar o reducir la escala, o bien modificar el
-                    encuadre (Figura \ref{Fig:Herramientas_navegacion}).
+                    encuadre (Figura <a href="#Fig:Herramientas_navegacion">23.1</a>).
                     Asimismo, se presentan todas las funciones que permiten
                     obtener las distintas formas de representación que veremos
-                    en la parte \ref{Visualizacion}, tales como el ajuste de
+                    en la parte <a href="Introduccion_visualizacion.html">V</a>, tales como el ajuste de
                     colores o el establecimiento de etiquetas en función de los
                     valores asociados a las distintas entidades, entre otros.
                 </p>
 <p>
 <figure>
 <img alt="Herramientas_navegacion" src="../img/Herramientas_navegacion.png" width="99.0%"/>
-<figcaption>
+<figcaption>Figura 23.1: 
                             Herramientas de navegación fundamentales en el
                             entorno gráfico de un SIG de escritorio. a)
                             alejamiento (
@@ -194,7 +186,7 @@
                             <i> pan </i>
                             )
                         </figcaption>
-                        $$\label{Fig:Herramientas_navegacion}$$
+                        <a id="Fig:Herramientas_navegacion"></a>
                     </figure>
 </p>
 <p>
@@ -258,19 +250,19 @@
                     tridimensional, existiendo ajustes relativos a la
                     perspectiva, a los ángulos de visión o a la exageración del
                     relieve, entre otros parámetros. Como puede verse en la
-                    figura \ref{Fig:GEarth}, las herramientas de control de
+                    figura <a href="#Fig:GEarth">23.5</a>, las herramientas de control de
                     navegación de un visor 3D son sensiblemente más complejas
                     que las herramientas base del caso 2D, presentadas en la
-                    figura \ref{Fig:Herramientas_navegacion}.
+                    figura <a href="#Fig:Herramientas_navegacion">23.1</a>.
                 </p>
 <p>
                     Esta mayor complejidad hace asimismo que puedan existir
                     diversas formas en las que las capacidades de visualización
                     3D se presentan en un SIG. Las representaciones
                     tridimensionales pueden ser simples representaciones en
-                    relieve de una capa (Figura \ref{Fig:Tipos_vistas_3D}a), o
+                    relieve de una capa (Figura <a href="#Fig:Tipos_vistas_3D">23.2</a>a), o
                     pueden incluir verdaderos elementos en tres dimensiones
-                    (Figura \ref{Fig:Tipos_vistas_3D}b). En el primer caso, la
+                    (Figura <a href="#Fig:Tipos_vistas_3D">23.2</a>b). En el primer caso, la
                     capa no contiene datos de elevación (puede ser por ejemplo
                     una capa de usos de suelo), y la representación
                     tridimensional se realiza basándose en la información de una
@@ -296,11 +288,11 @@
 <p>
 <figure>
 <img alt="Tipos_vistas_3D" src="../img/Tipos_vistas_3D.png" width="100%"/>
-<figcaption>
+<figcaption>Figura 23.2: 
                             Distintas formas de representación 3D de capas de
                             datos geográficos
                         </figcaption>
-                        $$\label{Fig:Tipos_vistas_3D}$$
+                        <a id="Fig:Tipos_vistas_3D"></a>
                     </figure>
 </p>
 <p>
@@ -414,7 +406,7 @@
                     capacidades de visualización y manejo de datos, puede
                     existir cierto grado de interactividad. Así sucede en las
                     operaciones de consulta, las cuales vimos en el capítulo
-                    <a href="Consultas.html#Consultas"> Consultas </a>
+                    <a href="Consultas.html#Consultas">12</a>
                     , ya que el usuario puede actuar sobre el lienzo para hacer
                     una selección de modo gráfico. Más aún, esa selección puede
                     condicionar los posteriores análisis sobre la capa cuyas
@@ -512,9 +504,7 @@
                     (para repasar los fundamentos de cada uno de estos procesos
                     y comprender mejor la operación global, puede consultarse el
                     capítulo
-                    <a href="Geomorfometria.html#Geomorfometria">
-                        Geomorfometria
-                    </a>
+                    <a href="Geomorfometria.html#Geomorfometria">18</a>
                     , donde se describieron en su momento, así como la sección
                     <a href="Creacion_capas_vectoriales.html#Vectorizacion_lineas">
                         Vectorizacion_lineas
@@ -566,21 +556,21 @@
                     distinta índole entre sus resultados.
                 </p>
 <p>
-                    La imagen \ref{Fig:Proceso_complejo} muestra el aspecto de
+                    La imagen <a href="#Fig:Proceso_complejo">23.3</a> muestra el aspecto de
                     uno de tales procesos implementado en un software GIS con
                     capacidad de de creación de modelos. El proceso representado
-                    en la figura \ref{Fig:Esquema_MonteCarlo} también es un
+                    en la figura <a href="Calidad_datos.html#Fig:Esquema_MonteCarlo">7.6</a> también es un
                     ejemplo de otro tipo de análisis que puede adaptarse
                     ventajosamente en este tipo de herramientas de modelización.
                 </p>
 <p>
 <figure>
 <img alt="Proceso_complejo" src="../img/Proceso_complejo.png" width="90.0%"/>
-<figcaption>
+<figcaption>Figura 23.3: 
                             Esquema de un proceso complejo creado a partir de
                             operaciones simples de análisis con datos SIG.
                         </figcaption>
-                        $$\label{Fig:Proceso_complejo}$$
+                        <a id="Fig:Proceso_complejo"></a>
                     </figure>
 </p>
 <p>
@@ -611,9 +601,7 @@
                     Las operaciones de edición pueden emplearse, por ejemplo,
                     para la actualización de cartografía. Como vimos en el
                     capítulo
-                    <a href="Fuentes_datos.html#Fuentes_datos">
-                        Fuentes_datos
-                    </a>
+                    <a href="Fuentes_datos.html#Fuentes_datos">6</a>
                     , una de las ventajas de los datos digitales frente a los
                     analógicos es la mayor facilidad de actualización. Así, si
                     una entidad en una capa vectorial modifica su geometría, no
@@ -630,9 +618,7 @@
                     igualmente para la creación de capas nuevas, que pueden
                     crearse a partir de la digitalización de imágenes como vimos
                     en el capítulo
-                    <a href="Fuentes_datos.html#Fuentes_datos">
-                        Fuentes_datos
-                    </a>
+                    <a href="Fuentes_datos.html#Fuentes_datos">6</a>
                     , o bien en base a cualquier otra capa de la que
                     dispongamos.
                 </p>
@@ -802,20 +788,20 @@
                     tareas.
                 </p>
 <p>
-                    La figura \ref{Fig:Serie_mapas} muestra un ejemplo de lo
+                    La figura <a href="#Fig:Serie_mapas">23.4</a> muestra un ejemplo de lo
                     anterior.
                 </p>
 <p>
 <figure>
 <img alt="Serie_mapas" src="../img/Serie_mapas.png" width="90.0%"/>
-<figcaption>
+<figcaption>Figura 23.4: 
                             La automatización de las tareas de creación
                             cartográfica permite simplificar la producción de
                             grandes volúmenes de cartografía, como por ejemplo
                             al dividir un área geográfica en una serie dada de
                             mapas.
                         </figcaption>
-                        $$\label{Fig:Serie_mapas}$$
+                        <a id="Fig:Serie_mapas"></a>
                     </figure>
 </p>
 <p>
@@ -901,7 +887,7 @@
                     parte de un producto compuesto que incluye al propio
                     programa y a los datos en sí. Ejemplos muy claros y muy
                     populares son aplicaciones como Google Earth (figura
-                    \ref{Fig:GEarth}) , que permite que cada usuario incorpore
+                    <a href="#Fig:GEarth">23.5</a>) , que permite que cada usuario incorpore
                     su propia información para visualizar esta, pero cuyo mayor
                     interés es el acceso a una enorme base de datos de imágenes
                     de satélite con cobertura global. De esta forma, la
@@ -913,11 +899,11 @@
 <p>
 <figure>
 <img alt="gearth" src="../img/gearth.png" width="70.0%"/>
-<figcaption>
+<figcaption>Figura 23.5: 
                             Aspecto de un globo o visor tridimensional
                             (GoogleEarth).
                         </figcaption>
-                        $$\label{Fig:GEarth}$$
+                        <a id="Fig:GEarth"></a>
                     </figure>
 </p>
 <p>
@@ -1012,7 +998,7 @@
 <p>
                     Como ya vimos en el capítulo introductorio de esta parte, y
                     también en el capítulo
-                    <a href="Bases_datos.html#Bases_datos"> Bases_datos </a>
+                    <a href="Bases_datos.html#Bases_datos">8</a>
                     dedicado a las bases de datos, la forma de abordar la
                     implementación de las distintas capacidades ha ido variando
                     a medida que se iban desarrollando los SIG. En la
@@ -1070,9 +1056,7 @@
                     puede ser muy elevado, lo que requiere unas herramientas
                     particulares para su manejo. Asimismo, gran parte de las
                     funciones que vimos en el capítulo
-                    <a href="Imagenes.html#Procesado_imagenes">
-                        Procesado_imagenes
-                    </a>
+                    <a href="Imagenes.html#Procesado_imagenes">19</a>
                     tales como las relativas a la corrección de imágenes, no
                     tienen aplicación para otro tipo de capas (no tiene sentido
                     aplicar una corrección geométrica a un MDE o una capa de

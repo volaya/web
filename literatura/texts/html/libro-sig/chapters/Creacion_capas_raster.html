@@ -22,7 +22,7 @@
 <body lang="es">
 <div class="main">
 <div class="g960" id="chapter">
-<h1>
+<h1 id="Creacion_capas_raster">
      Creación de capas ráster
     </h1>
 
@@ -47,15 +47,15 @@
      <i>
       cuánto
      </i>
-     ha de recorrer una línea a través de una celda para considerar que pasa por esta y asignarle el valor correspondientes, como se muestra en la figura \ref{Fig:Formas_rasterizacion_lineas}. Aun así, y salvando estos aspectos, no resulta difícil rasterizar una capa de líneas y tener una capa ráster válida.
+     ha de recorrer una línea a través de una celda para considerar que pasa por esta y asignarle el valor correspondientes, como se muestra en la figura <a href="#Fig:Formas_rasterizacion_lineas">14.1</a>. Aun así, y salvando estos aspectos, no resulta difícil rasterizar una capa de líneas y tener una capa ráster válida.
     </p>
 <p>
 <figure>
 <img alt="Formas_rasterizacion_lineas" src="../img/Formas_rasterizacion_lineas.png" width="70.0%"/>
-<figcaption>
+<figcaption>Figura 14.1: 
        Formas distintas de rasterizar una línea en función del criterio empleado.
       </figcaption>
-      $$\label{Fig:Formas_rasterizacion_lineas}$$
+      <a id="Fig:Formas_rasterizacion_lineas"></a>
      </figure>
 </p>
 <p>
@@ -85,10 +85,10 @@
 <p>
 <figure>
 <img alt="EjInterpolacion" src="../img/EjInterpolacion.png" width="90.0%"/>
-<figcaption>
+<figcaption>Figura 14.2: 
        Tres situaciones para la aplicación de interpolación espacial.
       </figcaption>
-      $$\label{Fig:EjInterpolacion}$$
+      <a id="Fig:EjInterpolacion"></a>
      </figure>
 </p>
 <p>
@@ -96,9 +96,7 @@
     </p>
 <p>
      En algunos de los casos anteriores, los valores en las celdas guardan una dependencia no solo con los puntos que contienen la variable interpolada, sino también con otras variables de las que puede o no disponerse de información. Por ejemplo, para el caso de la temperatura, esta se encuentra influenciada por la elevación. De igual modo, las características del suelo tendrán relación con parámetros del relieve tales como la pendiente o índices relacionados con la humedad topográfica (Capítulo
-     <a href="Geomorfometria.html#Geomorfometria">
-      Geomorfometria
-     </a>
+     <a href="Geomorfometria.html#Geomorfometria">18</a>
      ).
     </p>
 <p>
@@ -122,7 +120,7 @@
      Un método de interpolación permite el calculo de valores en puntos no muestreados, a partir de los valores recogidos en otra serie de puntos.
     </p>
 <p>
-     En la figura \ref{Fig:EjInterpolacion} encontramos tres situaciones en las cuales se hace necesario el uso de interpolación si queremos obtener una capa raster con valores en todas sus celdas. En dichas situaciones, los cuatro puntos señalados han sido muestreados y se dispone de un valor en ellos. Adviértase que no han de encontrarse necesariamente en el centro de las celdas. El problema es el mismo en cada uno de estos supuestos: queremos estimar los valores en las celdas de la malla, y en particular en la celda marcada con un interrogante.
+     En la figura <a href="#Fig:EjInterpolacion">14.2</a> encontramos tres situaciones en las cuales se hace necesario el uso de interpolación si queremos obtener una capa raster con valores en todas sus celdas. En dichas situaciones, los cuatro puntos señalados han sido muestreados y se dispone de un valor en ellos. Adviértase que no han de encontrarse necesariamente en el centro de las celdas. El problema es el mismo en cada uno de estos supuestos: queremos estimar los valores en las celdas de la malla, y en particular en la celda marcada con un interrogante.
     </p>
 <p>
      Para el caso a) la lógica nos indica que el valor en esta celda debe estar alrededor de 10, ya que este valor sigue la tendencia natural de los valores recogidos, que tiene todos ellos un valor de esa magnitud. Si aplicamos cualquiera de los métodos de interpolación que veremos a continuación, el valor que obtengamos será con seguridad muy aproximado a esa cifra.
@@ -230,15 +228,15 @@
      Se trata, por tanto, de un método local, exacto y determinístico.
     </p>
 <p>
-     El resultado es una capa con saltos abruptos (tanto como lo sean las diferencias entre los valores de puntos cercanos), con un aspecto «aterrazado» (Figura \ref{Fig:Interpolacion_vecindad}). El conjunto de celdas con el mismo valor (dentro de la misma terraza) representa el lugar geométrico de las celdas cuyo punto más cercano de entre los de partida es uno dado.
+     El resultado es una capa con saltos abruptos (tanto como lo sean las diferencias entre los valores de puntos cercanos), con un aspecto «aterrazado» (Figura <a href="#Fig:Interpolacion_vecindad">14.3</a>). El conjunto de celdas con el mismo valor (dentro de la misma terraza) representa el lugar geométrico de las celdas cuyo punto más cercano de entre los de partida es uno dado.
     </p>
 <p>
 <figure>
 <img alt="Interpolacion_vecindad" src="../img/Interpolacion_vecindad.png" width="50.0%"/>
-<figcaption>
+<figcaption>Figura 14.3: 
        Superficie obtenida mediante interpolación por vecindad.
       </figcaption>
-      $$\label{Fig:Interpolacion_vecindad}$$
+      <a id="Fig:Interpolacion_vecindad"></a>
      </figure>
 </p>
 
@@ -255,9 +253,7 @@
       teselación de Voronoi
      </i>
      , que puede también calcularse de forma vectorial, como veremos en el capítulo
-     <a href="Creacion_capas_vectoriales.html#Creacion_capas_vectoriales">
-      Creacion_capas_vectoriales
-     </a>
+     <a href="Creacion_capas_vectoriales.html#Creacion_capas_vectoriales">15</a>
      . La teselación de Voronoi está íntimamente ligada a la denominada
      <i>
       triangulación de Delaunay
@@ -290,7 +286,7 @@
      , de la forma
     </p>
 <p>
-     \begin{equation}
+     <a id="Eq:Distancia_inversa"></a>\begin{equation}
 \label{Eq:Distancia_inversa}
  p_i = \frac{1}{d_i^k}
 \end{equation}
@@ -314,7 +310,7 @@
      , con la siguiente expresión:
     </p>
 <p>
-     \begin{equation}
+     <a id="Eq:Decremento_lineal"></a>\begin{equation}
 \label{Eq:Decremento_lineal}
  p_i = 1 - (\frac{d_i}{d_{max}})^k
 \end{equation}
@@ -323,33 +319,33 @@
      donde $k$ es un parámetro que regula la forma de la función y $d_{max}$ la distancia máxima de influencia.
     </p>
 <p>
-     La figura \ref{Fig:Interpolacion_distancia} muestra la superficie calculada a partir de datos puntuales de elevación aplicando el método de ponderación por distancia inversa.
+     La figura <a href="#Fig:Interpolacion_distancia">14.4</a> muestra la superficie calculada a partir de datos puntuales de elevación aplicando el método de ponderación por distancia inversa.
     </p>
 <p>
 <img alt="Interpolacion_distancia" src="../img/Interpolacion_distancia.png" width="50.0%"/>
-<figcaption>
+<figcaption>Figura 14.4: 
       Superficie obtenida mediante ponderación por distancia inversa
      </figcaption>
-     $$\label{Fig:Interpolacion_distancia}$$
+     <a id="Fig:Interpolacion_distancia"></a>
      
 </p>
 <p>
      Los métodos basados en ponderación por distancia solo tienen en cuenta el alejamiento, pero no la posición. Es decir, un punto situado a una distancia $d$ hacia el Norte tiene la misma influencia que uno situado a esa misma distancia $d$ pero hacia el Oeste.
     </p>
 <p>
-     Igualmente, los métodos basados en distancia no generan valores que se encuentren fuera del rango de valores de los datos de entrada. Eso causa efectos indeseados en caso de que el muestro de datos no recoja los puntos característicos de la superficie interpolada. La figura \ref{Fig:Zonas_llanas_por_IDW} muestra en un caso unidimensional cómo, de no recogerse los valores extremos (tales como cimas o valles), estos desaparecen y son sustituidos por tramos llanos
+     Igualmente, los métodos basados en distancia no generan valores que se encuentren fuera del rango de valores de los datos de entrada. Eso causa efectos indeseados en caso de que el muestro de datos no recoja los puntos característicos de la superficie interpolada. La figura <a href="#Fig:Zonas_llanas_por_IDW">14.5</a> muestra en un caso unidimensional cómo, de no recogerse los valores extremos (tales como cimas o valles), estos desaparecen y son sustituidos por tramos llanos
     </p>
 <p>
 <figure>
 <img alt="Zonas_llanas_por_IDW" src="../img/Zonas_llanas_por_IDW.png" width="100%"/>
-<figcaption>
+<figcaption>Figura 14.5: 
        La interpolación basada en ponderación por distancia (a) no crea valores extremos si estos no han sido recogidos, lo cual deriva en un  «aplanamiento» de la superficie y la aparición de falsas terrazas. Otros métodos tales como los
        <i>
         splines
        </i>
        (b) sí que permiten la aparición de valores fuera del rango muestreado.
       </figcaption>
-      $$\label{Fig:Zonas_llanas_por_IDW}$$
+      <a id="Fig:Zonas_llanas_por_IDW"></a>
      </figure>
 </p>
 <p>
@@ -437,7 +433,7 @@
      En su expresión fundamental, el kriging es semejante a un método basado en ponderación por distancia. Dicha expresión es de la forma
     </p>
 <p>
-     \begin{equation}
+     <a id="Eq:Kriging"></a>\begin{equation}
 \label{Eq:Kriging}
 \widehat{z}=\sum_{i=1}^n z_i \Lambda_i
 \end{equation}
@@ -448,9 +444,7 @@
       Variogramas
      </a>
      ). Por ello se requiere, asimismo, que exista un número suficiente de puntos (mayor de 50, como se vio en el capítulo
-     <a href="Estadistica_espacial.html#Estadistica_espacial">
-      Estadistica_espacial
-     </a>
+     <a href="Estadistica_espacial.html#Estadistica_espacial">13</a>
      ) para estimar correctamente el variograma.
     </p>
 <p>
@@ -516,15 +510,15 @@ w_n\\
      </li>
 </ul>
 <p>
-     La figura \ref{Fig:Interpolacion_kriging} muestra una superficie obtenida mediante kriging ordinario, junto a la capa de varianzas asociada.
+     La figura <a href="#Fig:Interpolacion_kriging">14.6</a> muestra una superficie obtenida mediante kriging ordinario, junto a la capa de varianzas asociada.
     </p>
 <p>
 <figure>
 <img alt="Interpolacion_kriging" src="../img/Interpolacion_kriging.png" width="90.0%"/>
-<figcaption>
+<figcaption>Figura 14.6: 
        Superficie obtenida mediante interpolación por kriging ordinario y capa de varianzas.
       </figcaption>
-      $$\label{Fig:Interpolacion_kriging}$$
+      <a id="Fig:Interpolacion_kriging"></a>
      </figure>
 </p>
 <p>
@@ -574,21 +568,21 @@ w_n\\
      Estas funciones son de tipo polinómico, y permiten el cálculo de parámetros en todas las celdas de la capa ráster. Por su propia construcción, requieren pocas operaciones y son rápidos de calcular. Sin embargo, esta sencillez es también su principal inconveniente. Los polinomios de grado cero (plano constante), uno (plano inclinado), dos (colina o depresión) o tres, son todos ellos demasiado simples, y las variables continuas que pueden requerir un proceso de interpolación dentro de un SIG son por lo general mucho más complejas. Pueden emplearse polinomios de mayor grado que aumentan la precisión del ajuste en los puntos de partida. Sin embargo, aumenta por igual la oscilación de la función entre puntos, mostrando un mal comportamiento con grados elevados, y no obteniéndose en ningún caso la fidelidad a la superficie real que se logra con otros métodos.
     </p>
 <p>
-     La figura \ref{Fig:Interpolacion_funcion} muestra superficies con valores de elevación obtenidos mediante ajuste polinómico de grados dos y cinco.
+     La figura <a href="#Fig:Interpolacion_funcion">14.7</a> muestra superficies con valores de elevación obtenidos mediante ajuste polinómico de grados dos y cinco.
     </p>
 <p>
 <figure>
 <img alt="Interpolacion_funcion" src="../img/Interpolacion_funcion.png" width="90.0%"/>
-<figcaption>
+<figcaption>Figura 14.7: 
        Superficies obtenidas mediante interpolación por ajuste polinómico de segundo (a) y quinto (b) grado.
       </figcaption>
-      $$\label{Fig:Interpolacion_funcion}$$
+      <a id="Fig:Interpolacion_funcion"></a>
      </figure>
 </p>
 <p>
      El empleo de funciones de ajuste permite incorporar otras variables adicionales $h_i$ mediante funciones de la forma
 
-\begin{equation}
+<a id="Eq:Ajuste_polinomios"></a>\begin{equation}
 \label{Eq:Ajuste_polinomios}
 \widehat{z} = f(x,y, h_1, …, h_n)
 \end{equation}
@@ -604,15 +598,15 @@ w_n\\
      .
     </p>
 <p>
-     Supongamos una capa de temperatura. Esta dependerá de la altura, pero también de la latitud. Existe, por tanto, una tendencia global: a mayor latitud (supóngase hemisferio norte), menor temperatura. Esta se puede modelizar con una función lineal, y separar el efecto de ambos factores, altitud y latitud (Figura \ref{Fig:Superficies_tendencia}). El efecto local puede entenderse como el residuo de primer orden de la superficie interpolada.
+     Supongamos una capa de temperatura. Esta dependerá de la altura, pero también de la latitud. Existe, por tanto, una tendencia global: a mayor latitud (supóngase hemisferio norte), menor temperatura. Esta se puede modelizar con una función lineal, y separar el efecto de ambos factores, altitud y latitud (Figura <a href="#Fig:Superficies_tendencia">14.8</a>). El efecto local puede entenderse como el residuo de primer orden de la superficie interpolada.
     </p>
 <p>
 <figure>
 <img alt="Separacion_tendencia" src="../img/Separacion_tendencia.png" width="100%"/>
-<figcaption>
+<figcaption>Figura 14.8: 
        Separación de una variable en un efecto debido a una tendencia geográfica (en este caso en forma de plano inclinado con valores mayores en la parte derecha) y un efecto local.
       </figcaption>
-      $$\label{Fig:Superficies_tendencia}$$
+      <a id="Fig:Superficies_tendencia"></a>
      </figure>
 </p>
 <p>
@@ -623,7 +617,7 @@ w_n\\
      ]. Esta circunstancia da lugar a un sobreajuste de la función y empeora la calidad de las estimaciones, especialmente en la predicción de datos fuera del área delimitada por los puntos de partida, es decir, la extrapolación.
     </p>
 <p>
-     Un caso particular de las funciones del tipo señalado en la ecuación \ref{Eq:Ajuste_polinomios} son las de la forma
+     Un caso particular de las funciones del tipo señalado en la ecuación <a href="#Eq:Ajuste_polinomios">(9)</a> son las de la forma
     </p>
 <p>
      \begin{equation}
@@ -635,9 +629,7 @@ w_n\\
     </p>
 <p>
      Puesto que existe autocorrelación espacial, en el caso de considerar el espacio geográfico resulta más conveniente el uso de mínimos cuadrados generalizados en lugar de mínimos cuadrados ordinarios. En el capítulo
-     <a href="Estadistica_avanzada.html#Estadistica_avanzada">
-      Estadistica_avanzada
-     </a>
+     <a href="Estadistica_avanzada.html#Estadistica_avanzada">20</a>
      veremos con más detalle los temas relacionados con regresiones e inferencia estadística basada en datos espaciales.
     </p>
 <h3 id="Muestreo de datos para interpolación">
@@ -688,14 +680,14 @@ w_n\\
 <b>
        ¿Dónde tomar esas $n$ muestras?
       </b>
-      Por la existencia de autocorrelación espacial o por la variación espacial que pueden presentar otras variables relacionadas, una de las partes más importantes del muestreo es determinar la localización exacta en la que tomar las muestras. Existen tres modelos básicos de muestreo: aleatorio, estratificado y regular (Figura \ref{Fig:Tipos_muestreo})
+      Por la existencia de autocorrelación espacial o por la variación espacial que pueden presentar otras variables relacionadas, una de las partes más importantes del muestreo es determinar la localización exacta en la que tomar las muestras. Existen tres modelos básicos de muestreo: aleatorio, estratificado y regular (Figura <a href="#Fig:Tipos_muestreo">14.9</a>)
     <p>
 <figure>
 <img alt="Tipos_muestreo" src="../img/Tipos_muestreo.png" width="98.0%"/>
-<figcaption>
+<figcaption>Figura 14.9: 
        Tipos de muestreo. a) regular, b) aleatorio, c) estratificado
       </figcaption>
-      $$\label{Fig:Tipos_muestreo}$$
+      <a id="Fig:Tipos_muestreo"></a>
      </figure>
 </p>
 <p>
@@ -732,16 +724,16 @@ w_n\\
       </p>
 </li>
 <li>
-      Ser representativa. Esta representatividad debe ser tanto en el espacio de atributos como en el espacio geográfico, según puede verse en la figura \ref{Fig:Representatividad_muestreo}
+      Ser representativa. Esta representatividad debe ser tanto en el espacio de atributos como en el espacio geográfico, según puede verse en la figura <a href="#Fig:Representatividad_muestreo">14.10</a>
      </li>
 </ul>
 <p>
 <figure>
 <img alt="Representatividad_muestreo" src="../img/Representatividad_muestreo.png" width="85.0%"/>
-<figcaption>
+<figcaption>Figura 14.10: 
        El muestreo a) es representativo en el espacio de atributos pero no en el geográfico. El b), sin embargo, es representativo en el espacio geográfico pero no en el de atributos.
       </figcaption>
-      $$\label{Fig:Representatividad_muestreo}$$
+      <a id="Fig:Representatividad_muestreo"></a>
      </figure>
 </p>
 <p>
@@ -808,15 +800,15 @@ w_n\\
       </b>
       . Por obvio que parezca, debe conocerse bien el significado del método para poder aplicarlo. Un método de gran complejidad como el kriging exige una sólida base de conceptos geoestadísticos para su aplicación. Más aún, el elevado número de ajustes que requiere y la alta sensibilidad del método a la variación de estos valores refuerza lo anterior.
       <p>
-       La figura \ref{Fig:Kriging_resultados} muestra tres capas interpoladas mediante kriging a partir de un conjunto de puntos. El empleo de distintos ajustes y variogramas (lógicamente, no todos correctos) da lugar a capas muy diferentes. Si no se emplea correctamente, un método de interpolación puede producir resultados carentes de sentido, que aunque dan lugar a una capa con datos en todas sus celdas, dichos datos pueden no ser adecuados.
+       La figura <a href="#Fig:Kriging_resultados">14.11</a> muestra tres capas interpoladas mediante kriging a partir de un conjunto de puntos. El empleo de distintos ajustes y variogramas (lógicamente, no todos correctos) da lugar a capas muy diferentes. Si no se emplea correctamente, un método de interpolación puede producir resultados carentes de sentido, que aunque dan lugar a una capa con datos en todas sus celdas, dichos datos pueden no ser adecuados.
       </p>
 <p>
 <figure>
 <img alt="Kriging_resultados" src="../img/Kriging_resultados.png" width="85.0%"/>
-<figcaption>
+<figcaption>Figura 14.11: 
          Distintos resutlados obtenidos por kriging a partir de un mismo juego de puntos, utilizando diferentes ajustes.
         </figcaption>
-        $$\label{Fig:Kriging_resultados}$$
+        <a id="Fig:Kriging_resultados"></a>
        </figure>
 </p>
 <p>
@@ -926,15 +918,15 @@ w_n\\
      Si no disponemos de un conjunto de datos de validación y el juego de datos disponible es reducido y no podemos separar una parte de él para validar el resultado, podemos llevar a cabo un proceso de validación cruzada. En este proceso, se calculan por interpolación puntos en cada una de las coordenadas de los puntos de muestreo, empleando en cada caso todos los puntos restantes.
     </p>
 <p>
-     De esta forma, obtenemos un conjunto de pares de valores con los valores reales y estimados en cada punto, que podemos mostrar en una gráfica como la de la figura \ref{Fig:Validacion_cruzada}. De igual modo, podemos efectuar un análisis de regresión y obtener la expresión de la recta de ajuste, el coeficiente de correlación de esta o el residuo medio cuadrático. El valor representativo en este caso, no obstante, es la propia expresión de la función. En caso de un ajuste perfecto, la recta debe ser de la forma $y=x$, por lo que resulta interesante representar esta recta ideal para poder comparar.
+     De esta forma, obtenemos un conjunto de pares de valores con los valores reales y estimados en cada punto, que podemos mostrar en una gráfica como la de la figura <a href="#Fig:Validacion_cruzada">14.12</a>. De igual modo, podemos efectuar un análisis de regresión y obtener la expresión de la recta de ajuste, el coeficiente de correlación de esta o el residuo medio cuadrático. El valor representativo en este caso, no obstante, es la propia expresión de la función. En caso de un ajuste perfecto, la recta debe ser de la forma $y=x$, por lo que resulta interesante representar esta recta ideal para poder comparar.
     </p>
 <p>
 <figure>
 <img alt="Validacion_cruzada" src="../img/Validacion_cruzada.png" width="50%"/>
-<figcaption>
+<figcaption>Figura 14.12: 
        Validación cruzada previa de datos puntuales para interpolación.
       </figcaption>
-      $$\label{Fig:Validacion_cruzada}$$
+      <a id="Fig:Validacion_cruzada"></a>
      </figure>
 </p>
 <h2 id="Densidad">
@@ -944,7 +936,7 @@ w_n\\
      Además de los métodos de interpolación, hay otro tipo de operaciones que pueden realizarse sobre capas de puntos, y que dan como resultado capas ráster.
     </p>
 <p>
-     Supongamos el siguiente caso. Se tiene una capa de puntos como la de la figura \ref{Fig:Densidad} que indica los registros de observación de una determinada especie. Si queremos crear un mapa de densidad de individuos, nos encontramos en un caso similar al que implica la interpolación: la carencia de datos a lo largo de todo el espacio. En este caso, al igual que entonces, podemos aplicar formulaciones específicas para calcular dicha densidad.
+     Supongamos el siguiente caso. Se tiene una capa de puntos como la de la figura <a href="#Fig:Densidad">14.14</a> que indica los registros de observación de una determinada especie. Si queremos crear un mapa de densidad de individuos, nos encontramos en un caso similar al que implica la interpolación: la carencia de datos a lo largo de todo el espacio. En este caso, al igual que entonces, podemos aplicar formulaciones específicas para calcular dicha densidad.
     </p>
 <p>
      Como se vio en el apartado
@@ -957,26 +949,26 @@ w_n\\
      Por simplicidad, ignoraremos por el momento los atributos asociados a cada punto. Es decir, consideraremos únicamente el dato espacial, que nos dice que en las coordenadas del punto ha sido observada una especie. Asociando a cada punto un área de influencia (por ejemplo, el radio de movimiento conocido de la especie), podemos calcular la capa de densidad de esta sin más que contar en cada celda el número de puntos observados cuyo área de influencia incluye a dicha celda, y dividiendo después por la superficie del área de influencia.
     </p>
 <p>
-     La figura \ref{Fig:Densidad_sencillo} muestra un ejemplo sencillo con la áreas de influencia de dos únicos puntos. Donde ambas áreas intersecan, la densidad es, lógicamente, mayor. Las celdas que no están en el área de influencia de ningún punto tienen un valor de densidad nulo.
+     La figura <a href="#Fig:Densidad_sencillo">14.13</a> muestra un ejemplo sencillo con la áreas de influencia de dos únicos puntos. Donde ambas áreas intersecan, la densidad es, lógicamente, mayor. Las celdas que no están en el área de influencia de ningún punto tienen un valor de densidad nulo.
     </p>
 <p>
 <img alt="Densidad_sencillo" src="../img/Densidad_sencillo.png" width="50.0%"/>
-<figcaption>
+<figcaption>Figura 14.13: 
       Esquema del cálculo de densidades utilizando un área de influencia fija.
      </figcaption>
-     $$\label{Fig:Densidad_sencillo}$$
+     <a id="Fig:Densidad_sencillo"></a>
       
 </p>
 <p>
-     La elección del área de influencia afecta directamente al resultado obtenido, tal como puede verse en la figura \ref{Fig:Densidad}, que muestra dos capas de densidad calculadas para distintos radios de influencia.
+     La elección del área de influencia afecta directamente al resultado obtenido, tal como puede verse en la figura <a href="#Fig:Densidad">14.14</a>, que muestra dos capas de densidad calculadas para distintos radios de influencia.
     </p>
 <p>
 <figure>
 <img alt="Densidad" src="../img/Densidad.png" width="100.0%"/>
-<figcaption>
+<figcaption>Figura 14.14: 
        Capas de densidad a partir de una capa de puntos. El tamaño del radio de influencia en (b) es el doble que en (a).
       </figcaption>
-      $$\label{Fig:Densidad}$$
+      <a id="Fig:Densidad"></a>
      </figure>
 </p>
 <p>
@@ -1007,11 +999,11 @@ w_n\\
      ].
     </p>
 <p>
-     Un núcleo de uso frecuente es el mostrado en la figura \ref{Fig:Nucleo_gaussiano}, denominado
+     Un núcleo de uso frecuente es el mostrado en la figura <a href="#Fig:Nucleo_gaussiano">14.15</a>, denominado
      <i>
       gaussiano
      </i>
-     , cuya aplicación resulta en capas suavizadas y continuas (Figura \ref{Fig:Densidad_kernel}), y cuya expresión es
+     , cuya aplicación resulta en capas suavizadas y continuas (Figura <a href="#Fig:Densidad_kernel">14.16</a>), y cuya expresión es
     </p>
 <p>
      \begin{equation}
@@ -1024,39 +1016,39 @@ k(h)=\left(1-\frac{h^2}{r^2}\right)^2 \qquad \forall h \leq r
 <p>
 <figure>
 <img alt="Nucleo_gaussiano" src="../img/Nucleo_gaussiano.png" width="50%"/>
-<figcaption>
+<figcaption>Figura 14.15: 
        Comparación entre una función núcleo constante (en trazo punteado) y un núcleo gaussiano (en trazo continuo) para un radio de influencia $r=2$.
       </figcaption>
-      $$\label{Fig:Nucleo_gaussiano}$$
+      <a id="Fig:Nucleo_gaussiano"></a>
      </figure>
 </p>
 
 
 <p>
-     Como puede observarse comparando las figuras \ref{Fig:Densidad} y \ref{Fig:Densidad_kernel}, la diferencia entre el uso de uno u otro núcleo es notable, pero la utilización de radios distintos, independientemente del método empleado, da lugar a resultados muy diferenciados. El radio de influencia máxima es, pues, el parámetro más importante en la estimación de densidades, y debe seleccionarse de acuerdo con la distribución de los puntos muestrales.
+     Como puede observarse comparando las figuras <a href="#Fig:Densidad">14.14</a> y <a href="#Fig:Densidad_kernel">14.16</a>, la diferencia entre el uso de uno u otro núcleo es notable, pero la utilización de radios distintos, independientemente del método empleado, da lugar a resultados muy diferenciados. El radio de influencia máxima es, pues, el parámetro más importante en la estimación de densidades, y debe seleccionarse de acuerdo con la distribución de los puntos muestrales.
     </p>
 <p>
 <figure>
 <img alt="Densidad_kernel" src="../img/Densidad_kernel.png" width="85.0%"/>
-<figcaption>
+<figcaption>Figura 14.16: 
        Capas de densidad a partir de una capa de puntos mediante nucleo gaussiano. El tamaño del radio de influencia en (b) es el doble que en (a).
       </figcaption>
-      $$\label{Fig:Densidad_kernel}$$
+      <a id="Fig:Densidad_kernel"></a>
      </figure>
 </p>
 <p>
      Además de emplear las coordenadas de cada punto para la estimación de densidad, pueden ponderarse estos con los atributos de cada uno de ellos. Así, partiendo de una capa de puntos que represente núcleos poblacionales, para cada uno de los cuales se disponga de su número de habitantes, puede obtenerse una capa de densidad de población. O, en el caso de los puntos que representan observaciones de individuos de una especie, recoger en estos puntos no solo el hecho de que se ha producido un avistamiento, sino cuántos de ellos.
     </p>
 <p>
-     La figura \ref{Fig:Densidad_sencillo_ponderada} muestra un ejemplo del cálculo de densidades si se emplea ponderación de los puntos.
+     La figura <a href="#Fig:Densidad_sencillo_ponderada">14.17</a> muestra un ejemplo del cálculo de densidades si se emplea ponderación de los puntos.
     </p>
 <p>
 <figure>
 <img alt="Densidad_sencillo_ponderada" src="../img/Densidad_sencillo_ponderada.png" width="50.0%"/>
-<figcaption>
+<figcaption>Figura 14.17: 
       Esquema del cálculo de densidades utilizando un área de influencia fija y ponderación según valores. El punto inferior derecho tiene un peso $p=2$, mientras que el superior izquierdo un peso $p=1$.
      </figcaption>
-     $$\label{Fig:Densidad_sencillo_ponderada}$$
+     <a id="Fig:Densidad_sencillo_ponderada"></a>
      </figure>
 </p>
 <p>

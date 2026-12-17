@@ -94,7 +94,7 @@ img{
     position: fixed;
     top: 135px;
     left: -450px;
-    background: #FFFFFF;
+    background: #faf7f2;
     width: 400px;
     padding: 25px;
     height: 95%;
@@ -106,7 +106,7 @@ img{
     -webkit-border-radius: 0 0 5px 0;
     -moz-border-radius: 0 0 5px 0;
     border-radius: 0 0 5px 0;
-    font:.8em "lucida grande","lucida sans unicode", sans-serif; background-color:#FFFFFF; 
+    font:.8em "lucida grande","lucida sans unicode", sans-serif; background-color:#faf7f2; 
     z-index: 99;
     color: black;
     font-weight: normal;
@@ -140,7 +140,7 @@ img{
     position: fixed;
     top: 60px;
     left: -450px;
-    background: #FFaa56;
+    background: #faf7f2;
     width: 400px;
     padding: 25px;
     height: -moz-calc(100% - 85px);
@@ -156,7 +156,7 @@ img{
     -webkit-border-radius: 0 0 5px 0;
     -moz-border-radius: 0 0 5px 0;
     border-radius: 0 0 5px 0;
-    font:.8em "lucida grande","lucida sans unicode", sans-serif; background-color:#FFFFFF; 
+    font:.8em "lucida grande","lucida sans unicode", sans-serif; background-color:#faf7f2; 
     z-index: 100;
     color: black;
     font-weight: normal;

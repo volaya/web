@@ -19,7 +19,7 @@
 <body lang="es">
 <div class="main">
 <div class="g960" id="chapter">
-<h1>Procesado de imágenes</h1>
+<h1 id="Procesado_imagenes">Procesado de imágenes</h1>
 
 <h2 id="Introducción">Introducción</h2>
 <p>
@@ -315,9 +315,7 @@
 <p id="Correccion_imagenes">
                     Del mismo modo que un MDE contiene depresiones irreales
                     (véase capítulo
-                    <a href="Geomorfometria.html#Geomorfometria">
-                        Geomorfometria
-                    </a>
+                    <a href="Geomorfometria.html#Geomorfometria">18</a>
                     ) que deben ser corregidas antes de proceder a su análisis
                     hidrológico, las imágenes presentan también otros elementos
                     que hacen necesaria una preparación antes de pasar al uso
@@ -517,7 +515,7 @@
                     cuales pueda definirse la transformación correspondiente.
                 </p>
 <p>
-                    La imagen \ref{Fig:Rectificacion} muestra un ejemplo gráfico
+                    La imagen <a href="#Fig:Rectificacion">19.1</a> muestra un ejemplo gráfico
                     de este proceso. Se dispone de un mapa escaneado sin
                     coordenadas, y una imagen de la que sí se conocen las
                     coordenadas de cada píxel, pues ha sufrido un proceso de
@@ -533,13 +531,13 @@
 <p>
 <figure>
 <img alt="Rectificacion" src="../img/Rectificacion.png" width="80.0%"/>
-<figcaption>
+<figcaption>Figura 19.1: 
                             Proceso de referenciación de una imagen (mapa
                             escaneado), empleando para la localización de puntos
                             de control (en amarillo) una fotografía aérea ya
                             georreferenciada.
                         </figcaption>
-                        $$\label{Fig:Rectificacion}$$
+                        <a id="Fig:Rectificacion"></a>
                     </figure>
 </p>
 <h4 id="Ortorrectificación">Ortorrectificación</h4>
@@ -555,7 +553,7 @@
                     Esta elevación provoca un desplazamiento aparente de los
                     píxeles y, según el caso, puede ser tan necesario corregir
                     este efecto como lo es el hacerlo para las distorsiones del
-                    plano. En la figura \ref{Fig:Ortorrectificacion} se muestra
+                    plano. En la figura <a href="#Fig:Ortorrectificacion">19.2</a> se muestra
                     una fotografía aérea antes y después del proceso de
                     ortorrectificacion. A esta segunda se la denomina
                     <i> ortofotografía </i>
@@ -564,17 +562,17 @@
 <p>
 <figure>
 <img alt="Ortorrectificacion" src="../img/Ortorrectificacion.png" width="60.0%"/>
-<figcaption>
+<figcaption>Figura 19.2: 
                             Fotografía aérea antes y después del proceso de
                             ortorrectificación
                         </figcaption>
-                        $$\label{Fig:Ortorrectificacion}$$
+                        <a id="Fig:Ortorrectificacion"></a>
                     </figure>
 </p>
 
 
 <p>
-                    La figura \ref{Fig:Empire_state} muestra claramente el
+                    La figura <a href="#Fig:Empire_state">19.3</a> muestra claramente el
                     efecto de las distorsiones que derivan del relieve del
                     terreno o de la propia altura de los elementos
                     fotografiados, tales como grandes edificios.
@@ -582,12 +580,12 @@
 <p>
 <figure>
 <img alt="Empire_state" src="../img/Empire_state.png" width="50.0%"/>
-<figcaption>
+<figcaption>Figura 19.3: 
                             Las distorsiones provocadas por el hecho de que la
                             escena fotografiada no es plana se aprecian con
                             claridad en esta imagen.
                         </figcaption>
-                        $$\label{Fig:Empire_state}$$
+                        <a id="Fig:Empire_state"></a>
                     </figure>
 </p>
 <p>
@@ -918,32 +916,32 @@
                     la hora de realizar tales operaciones.
                 </p>
 <p>
-                    La figura \ref{Fig:Segmentacion} nos muestra el resultado de
+                    La figura <a href="#Fig:Segmentacion">19.4</a> nos muestra el resultado de
                     una operación de segmentación aplicada sobre una imagen base
                     (en este caso se trata de una ortofoto en blanco y negro).
                     En los sucesivos apartados se empleará esta misma imagen
                     original para ilustrar cada procedimiento. La curva de
                     transformación asociada, con un umbral aplicado de 173, se
-                    muestra en la figura \ref{Fig:Curva_Segmentacion}.
+                    muestra en la figura <a href="#Fig:Curva_Segmentacion">19.5</a>.
                 </p>
 <p>
 <figure>
 <img alt="Segmentacion" src="../img/Segmentacion.png" width="90.0%"/>
-<figcaption>
+<figcaption>Figura 19.4: 
                             Imagen original (a) y resultado de un proceso de
                             segmentación (b)
                         </figcaption>
-                        $$\label{Fig:Segmentacion}$$
+                        <a id="Fig:Segmentacion"></a>
                     </figure>
 </p>
 <p>
 <figure>
 <img alt="Curva_segmentacion" src="../img/Curva_segmentacion.png" width="50.0%"/>
-<figcaption>
+<figcaption>Figura 19.5: 
                             Curva de transformación asociada a una segmentación
                             por umbral.
                         </figcaption>
-                        $$\label{Fig:Curva_Segmentacion}$$
+                        <a id="Fig:Curva_Segmentacion"></a>
                     </figure>
 </p>
 <p>
@@ -1097,7 +1095,7 @@
                     forma más simple es aplicar una fórmula como la siguiente.
                 </p>
 <p>
-                    \begin{equation} \label{Eq:Normalizar_imagen} ND' =
+                    <a id="Eq:Normalizar_imagen"></a>\begin{equation} \label{Eq:Normalizar_imagen} ND' =
                     \frac{255(ND - x)}{X - x} \end{equation}
                 </p>
 <p>
@@ -1117,7 +1115,7 @@
                 </p>
 <p>
                     En el tratamiento de imágenes es habitual no aplicar
-                    directamente la expresión \ref{Eq:Normalizar_imagen} con los
+                    directamente la expresión <a href="#Eq:Normalizar_imagen">(3)</a> con los
                     valores mínimo y máximo absolutos de la imagen. De hacerlo
                     así, la presencia de valores atípicos alejados de la media
                     (píxeles muy o muy poco brillantes) puede desvirtuar el
@@ -1167,17 +1165,17 @@
 <p>
                     Tanto el brillo como el contraste pueden modificarse
                     mediante funciones lineales sencillas, tal como puede verse
-                    en la imagen \ref{Fig:Brillo_contraste}.
+                    en la imagen <a href="#Fig:Brillo_contraste">19.6</a>.
                 </p>
 <p>
 <figure>
 <img alt="Brillo_contraste" src="../img/Brillo_contraste.png" width="100%"/>
-<figcaption>
+<figcaption>Figura 19.6: 
                             Imagen original y modificación del brillo y el
                             contraste, junto con sus curvas de transformación
                             asociadas
                         </figcaption>
-                        $$\label{Fig:Brillo_contraste}$$
+                        <a id="Fig:Brillo_contraste"></a>
                     </figure>
 </p>
 <p>
@@ -1211,16 +1209,16 @@
                     contraste es una operación que maximiza el contraste pero
                     sin producir saturación en los tonos extremos (blancos y
                     negros). La función de transformación correspondiente se
-                    representa en la figura \ref{Fig:Curva_expansion_contraste}.
+                    representa en la figura <a href="#Fig:Curva_expansion_contraste">19.7</a>.
                 </p>
 <p>
 <figure>
 <img alt="Curva_expansion_contraste" src="../img/Curva_expansion_contraste.png" width="50.0%"/>
-<figcaption>
+<figcaption>Figura 19.7: 
                             Curva de transformación correspondiente a una
                             expansión de contraste
                         </figcaption>
-                        $$\label{Fig:Curva_expansion_contraste}$$
+                        <a id="Fig:Curva_expansion_contraste"></a>
                     </figure>
 </p>
 <p>
@@ -1256,7 +1254,7 @@
                     igualando la presencia de estos en la imagen.
                 </p>
 <p>
-                    La figura \ref{Fig:Ecualizar} muestra la comparación entre
+                    La figura <a href="#Fig:Ecualizar">19.8</a> muestra la comparación entre
                     la imagen original y la ecualizada, así como sus histogramas
                     acumulados. Esto permite ver más claramente la naturaleza de
                     la transformación. Teóricamente, si el histograma es
@@ -1270,12 +1268,12 @@
 <p>
 <figure>
 <img alt="Ecualizar" src="../img/Ecualizar.png" width="80.0%"/>
-<figcaption>
+<figcaption>Figura 19.8: 
                             a) Imagen e histograma acumulado originales, b)
                             imagen e histograma acumulado tras un proceso de
                             ecualización.
                         </figcaption>
-                        $$\label{Fig:Ecualizar}$$
+                        <a id="Fig:Ecualizar"></a>
                     </figure>
 </p>
 <p>
@@ -1401,18 +1399,18 @@
                     Niveles Digitales muy distintos de los de su entorno.
                 </p>
 <p>
-                    En la figura \ref{Fig:Filtro_mediana} puede observarse como
+                    En la figura <a href="#Fig:Filtro_mediana">19.9</a> puede observarse como
                     la presencia de una línea errónea introducida en una imagen
                     se corrige parcialmente con un filtro de mediana.
                 </p>
 <p>
 <figure>
 <img alt="Filtro_mediana" src="../img/Filtro_mediana.png" width="100%"/>
-<figcaption>
+<figcaption>Figura 19.9: 
                             Eliminación de una línea errónea por aplicación de
                             un filtro de mediana
                         </figcaption>
-                        $$\label{Fig:Filtro_mediana}$$
+                        <a id="Fig:Filtro_mediana"></a>
                     </figure>
 </p>
 <p>
@@ -1447,20 +1445,20 @@
 <p>
                     Para limpiar estas imágenes resultantes, se emplean también
                     filtros como los anteriores. Un filtro de mediana aplicado
-                    sobre la imagen de la figura \ref{Fig:Segmentacion}
+                    sobre la imagen de la figura <a href="#Fig:Segmentacion">19.4</a>
                     (resultado de una segmentación) elimina gran parte de los
                     píxeles aislados y genera el resultado mostrado en la figura
-                    \ref{Fig:Filtro_salt_pepper}.
+                    <a href="#Fig:Filtro_salt_pepper">19.10</a>.
                 </p>
 <p>
 <figure>
 <img alt="Filtro_salt_pepper" src="../img/Filtro_salt_pepper.png" width="60.0%"/>
-<figcaption>
+<figcaption>Figura 19.10: 
                             Eliminación de ruido de tipo
                             <i> sal y pimienta </i>
                             mediante filtro de mediana.
                         </figcaption>
-                        $$\label{Fig:Filtro_salt_pepper}$$
+                        <a id="Fig:Filtro_salt_pepper"></a>
                     </figure>
 </p>
 <h4 id="Filtros de realce">Filtros de realce</h4>
@@ -1470,7 +1468,7 @@
                     ) tienen el efecto justamente contrario al de los
                     anteriores, ya que acentúan las diferencias entre píxeles
                     adyacentes, teniendo un efecto de enfoque. La definición
-                    aumenta, como puede verse en la imagen \ref{Fig:Realce}. Si
+                    aumenta, como puede verse en la imagen <a href="#Fig:Realce">19.11</a>. Si
                     se compara con la imagen original, se aprecia una separación
                     más clara entre las tonalidades de píxeles contiguos, cuya
                     diferencia se acentúa.
@@ -1478,10 +1476,10 @@
 <p>
 <figure>
 <img alt="Realce" src="../img/Realce.png" width="60.0%"/>
-<figcaption>
+<figcaption>Figura 19.11: 
                             Imagen tras la aplicación de un filtro de realce
                         </figcaption>
-                        $$\label{Fig:Realce}$$
+                        <a id="Fig:Realce"></a>
                     </figure>
 </p>
 <p>
@@ -1522,10 +1520,10 @@
 <p>
                     Para hacer su expresión más sencilla, tanto este núcleo como
                     los siguientes no se aplican según la ecuación
-                    \ref{Eq:Convolucion}, sino según la siguiente:
+                    <a href="#Eq:Convolucion">(10)</a>, sino según la siguiente:
                 </p>
 <p>
-                    \begin{equation} \label{Eq:Convolucion} y=\sum_{i=1}^n z_i
+                    <a id="Eq:Convolucion"></a>\begin{equation} \label{Eq:Convolucion} y=\sum_{i=1}^n z_i
                     k_i \ ; \ k_i \in \mathbb{R} \end{equation}
                 </p>
 <p>
@@ -1533,7 +1531,7 @@
                     los coeficientes.
                 </p>
 <p>
-                    En la figura \ref{Fig:Deteccion_bordes} puede verse el
+                    En la figura <a href="#Fig:Deteccion_bordes">19.12</a> puede verse el
                     efecto de un filtro Laplaciano tiene sobre dos imágenes. En
                     la imagen a), se ha aplicado sobre la imagen de ejemplo
                     original. En el caso b) se ha empleado como imagen base la
@@ -1554,11 +1552,11 @@
 <p>
 <figure>
 <img alt="Deteccion_bordes" src="../img/Deteccion_bordes.png" width="90.0%"/>
-<figcaption>
+<figcaption>Figura 19.12: 
                             Aplicación de un filtro de detección de bordes sobre
                             la imagen original (a) y la imagen ecualizada (b).
                         </figcaption>
-                        $$\label{Fig:Deteccion_bordes}$$
+                        <a id="Fig:Deteccion_bordes"></a>
                     </figure>
 </p>
 <p>
@@ -1584,16 +1582,16 @@
 
 <p>
                     El resultado de aplicar estos filtros puede verse en la
-                    figura \ref{Fig:Sobel}.
+                    figura <a href="#Fig:Sobel">19.13</a>.
                 </p>
 <p>
 <figure>
 <img alt="Sobel" src="../img/Sobel.png" width="80.0%"/>
-<figcaption>
+<figcaption>Figura 19.13: 
                             Aplicación de un filtro de Sobel vertical (a) y
                             horizontal (b).
                         </figcaption>
-                        $$\label{Fig:Sobel}$$
+                        <a id="Fig:Sobel"></a>
                     </figure>
 </p>
 <p>
@@ -1718,9 +1716,7 @@
 <p>
                     Veremos algo más sobre estos conceptos, aunque en un
                     contexto distinto, en el capítulo
-                    <a href="Conceptos_basicos.html#Conceptos_basicos_visualizacion">
-                        Conceptos_basicos_visualizacion
-                    </a>
+                    <a href="Conceptos_basicos.html#Conceptos_basicos_visualizacion">27</a>
                     .
                 </p>
 <p>
@@ -1760,17 +1756,17 @@
                     </li>
 </ul>
 <p>
-                    En la figura \ref{Fig:IHS} puede verse un esquema del
+                    En la figura <a href="#Fig:IHS">19.14</a> puede verse un esquema del
                     proceso de fusión de imágenes según lo descrito
                     anteriormente.
                 </p>
 <p>
 <figure>
 <img alt="IHS" src="../img/IHS.png" width="90.0%"/>
-<figcaption>
+<figcaption>Figura 19.14: 
                             Fusión de imágenes mediante transformación IHS
                         </figcaption>
-                        $$\label{Fig:IHS}$$
+                        <a id="Fig:IHS"></a>
                     </figure>
 </p>
 <h4 id="Transformación por componentes principales">
@@ -1910,17 +1906,17 @@
                     <i> aditivo </i>
                     , ya que forma el color sumando unas intensidades concretas
                     de cada uno de los colores básicos. La figura
-                    \ref{Fig:Descomposicion_RGB} muestra un ejemplo de
+                    <a href="#Fig:Descomposicion_RGB">19.15</a> muestra un ejemplo de
                     descomposición en canales RGB.
                 </p>
 <p>
 <figure>
 <img alt="Descomposicion_RGB" src="../img/Descomposicion_RGB.png" width="70.0%"/>
-<figcaption>
+<figcaption>Figura 19.15: 
                             Descomposición de una imagen en color en sus
                             componentes RGB.
                         </figcaption>
-                        $$\label{Fig:Descomposicion_RGB}$$
+                        <a id="Fig:Descomposicion_RGB"></a>
                     </figure>
 </p>
 <p>
@@ -2095,17 +2091,17 @@
                     Las dos principales operaciones morfológicas son la erosión
                     y la dilatación. Pese a que sus nombres son ya sumamente
                     descriptivos, veamos gráficamente en la figura
-                    \ref{Fig:Erosion_dilatacion} el efecto de ambas sobre una
+                    <a href="#Fig:Erosion_dilatacion">19.16</a> el efecto de ambas sobre una
                     imagen base.
                 </p>
 <p>
 <figure>
 <img alt="Erosion_dilatacion" src="../img/Erosion_dilatacion.png" width="90.0%"/>
-<figcaption>
+<figcaption>Figura 19.16: 
                             Resultado de aplicar operaciones de erosión (b) y
                             dilatación (c) sobre una imagen base (a).
                         </figcaption>
-                        $$\label{Fig:Erosion_dilatacion}$$
+                        <a id="Fig:Erosion_dilatacion"></a>
                     </figure>
 </p>
 <p>
@@ -2207,7 +2203,7 @@
                 </p>
 <p>
                     Una aplicación práctica de estas operaciones la podemos
-                    encontrar en la imagen \ref{Fig:Esqueleto}. En ella la
+                    encontrar en la imagen <a href="#Fig:Esqueleto">19.17</a>. En ella la
                     imagen inicial $a)$ presenta una estructura lineal tal como
                     una carretera, pero esta, a través de los distintos procesos
                     aplicados para obtener la imagen binaria, ha «perdido»
@@ -2220,14 +2216,14 @@
 <p>
 <figure>
 <img alt="Esqueletizacion" src="../img/Esqueletizacion.png" width="85.0%"/>
-<figcaption>
+<figcaption>Figura 19.17: 
                             a) Imagen original con un objeto lineal
                             desconectado. b) Objeto conectado tras la aplicación
                             de una operación de cierre. c) Esqueleto del
                             anterior objeto obtenido mediante la aplicación de
                             operaciones morfológicas.
                         </figcaption>
-                        $$\label{Fig:Esqueleto}$$
+                        <a id="Fig:Esqueleto"></a>
                     </figure>
 </p>
 <p>
@@ -2239,7 +2235,7 @@
                 </p>
 <p>
                     El resultado de aplicar una operación de cierre puede verse
-                    en la imagen $b)$ dentro de la figura \ref{Fig:Esqueleto}.
+                    en la imagen $b)$ dentro de la figura <a href="#Fig:Esqueleto">19.17</a>.
                     Además de
                     <i> cerrar </i>
                     la vía, ha causado que el elemento en conjunto haya
@@ -2273,7 +2269,7 @@
                 </p>
 <p>
                     Para ver un caso práctico, volvamos a la figura
-                    \ref{Fig:Esqueleto}. La imagen $b)$ que hemos obtenido tras
+                    <a href="#Fig:Esqueleto">19.17</a>. La imagen $b)$ que hemos obtenido tras
                     el proceso de cierre representa, según convenimos, una
                     carretera, pero el tamaño de celda de la misma es superior
                     al ancho de la carretera. Por esta razón, el objeto que
@@ -2374,7 +2370,7 @@
                     radiación incidente.
                 </p>
 <p>
-                    En la figura \ref{Fig:Firmas_espectrales} pueden verse
+                    En la figura <a href="#Fig:Firmas_espectrales">19.18</a> pueden verse
                     algunas firmas espectrales características, teniéndose así
                     una idea de las diferencias que pueden existir, y también de
                     cómo estas pueden utilizarse para el análisis de imágenes.
@@ -2382,11 +2378,11 @@
 <p>
 <figure>
 <img alt="Firmas_espectrales" src="../img/Firmas_espectrales.png" width="95.0%"/>
-<figcaption>
+<figcaption>Figura 19.18: 
                             Firmas espectrales tipo de algunos elementos
                             habituales
                         </figcaption>
-                        $$\label{Fig:Firmas_espectrales}$$
+                        <a id="Fig:Firmas_espectrales"></a>
                     </figure>
 </p>
 <p>
@@ -2407,9 +2403,7 @@
                             tipo genérico y pueden aplicarse a otras fuentes de
                             datos además de las imágenes, se tratarán en el
                             capitulo
-                            <a href="Estadistica_avanzada.html#Estadistica_avanzada">
-                                Estadistica_avanzada
-                            </a>
+                            <a href="Estadistica_avanzada.html#Estadistica_avanzada">20</a>
                             . En este capítulo principalmente veremos los
                             aspectos relacionados con la identificación de
                             factores físicos a partir de imágenes, que podrán
@@ -2448,7 +2442,7 @@
                     otra longitud de onda (es decir, uno u otro sensor y una u
                     otra banda de las imágenes generadas por este) la que aporte
                     una información más relevante. En el cuadro
-                    \ref{Tabla:Relacion_onda_parametro} se muestran de forma
+                    <a href="#Tabla:Relacion_onda_parametro">19.1</a> se muestran de forma
                     resumida las aplicaciones principales de las distintas
                     longitudes de onda, en función de los procesos en los que
                     dichas radiaciones toman parte.
@@ -2509,11 +2503,11 @@
 </tr>
 </tbody>
 </table>
-<figcaption>
+<figcaption>Tabla 19.1: 
                     Esquema de regiones del espectro, procesos con los que
                     interactúan y aplicaciones habituales en función de estos.
                 </figcaption>
-                $$\label{Tabla:Relacion_onda_parametro}$$ \end{hyphenrules}
+                <a id="Tabla:Relacion_onda_parametro"></a> \end{hyphenrules}
                 <p>
                     Veremos a continuación con algo más de detalle cómo deducir
                     propiedades de los dos tipos anteriores en relación con tres
@@ -2576,7 +2570,7 @@
                 </p>
 <p>
                     Sin necesidad de definir aún ningún índice, podemos ver
-                    claramente este hecho en la figura \ref{Fig:Garden_city}. En
+                    claramente este hecho en la figura <a href="#Fig:Garden_city">19.19</a>. En
                     ella, se ha creado una imagen en falso color empleando las
                     bandas del infrarrojo cercano, el rojo y el verde para los
                     canales del rojo, verde y azul respectivamente (los del
@@ -2587,7 +2581,7 @@
 <p>
 <figure>
 <img alt="Garden_city" src="../img/Garden_city.png" width="40.0%"/>
-<figcaption>
+<figcaption>Figura 19.19: 
                             La creación de una imagen de falso color con un
                             esquema RGB=NRG permite localizar las zonas de
                             vegetación por su coloración roja intensa. Esto es
@@ -2596,7 +2590,7 @@
                             rango visible, causadas ambas por la actividad
                             fotosintética.
                         </figcaption>
-                        $$\label{Fig:Garden_city}$$
+                        <a id="Fig:Garden_city"></a>
                     </figure>
 </p>
 <p>
@@ -2689,7 +2683,7 @@
                 </p>
 <p>siendo valores habituales $\alpha = 2$ y $\beta = 1$.</p>
 <p>
-                    En la figura \ref{Fig:NDVI} puede verse el aspecto de una
+                    En la figura <a href="#Fig:NDVI">19.20</a> puede verse el aspecto de una
                     capa de NDVI. Si se compara con la composición de color
                     mostrada anteriormente puede observarse cómo las zonas sin
                     vegetación presentan tonos oscuros (valores bajos de NDVI) y
@@ -2698,8 +2692,8 @@
 <p>
 <figure>
 <img alt="NDVI" src="../img/NDVI.png" width="60.0%"/>
-<figcaption>(NDVI)</figcaption>
-                        $$\label{Fig:NDVI}$$
+<figcaption>Figura 19.20: (NDVI)</figcaption>
+                        <a id="Fig:NDVI"></a>
                     </figure>
 </p>
 <p>
@@ -2774,7 +2768,7 @@
                     El fundamento en el que reside el uso de la línea de suelo y
                     su incorporación a los índices de vegetación puede
                     comprenderse con facilidad si se observa la figura
-                    \ref{Fig:Linea_del_suelo}. Los puntos de la gráfica
+                    <a href="#Fig:Linea_del_suelo">19.21</a>. Los puntos de la gráfica
                     representada son los correspondientes a los valores en las
                     bandas del rojo y el infrarrojo para los píxeles sobre zonas
                     de suelo desnudo. A estos se ajusta la recta $r$ mostrada, y
@@ -2784,13 +2778,13 @@
 <p>
 <figure>
 <img alt="Linea_del_suelo" src="../img/Linea_del_suelo.png" width="60.0%"/>
-<figcaption>
+<figcaption>Figura 19.21: 
                             Representación gráfica de la línea de suelo, un
                             punto correspondiente a suelo desnudo ($X$) y un
                             punto correspondiente a la presencia de cierta
                             vegetación ($X'$)
                         </figcaption>
-                        $$\label{Fig:Linea_del_suelo}$$
+                        <a id="Fig:Linea_del_suelo"></a>
                     </figure>
 </p>
 <p>
@@ -3059,11 +3053,11 @@
 <h3 id="Detección de elementos">Detección de elementos</h3>
 <figure>
 <img alt="Identificacion_edificios" src="../img/Identificacion_edificios.png" width="85.0%"/>
-<figcaption>
+<figcaption>Figura 19.22: 
                         Identificación automatizada de edificios a partir de una
                         imagen aérea (cortesía de Visual Learning Systems, Inc)
                     </figcaption>
-                    $$\label{Fig:Identificacion_edificios}$$
+                    <a id="Fig:Identificacion_edificios"></a>
                 </figure>
 <p>
                     Uno de los procesos más interesantes basados en imágenes es
@@ -3129,7 +3123,7 @@
                     de una masa arbórea también requiere identificar estos por
                     la forma de sus copas en la imagen, al igual que, por
                     ejemplo, la localización de edificios (Figura
-                    \ref{Fig:Identificacion_edificios}).
+                    <a href="#Fig:Identificacion_edificios">19.22</a>).
                 </p>
 <p>
                     En cierta medida, el proceso de clasificación se basa de
@@ -3139,9 +3133,7 @@
                     precisamente, esos elementos a detectar). Por ello, tiene en
                     realidad mucha relación con todo lo que veremos en el
                     capítulo
-                    <a href="Creacion_capas_vectoriales.html#Creacion_capas_vectoriales">
-                        Creacion_capas_vectoriales
-                    </a>
+                    <a href="Creacion_capas_vectoriales.html#Creacion_capas_vectoriales">15</a>
                     , relativo a la creación de capas vectoriales. En conjunto
                     con los conceptos que veremos entonces, aplicamos también
                     los que conocemos de este capítulo —tales como las firmas
@@ -3162,9 +3154,7 @@
                     propio proceso de detección. O bien, sencillamente, para la
                     aplicación de los algoritmos que encontraremos en el
                     capítulo
-                    <a href="Creacion_capas_vectoriales.html#Creacion_capas_vectoriales">
-                        Creacion_capas_vectoriales
-                    </a>
+                    <a href="Creacion_capas_vectoriales.html#Creacion_capas_vectoriales">15</a>
                     .
                 </p>
 <p>

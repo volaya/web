@@ -19,7 +19,7 @@
 <body lang="es">
 <div class="main">
 <div class="g960" id="chapter">
-<h1>Más estadística espacial</h1>
+<h1 id="Estadistica_avanzada">Más estadística espacial</h1>
 <h2 id="Introducción">Introducción</h2>
 <p>
                     Prácticamente todas las formulaciones estadísticas pueden
@@ -235,16 +235,16 @@
                     punto.
                 </p>
 <p>
-                    La figura \ref{Fig:Esquema_clasificacion_supervisada}
+                    La figura <a href="#Fig:Esquema_clasificacion_supervisada">20.1</a>
                     muestra un esquema de este proceso.
                 </p>
 <p>
 <figure>
 <img alt="Esquema_clasificacion_supervisada" src="../img/Esquema_clasificacion_supervisada.png" width="75.0%"/>
-<figcaption>
+<figcaption>Figura 20.1: 
                             Esquema del proceso de clasificación supervisada
                         </figcaption>
-                        $$\label{Fig:Esquema_clasificacion_supervisada}$$
+                        <a id="Fig:Esquema_clasificacion_supervisada"></a>
                     </figure>
 </p>
 <p>
@@ -335,9 +335,7 @@
 <p>
                     La utilización de valores provenientes de bases de datos de
                     firmas espectrales, las cuales se vieron en el capítulo
-                    <a href="Imagenes.html#Procesado_imagenes">
-                        Procesado_imagenes
-                    </a>
+                    <a href="Imagenes.html#Procesado_imagenes">19</a>
                     , constituye otro ejemplo del uso de valores directos en
                     lugar de zonas de entrenamiento.
                 </p>
@@ -419,7 +417,7 @@
                     típica. La longitud de los lados es igual a dos veces la
                     desviación típica, y se encuentran centrados en la media. Un
                     esquema de esto puede verse en la figura
-                    \ref{Fig:Paralelepipedos}. Los puntos representados son
+                    <a href="#Fig:Paralelepipedos">20.2</a>. Los puntos representados son
                     elementos que se quieren clasificar, que en el caso de una
                     capa ráster serán mucho más numerosos, uno por cada celda.
                     Por simplicidad de representación y visualización, se supone
@@ -434,10 +432,10 @@
 <p>
 <figure>
 <img alt="Paralelepipedos" src="../img/Paralelepipedos.png" width="60.0%"/>
-<figcaption>
+<figcaption>Figura 20.2: 
                             Método de clasificación por paralelepípedos
                         </figcaption>
-                        $$\label{Fig:Paralelepipedos}$$
+                        <a id="Fig:Paralelepipedos"></a>
                     </figure>
 </p>
 <p>
@@ -492,16 +490,16 @@
                     Puede verse que esta metodología guarda similitud conceptual
                     con la interpolación por vecindad, en la que asignábamos el
                     valor del punto más cercano. En la figura
-                    \ref{Fig:Minima_distancia} puede verse un gráfico
+                    <a href="#Fig:Minima_distancia">20.3</a> puede verse un gráfico
                     explicativo de este método de clasificación.
                 </p>
 <p>
 <figure>
 <img alt="Minima_distancia" src="../img/Minima_distancia.png" width="60.0%"/>
-<figcaption>
+<figcaption>Figura 20.3: 
                             Método de clasificación por mínima distancia
                         </figcaption>
-                        $$\label{Fig:Minima_distancia}$$
+                        <a id="Fig:Minima_distancia"></a>
                     </figure>
 </p>
 <p>
@@ -557,7 +555,7 @@
                     estudiadas. Es decir, una matriz de la forma
                 </p>
 <p>
-                    \begin{equation} \label{Eq:Matriz_covarianzas} C = \left(
+                    <a id="Eq:Matriz_covarianzas"></a>\begin{equation} \label{Eq:Matriz_covarianzas} C = \left(
                     \begin{array}{cccc} \sigma_{11} &amp; \sigma_{12} &amp;
                     \cdots &amp; \sigma_{1n} \\ \sigma_{21} &amp; \sigma_{22}
                     &amp; \cdots &amp; \sigma_{2n} \\ \vdots &amp; \vdots &amp;
@@ -596,16 +594,16 @@
                 </p>
 <p>
                     Puede verse un gráfico relativo a este método en la figura
-                    \ref{Fig:Maxima_verosimilitud}, considerando la aplicación
+                    <a href="#Fig:Maxima_verosimilitud">20.4</a>, considerando la aplicación
                     de un umbral inferior de probabilidad.
                 </p>
 <p>
 <figure>
 <img alt="Maxima_verosimilitud" src="../img/Maxima_verosimilitud.png" width="60.0%"/>
-<figcaption>
+<figcaption>Figura 20.4: 
                             Método de clasificación por máxima verosimilitud.
                         </figcaption>
-                        $$\label{Fig:Maxima_verosimilitud}$$
+                        <a id="Fig:Maxima_verosimilitud"></a>
                     </figure>
 </p>
 <p>
@@ -766,7 +764,7 @@
                     atributos.
                 </p>
 <p>
-                    En la figura \ref{Fig:Clases_iniciales_isoclusters} puede
+                    En la figura <a href="#Fig:Clases_iniciales_isoclusters">20.5</a> puede
                     verse gráficamente la forma de definir estas clases
                     iniciales. Sobre la diagonal que atraviesa el espacio de
                     atributos se establecen tantos puntos como clases quieran
@@ -777,13 +775,13 @@
 <p>
 <figure>
 <img alt="Clases_iniciales_isoclusters" src="../img/Clases_iniciales_isoclusters.png" width="60.0%"/>
-<figcaption>
+<figcaption>Figura 20.5: 
                             Definición de clases iniciales para el proceso de
                             clasificación no supervisada, estableciendo los
                             centros de clases equiespaciados en el espacio de
                             atributos.
                         </figcaption>
-                        $$\label{Fig:Clases_iniciales_isoclusters}$$
+                        <a id="Fig:Clases_iniciales_isoclusters"></a>
                     </figure>
 </p>
 <p>
@@ -796,7 +794,7 @@
                     mínima variabilidad.
                 </p>
 <p>
-                    En la figura \ref{Fig:Etapas_clustering} pueden verse
+                    En la figura <a href="#Fig:Etapas_clustering">20.6</a> pueden verse
                     algunas etapas de un proceso de clasificación no supervisada
                     por el método de distancia mínima iterativa, en el que se
                     aprecian los cambios que las clases van sufriendo a lo largo
@@ -805,11 +803,11 @@
 <p>
 <figure>
 <img alt="Etapas_clustering" src="../img/Etapas_clustering.png" width="90.0%"/>
-<figcaption>
+<figcaption>Figura 20.6: 
                             Distintas etapas de un proceso de clasificación no
                             supervisada por distancia mínima iterativa.
                         </figcaption>
-                        $$\label{Fig:Etapas_clustering}$$
+                        <a id="Fig:Etapas_clustering"></a>
                     </figure>
 </p>
 <h4 id="ISODATA">ISODATA</h4>
@@ -859,7 +857,7 @@
 <p>
                     Como conclusión de esta sección dedicada a la clasificación
                     y los métodos existentes, en la figura
-                    \ref{Fig:Comparacion_metodos_clasificacion} se muestra un
+                    <a href="#Fig:Comparacion_metodos_clasificacion">20.7</a> se muestra un
                     ejemplo de clasificación de usos de suelo en un área de
                     estudio, en base a imágenes de satélite y parámetros
                     fisiográficos, llevada a cabo por algunos de los métodos
@@ -868,14 +866,14 @@
 <p>
 <figure>
 <img alt="Comparacion_clasificacion" src="../img/Comparacion_clasificacion.png" width="100%"/>
-<figcaption>
+<figcaption>Figura 20.7: 
                             Comparación de la clasificación en clases de uso de
                             suelo generada partir de una imagen de satélite y
                             parámetros fisiográficos mediante los métodos de a)
                             mínima distancia b) máxima verosimilitud y c) mínima
                             distancia iterativa (no supervisada)
                         </figcaption>
-                        $$\label{Fig:Comparacion_metodos_clasificacion}$$
+                        <a id="Fig:Comparacion_metodos_clasificacion"></a>
                     </figure>
 </p>
 <h4 id="Clustering jerárquico">Clustering jerárquico</h4>
@@ -886,16 +884,16 @@
                     todos los objetos a clasificar, y las ramas que estos
                     conforman se van unificando, agrupándose por similitud hasta
                     llegar a formar una única (Figura
-                    \ref{Fig:Clustering_jerarquico})
+                    <a href="#Fig:Clustering_jerarquico">20.8</a>)
                 </p>
 <p>
 <figure>
 <img alt="Cluster_jerarquico" src="../img/Cluster_jerarquico.png" width="60.0%"/>
-<figcaption>
+<figcaption>Figura 20.8: 
                             Dendrograma resultante de un proceso de clustering
                             jerárquico
                         </figcaption>
-                        $$\label{Fig:Clustering_jerarquico}$$
+                        <a id="Fig:Clustering_jerarquico"></a>
                     </figure>
 </p>
 <p>
@@ -1131,9 +1129,7 @@
 <h3 id="Validación">Validación</h3>
 <p id="Validacion">
                     Del mismo modo que en el capítulo
-                    <a href="Creacion_capas_raster.html#Creacion_capas_raster">
-                        Creacion_capas_raster
-                    </a>
+                    <a href="Creacion_capas_raster.html#Creacion_capas_raster">14</a>
                     veíamos la manera de verificar la bondad de un método de
                     interpolación a través del uso de puntos muestrales de
                     comprobación, a la hora de clasificar un conjunto de capas
@@ -1204,7 +1200,7 @@
                     la clase $j$ en la segunda.
                 </p>
 <p>
-                    La tabla \ref{Tabla:Matriz_contingencias} muestra una
+                    La tabla <a href="#Tabla:Matriz_contingencias">20.1</a> muestra una
                     posible matriz de contingencias para el caso de dos capas
                     con un total de 4 clases.
                 </p>
@@ -1257,8 +1253,8 @@
 </tr>
 </tbody>
 </table>
-<figcaption>Matriz de confusión.</figcaption>
-                $$\label{Tabla:Matriz_contingencias}$$
+<figcaption>Tabla 20.1: Matriz de confusión.</figcaption>
+                <a id="Tabla:Matriz_contingencias"></a>
                 <p>
                     Con los valores anteriores puede comprobarse entre qué
                     clases se dan los mayores cambios (los mayores errores de
@@ -1429,13 +1425,9 @@
                     dentro de un contexto espacial puede no ser del todo
                     correcta, al asumirse ciertas condiciones que no se han de
                     cumplir necesariamente (véanse los capítulos
-                    <a href="Estadistica_espacial.html#Estadistica_espacial">
-                        Estadistica_espacial
-                    </a>
+                    <a href="Estadistica_espacial.html#Estadistica_espacial">13</a>
                     y
-                    <a href="Analisis_espacial.html#Analisis_espacial">
-                        Analisis_espacial
-                    </a>
+                    <a href="Analisis_espacial.html#Analisis_espacial">11</a>
                     )
                 </p>
 <p>
@@ -1451,7 +1443,7 @@
                     ellas, de la forma
                 </p>
 <p>
-                    \begin{equation} \label{Eq:Regresion_multiple} \widehat{z} =
+                    <a id="Eq:Regresion_multiple"></a>\begin{equation} \label{Eq:Regresion_multiple} \widehat{z} =
                     h_0 + h_1x_1 + …, h_nx_n + e \end{equation}
                 </p>
 <p>
@@ -1490,11 +1482,11 @@
                         Fotheringam2002Wiley
                     </a>
                     ]. En este modelo de regresión, la ecuación
-                    \ref{Eq:Regresion_multiple} se expresa de modo más genérico
+                    <a href="#Eq:Regresion_multiple">(12)</a> se expresa de modo más genérico
                     como
                 </p>
 <p>
-                    \begin{eqnarray} \label{Eq:GWR} \widehat{z}(u,v) &amp;=&amp;
+                    <a id="Eq:GWR"></a>\begin{eqnarray} \label{Eq:GWR} \widehat{z}(u,v) &amp;=&amp;
                     h_0(u,v) + h_1(u,v)x_1 \nonumber\\&amp;&amp;+ …,
                     h_n(u,v)x_n\nonumber \\&amp;&amp; + e(u,v) \end{eqnarray}
                 </p>
@@ -1507,14 +1499,14 @@
                     La estimación de estos parámetros exige también adaptar el
                     método de Mínimos Cuadrados Ordinarios, utilizado
                     habitualmente para la estimar los de la ecuación
-                    \ref{Eq:Regresion_multiple}. Los parámetros para un modelo
+                    <a href="#Eq:Regresion_multiple">(12)</a>. Los parámetros para un modelo
                     de regresión lineal se obtienen según la expresión matricial
                 </p>
 <p>\begin{equation} h = (X^TX)^{-1}X^TY \end{equation}</p>
 <p>
                     Añadiendo una ponderación que dependa a su vez de la
                     localización, tenemos la siguiente expresión, que permite
-                    calcular los parámetros de la ecuación \ref{Eq:GWR}.
+                    calcular los parámetros de la ecuación <a href="#Eq:GWR">anterior</a>.
                 </p>
 <p>
                     \begin{equation} h = (X^TW(u,v)X)^{-1}X^TW(u,v)Y
@@ -1527,9 +1519,7 @@
                     parámetros tienen mayor influencia. Este tipo de
                     formulaciones de ponderación en función de la distancia ya
                     las hemos visto en el capítulo
-                    <a href="Creacion_capas_raster.html#Creacion_capas_raster">
-                        Creacion_capas_raster
-                    </a>
+                    <a href="Creacion_capas_raster.html#Creacion_capas_raster">14</a>
                     , tanto para la interpolación como para el cálculo de
                     densidades. En el caso del GWR, una función habitual es la
                     siguiente:
@@ -1858,12 +1848,12 @@
 <p>
                     Por ejemplo, para el supuesto de utilizar la distancia a una
                     ciudad como variable base, una posible función de miembro es
-                    la mostrada en la figura \ref{Fig:Funcion_de_miembro}.
+                    la mostrada en la figura <a href="#Fig:Funcion_de_miembro">20.9</a>.
                 </p>
 <p>
 <figure>
 <img alt="Funcion_de_miembro" src="../img/Funcion_de_miembro.png" width="75.0%"/>
-<figcaption>
+<figcaption>Figura 20.9: 
                             Un ejemplo de función de miembro. En trazo punteado,
                             aspecto de una función de miembro que asignara tan
                             solo valores
@@ -1871,7 +1861,7 @@
                             y
                             <i> falso </i>
 </figcaption>
-                        . $$\label{Fig:Funcion_de_miembro}$$
+                        . <a id="Fig:Funcion_de_miembro"></a>
                     </figure>
 </p>
 <p>
@@ -1909,7 +1899,7 @@
                     aplicar una función de miembro como la anterior y aplicando
                     una mera clasificación en dos clases de distancia pueden
                     apreciarse en las capas de la figura
-                    \ref{Fig:Capas_logica_difusa}. Junto con una capa de
+                    <a href="#Fig:Capas_logica_difusa">20.10</a>. Junto con una capa de
                     distancia a un punto dado, se muestran las resultantes de,
                     en base a dicha capa, aplicar un criterio en forma de
                     restricción con dos clases posible (zonas dentro del
@@ -1922,22 +1912,22 @@
 <p>
 <figure>
 <img alt="Capas_logica_difusa" src="../img/Capas_logica_difusa.png" width="85.0%"/>
-<figcaption>
+<figcaption>Figura 20.10: 
                             a) Capa de distancias a un punto. b) Separación en
                             dos clases de viabilidad en función de la
                             pertenencia a un intervalo óptimo de distancia (en
                             blanco zonas viables, en negro zonas inviables). c)
                             Certidumbre de pertenencia a la clase viable
                             aplicando la función de miembro de la figura
-                            \ref{Fig:Funcion_de_miembro}
+                            <a href="#Fig:Funcion_de_miembro">20.9</a>
                         </figcaption>
-                        . $$\label{Fig:Capas_logica_difusa}$$
+                        . <a id="Fig:Capas_logica_difusa"></a>
                     </figure>
 </p>
 <p>
                     La función de miembro puede ser cualquier función, y no
                     necesariamente similar a la que se muestra en la figura
-                    \ref{Fig:Funcion_de_miembro}. Basta con que cumpla las
+                    <a href="#Fig:Funcion_de_miembro">20.9</a>. Basta con que cumpla las
                     siguiente condiciones:
                 </p>
 
@@ -2052,7 +2042,7 @@
                     distintos factores, de la forma
                 </p>
 <p>
-                    \begin{equation} \label{Eq:Media_ponderada} y =
+                    <a id="Eq:Media_ponderada"></a>\begin{equation} \label{Eq:Media_ponderada} y =
                     \frac{\sum_{i=n}{N}a_ix_i}{\sum_{i=n}{N}a_i} \end{equation}
                 </p>
 <p>
@@ -2068,7 +2058,7 @@
                     ellos, encontramos la denominada
                     <i> regla de Dempster </i>
                     . En el caso de aplicar una media ponderada como la de la
-                    ecuación \ref{Eq:Media_ponderada}, la elección de los pesos
+                    ecuación <a href="#Eq:Media_ponderada">(19)</a>, la elección de los pesos
                     $a_i$ no es trivial, especialmente cuando el número de
                     factores es elevado. La metodología de
                     <i> Jerarquías Analíticas </i>
@@ -2161,7 +2151,7 @@
                     comparar simultáneamente más de $7\pm2$ elementos, y en base
                     a este hecho los autores de esta metodología recomiendan
                     utilizar valores entre 1 y 9, según lo mostrado en el cuadro
-                    \ref{Tabla:AHP}.
+                    <a href="#Tabla:AHP">20.2</a>.
                 </p>
 
 <table border="1">
@@ -2208,11 +2198,11 @@
 </tr>
 </tbody>
 </table>
-<figcaption>
+<figcaption>Tabla 20.2: 
                     Valores de comparación en la metodología de jerarquías
                     analíticas
                 </figcaption>
-                $$\label{Tabla:AHP}$$
+                <a id="Tabla:AHP"></a>
                 <p>
                     Una vez creada la matriz de comparaciones, el autovector
                     principal de la misma contiene los distintos pesos a asignar
@@ -2269,21 +2259,21 @@
                     <i> verdadero </i>
                     y
                     <i> falso </i>
-                    . El ejemplo de la figura \ref{Fig:Factores_restricciones}
+                    . El ejemplo de la figura <a href="#Fig:Factores_restricciones">20.11</a>
                     muestra un supuesto de combinación de dos factores y una
                     restricción en un modelo sencillo.
                 </p>
 <p>
 <figure>
 <img alt="Factores_restricciones" src="../img/Factores_restricciones.png" width="85.0%"/>
-<figcaption>
+<figcaption>Figura 20.11: 
                             Combinación de factores y restricciones en un modelo
                             sencillo. Los factores a) y b) se combinan para
                             obtener un resultado ponderado d). A este se le
                             aplica después la restricción c) para obtener el
                             mapa final e).
                         </figcaption>
-                        . $$\label{Fig:Factores_restricciones}$$
+                        . <a id="Fig:Factores_restricciones"></a>
                     </figure>
 </p>
 <h2 id="Análisis de Componentes Principales">
@@ -2328,9 +2318,7 @@
 <p>
                     En el caso de imágenes con elevado número de bandas
                     (multiespectrales e hiperespectrales), vimos en el capítulo
-                    <a href="Imagenes.html#Procesado_imagenes">
-                        Procesado_imagenes
-                    </a>
+                    <a href="Imagenes.html#Procesado_imagenes">19</a>
                     que la representación de estas no puede hacerse empleando
                     todas las bandas, sino que deben prepararse composiciones
                     con, a lo sumo, tres bandas. Reducir un conjunto de muchas
@@ -2420,7 +2408,7 @@
 <p>
                     Para calcular la matriz del cambio de base que define la
                     transformación, se puede partir de la matriz de covarianzas
-                    $C$ (ver ecuación \ref{Eq:Matriz_covarianzas}) o bien de la
+                    $C$ (ver ecuación <a href="#Eq:Matriz_covarianzas">(4)</a>) o bien de la
                     matriz de correlación $\rho$, en la cual los elementos son
                     los coeficientes de correlación de Pearson. Es decir,
                 </p>

@@ -19,7 +19,7 @@
 <body lang="es">
 <div class="main">
 <div class="g960" id="chapter">
-<h1>Costes, distancias y áreas de influencia</h1>
+<h1 id="Costes">Costes, distancias y áreas de influencia</h1>
 <h2 id="Introducción">Introducción</h2>
 <p>
                     Desplazarse entre dos puntos cualesquiera del espacio
@@ -143,17 +143,17 @@
 <p>
 <figure>
 <img alt="Ejemplo_superficie_friccion" src="../img/Ejemplo_superficie_friccion.png" width="30.0%"/>
-<figcaption>
+<figcaption>Figura 17.1: 
                             Una superficie de fricción permite calcular el coste
                             de una ruta definida sobre ella.
                         </figcaption>
-                        $$\label{Fig:Ejemplo_superficie_friccion}$$
+                        <a id="Fig:Ejemplo_superficie_friccion"></a>
                     </figure>
 </p>
 <p>
                     Un ejercicio sencillo para comenzar a trabajar con
                     superficies de fricción es el mostrado en la figura
-                    \ref{Fig:Ejemplo_superficie_friccion}. Sobre la pequeña capa
+                    <a href="#Fig:Ejemplo_superficie_friccion">17.1</a>. Sobre la pequeña capa
                     ráster de la figura con valores de fricción, se representa
                     una ruta entre dos de sus celdas. Podemos calcular el coste
                     total de recorrer la ruta sumando los costes de cada
@@ -176,7 +176,7 @@
                 </p>
 <p>
                     Con lo anterior, el coste de la ruta señalada en la figura
-                    \ref{Fig:Ejemplo_superficie_friccion}, comenzando en la
+                    <a href="#Fig:Ejemplo_superficie_friccion">17.1</a>, comenzando en la
                     celda de la esquina superior izquierda, es igual a
                 </p>
 <p>
@@ -273,7 +273,7 @@
                     alguna perturbación.
                 </p>
 <p>
-                    En la figura \ref{Fig:Coste_acumulado} podemos ver la capa
+                    En la figura <a href="#Fig:Coste_acumulado">17.2</a> podemos ver la capa
                     de coste acumulado resultante de utilizar tres puntos de
                     destino y una superficie de fricción constante. Puesto que
                     la superficie de fricción es constante, dicho coste
@@ -282,13 +282,13 @@
 <p>
 <figure>
 <img alt="Coste_acumulado" src="../img/Coste_acumulado.png" width="45.0%"/>
-<figcaption>
+<figcaption>Figura 17.2: 
                             Capa de coste acumulado para tres puntos de destino
                             y con una superficie de fricción constante. Para
                             lograr una visualización más explícita se ha añadido
                             un sombreado en función del propio coste.
                         </figcaption>
-                        $$\label{Fig:Coste_acumulado}$$
+                        <a id="Fig:Coste_acumulado"></a>
                     </figure>
 </p>
 
@@ -302,7 +302,7 @@
                     necesariamente localizaciones puntuales aisladas. Podemos
                     establecer grupos de celdas de destino contiguas, que en
                     realidad representan áreas de
-                    destino\ref{Fig:Coste_acumulado_area}. Esto nos permite
+                    destino<a href="#Fig:Coste_acumulado_area">17.3</a>. Esto nos permite
                     recoger entidades lineales (por ejemplo, para calculo de
                     costes de desplazamiento a una carretera) o de área, además
                     de, por supuesto, elementos puntuales .
@@ -315,7 +315,7 @@
                     $3\times 3$ obliga a que la dirección sea una de las
                     definidas por las ocho celdas circundantes, es decir,
                     siempre un múltiplo de 45°. Observando la figura
-                    \ref{Fig:Coste_acumulado_area}, no es difícil percibir el
+                    <a href="#Fig:Coste_acumulado_area">17.3</a>, no es difícil percibir el
                     efecto de esta limitación, del mismo modo que era sencillo
                     detectar visualmente las deficiencias del modelo D8. Este
                     efecto es especialmente patente al emplear una superficie de
@@ -325,13 +325,13 @@
 <p>
 <figure>
 <img alt="Coste_acumulado_area" src="../img/Coste_acumulado_area.png" width="80.0%"/>
-<figcaption>
+<figcaption>Figura 17.3: 
                             Superficie de coste acumulado representando el coste
                             mínimo a un área de destino. Las celdas en blanco
                             indican las celdas de destino, para las cuales el
                             coste acumulado es nulo.
                         </figcaption>
-                        $$\label{Fig:Coste_acumulado_area}$$
+                        <a id="Fig:Coste_acumulado_area"></a>
                     </figure>
 </p>
 <p>
@@ -348,16 +348,16 @@
                     <a href="../bib.htm#Chaoqing2003IJGIS">
                         Chaoqing2003IJGIS
                     </a>
-                    ]. La figura \ref{Fig:Tipos_vecindad} muestra esquemas de
+                    ]. La figura <a href="#Fig:Tipos_vecindad">17.4</a> muestra esquemas de
                     ambos tipos de vecindad.
                 </p>
 <p>
 <figure>
 <img alt="Tipos_vecindad" src="../img/Tipos_vecindad.png" width="70.0%"/>
-<figcaption>
+<figcaption>Figura 17.4: 
                             Tipos de vecindad. a) de caballo, b) de reina.
                         </figcaption>
-                        $$\label{Fig:Tipos_vecindad}$$
+                        <a id="Fig:Tipos_vecindad"></a>
                     </figure>
 </p>
 <h3 id="Coste isotrópico &lt;i&gt;vs&lt;/i&gt; coste anisotrópico">
@@ -503,18 +503,18 @@
                     de cauce son en este caso las celdas de destino.
                 </p>
 <p>
-                    La figura \ref{Fig:Distancia_cauce} muestra un mapa de
+                    La figura <a href="#Fig:Distancia_cauce">17.5</a> muestra un mapa de
                     distancia euclídea a un cauce, así como otro de distancia
                     hidrológica, pudiendo apreciarse la diferencia entre ambas.
                 </p>
 <p>
 <figure>
 <img alt="Distancia_cauce" src="../img/Distancia_cauce.png" width="90.0%"/>
-<figcaption>
+<figcaption>Figura 17.5: 
                             a) Distancia euclídea al cauce, b) distancia
                             hidrológica al cauce.
                         </figcaption>
-                        $$\label{Fig:Distancia_cauce}$$
+                        <a id="Fig:Distancia_cauce"></a>
                     </figure>
                     Un problema adicional de trabajar con superficies de
                     fricción anisotrópicas es la combinación de varias fuerzas
@@ -594,7 +594,7 @@
                     vista tridimensional, empleando el coste como elevación.
                     Visualizar así esta superficie es una forma muy intuitiva de
                     ver lo que representa y cómo utilizarla. La figura
-                    \ref{Fig:Coste_acumulado_3D} muestra la capa de coste
+                    <a href="#Fig:Coste_acumulado_3D">17.6</a> muestra la capa de coste
                     acumulado, así como una ruta óptima. Se ve que la superficie
                     contiene tantos sumideros como puntos de destino. Estas son
                     las zonas de mínimo coste (coste cero, ya que son los
@@ -605,11 +605,11 @@
 <p>
 <figure>
 <img alt="Coste_acumulado_3D" src="../img/Coste_acumulado_3D.png" width="40.0%"/>
-<figcaption>
+<figcaption>Figura 17.6: 
                             Representación tridimensional de una capa de coste
                             acumulado y una ruta óptima sobre esta.
                         </figcaption>
-                        $$\label{Fig:Coste_acumulado_3D}$$
+                        <a id="Fig:Coste_acumulado_3D"></a>
                     </figure>
 </p>
 <p>
@@ -682,7 +682,7 @@
                     Zonas de influencia de dimensión fija
                 </h3>
 <p id="Zonas_influencia_dimension_fija">
-                    Para comenzar, la figura \ref{Fig:Zona_influencia_raster}
+                    Para comenzar, la figura <a href="#Fig:Zona_influencia_raster">17.7</a>
                     muestra una comparación entre la zona de influencia
                     calculada sobre el trazado del cauce recogido según un
                     modelo vectorial y la misma zona calculada sobre una base
@@ -697,11 +697,11 @@
 <p>
 <figure>
 <img alt="Zona_influencia_raster" src="../img/Zona_influencia_raster.png" width="100%"/>
-<figcaption>
+<figcaption>Figura 17.7: 
                             Comparación entre a) zona de influencia en formato
                             vectorial y b) zona de influencia en formato ráster.
                         </figcaption>
-                        $$\label{Fig:Zona_influencia_raster}$$
+                        <a id="Fig:Zona_influencia_raster"></a>
                     </figure>
 </p>
 <p>
@@ -733,7 +733,7 @@
                     euclídea. En el caso vectorial, este cálculo no es posible
                     desarrollarlo, ya que se trata de un proceso meramente
                     geométrico sin el concurso de capas adicionales de fricción.
-                    Por ejemplo, la figura \ref{Fig:Zona_influencia_dist_hidro}
+                    Por ejemplo, la figura <a href="#Fig:Zona_influencia_dist_hidro">17.8</a>
                     muestra la misma zona de influencia anterior, con la misma
                     distancia máxima, pero en este caso se trata de una
                     distancia hidrológica en lugar de una euclídea.
@@ -741,17 +741,17 @@
 <p>
 <figure>
 <img alt="Zona_influencia_dist_hidro" src="../img/Zona_influencia_dist_hidro.png" width="45.0%"/>
-<figcaption>
+<figcaption>Figura 17.8: 
                             Zona de influencia de un cauce basada en distancia
                             hidrológica.
                         </figcaption>
-                        $$\label{Fig:Zona_influencia_dist_hidro}$$
+                        <a id="Fig:Zona_influencia_dist_hidro"></a>
                     </figure>
 </p>
 
 <p>
                     Otro ejemplo lo encontramos en la figura
-                    \ref{Fig:Zona_influencia_especie}, la cual representa el
+                    <a href="#Fig:Zona_influencia_especie">17.9</a>, la cual representa el
                     espacio que se supone ocupado por una determinada especie. A
                     partir de tres puntos donde se ha detectado la presencia de
                     dicha especie, asignando por simplicidad un coste constante
@@ -764,11 +764,11 @@
 <p>
 <figure>
 <img alt="Zona_influencia_especie" src="../img/Zona_influencia_especie.png" width="45.0%"/>
-<figcaption>
+<figcaption>Figura 17.9: 
                             Zona de influencia de una especie dada su área de
                             residencia y un coste máximo de desplazamiento.
                         </figcaption>
-                        $$\label{Fig:Zona_influencia_especie}$$
+                        <a id="Fig:Zona_influencia_especie"></a>
                     </figure>
 </p>
 <p>
@@ -836,7 +836,7 @@
                     asignamos valor de sin datos para indicar que no son
                     transitables. Despues, calculamos la superficie de coste
                     acumulado, tomando las celdas de carretera como celdas de
-                    destino (Figura \ref{Fig:Zona_influencia_vehiculo}). No
+                    destino (Figura <a href="#Fig:Zona_influencia_vehiculo">17.10</a>). No
                     todas las celdas con pendiente inferior al 5% forman parte
                     del área de influencia, ya que, aunque el vehículo puede
                     transitarlas, algunas no puede alcanzarlas, y quedan como
@@ -851,14 +851,14 @@
 <p>
 <figure>
 <img alt="Zona_influencia_vehiculo" src="../img/Zona_influencia_vehiculo.png" width="40.0%"/>
-<figcaption>
+<figcaption>Figura 17.10: 
                             Zona de influencia (en azul) de una vía (en rojo) ,
                             suponiendo que es posible el desplazamiento desde
                             esta siempre que la pendiente no supere el 5%. En el
                             fondo, mapa de pendientes. Tonalidades más oscuras
                             indican mayor pendiente.
                         </figcaption>
-                        $$\label{Fig:Zona_influencia_vehiculo}$$
+                        <a id="Fig:Zona_influencia_vehiculo"></a>
                     </figure>
 </p>
 <p>
@@ -870,7 +870,7 @@
                     es relevante en este caso. Lo utilizamos simplemente para
                     incorporar la conectividad de las distintas celdas
                     transitables con la vía central. Es por ello que el mapa de
-                    la figura \ref{Fig:Zona_influencia_vehiculo} solo marca la
+                    la figura <a href="#Fig:Zona_influencia_vehiculo">17.10</a> solo marca la
                     zona de influencia sin incorporar los valores interiores de
                     coste acumulado (en este caso pendiente acumulada), ya que
                     no son de interés.
@@ -895,7 +895,7 @@
 <p>
                     Si en el caso del vehículo teníamos un umbral fijo, ahora
                     este umbral es variable y depende del calado. Como muestra
-                    la figura \ref{Fig:Influencia_calado}, para una elevación
+                    la figura <a href="#Fig:Influencia_calado">17.11</a>, para una elevación
                     $z$ en la celda de cauce y un calado $h$, el agua podrá
                     inundar aquellas celdas contiguas con elevación menor que
                     $z+h$. Si tomamos la capa de calado y le sumamos el MDE,
@@ -923,12 +923,12 @@
 <p>
 <figure>
 <img alt="Influencia_calado" src="../img/Influencia_calado.png" width="80.0%"/>
-<figcaption>
+<figcaption>Figura 17.11: 
                             El calado $h$ define la inundabilidad de las zonas
                             circundantes al cauce, en función de la elevación de
                             estas. En rojo, celda central del cauce.
                         </figcaption>
-                        $$\label{Fig:Influencia_calado}$$
+                        <a id="Fig:Influencia_calado"></a>
                     </figure>
 </p>
 <h2 id="Influencia acumulada">Influencia acumulada</h2>
@@ -1047,7 +1047,7 @@
                     recorrerse únicamente en una dirección, se recogen mejor
                     mediante un modelo de representación vectorial, como ya
                     vimos en el capítulo
-                    <a href="Tipos_datos.html#Tipos_datos"> Tipos_datos </a>
+                    <a href="Tipos_datos.html#Tipos_datos">5</a>
                     al introducir el concepto de topología (de ese capítulo
                     deberías recordar también los conceptos de arco y nodo, que
                     aquí resultan básicos).
@@ -1118,20 +1118,20 @@
                     .
                 </p>
 <p>
-                    La figura \ref{Fig:Dijkstra} muestra un ejemplo de un grafo
+                    La figura <a href="#Fig:Dijkstra">17.12</a> muestra un ejemplo de un grafo
                     muy sencillo y el proceso de ejecución del algoritmo de
                     Dijkstra sobre este.
                 </p>
 <p>
 <figure>
 <img alt="Dijkstra" src="../img/Dijkstra.png" width="70.0%"/>
-<figcaption>
+<figcaption>Figura 17.12: 
                             Ejemplo de aplicación del algoritmo de Dijkstra para
                             cálculo de rutas de mínimo coste. De izquierda a
                             derecha, etapas sucesivas de asignación de coste por
                             nodos (Adaptado de Wikipedia).
                         </figcaption>
-                        $$\label{Fig:Dijkstra}$$
+                        <a id="Fig:Dijkstra"></a>
                     </figure>
 </p>
 <p>
@@ -1168,17 +1168,17 @@
                     puntos, minimizando el gasto en tuberías.
                 </p>
 <p>
-                    La figura \ref{Fig:MST} presenta un ejemplo de uno de estos
+                    La figura <a href="#Fig:MST">17.13</a> presenta un ejemplo de uno de estos
                     árboles.
                 </p>
 <p>
 <figure>
 <img alt="MST" src="../img/MST.png" width="50.0%"/>
-<figcaption>
+<figcaption>Figura 17.13: 
                             Árbol mínimo de recubrimiento para un conjunto de
                             puntos.
                         </figcaption>
-                        $$\label{Fig:MST}$$
+                        <a id="Fig:MST"></a>
                     </figure>
 </p>
 
@@ -1277,18 +1277,18 @@
                     realizar empleando la misma metodología.
                 </p>
 <p>
-                    En la figura \ref{Fig:TSP} puede verse el circuito óptimo
+                    En la figura <a href="#Fig:TSP">17.14</a> puede verse el circuito óptimo
                     para el conjunto de puntos empleado en el ejemplo anterior
-                    de la figura \ref{Fig:MST}.
+                    de la figura <a href="#Fig:MST">17.13</a>.
                 </p>
 <p>
 <figure>
 <img alt="TSP" src="../img/TSP.png" width="50.0%"/>
-<figcaption>
+<figcaption>Figura 17.14: 
                             Solución al problema del viajante para un conjunto
                             de puntos.
                         </figcaption>
-                        $$\label{Fig:TSP}$$
+                        <a id="Fig:TSP"></a>
                     </figure>
 </p>
 <p>
@@ -1299,15 +1299,13 @@
                     hemos visto para el caso ráster, donde la anchura de estos
                     era variable y no se presentaba la característica simetría
                     de los que vimos en el capítulo
-                    <a href="Operaciones_geometricas.html#Operaciones_geometricas">
-                        Operaciones_geometricas
-                    </a>
+                    <a href="Operaciones_geometricas.html#Operaciones_geometricas">16</a>
                     . Sobre dicha red, podemos calcular puntos a una distancia
                     dada, y con ellos crear el polígono que delimita la zona de
                     influencia.
                 </p>
 <p>
-                    La figura \ref{Fig:Buffer_vectorial_red} muestra una red
+                    La figura <a href="#Fig:Buffer_vectorial_red">17.15</a> muestra una red
                     viaria con costes asociados, y una posible zona de
                     influencia basada en dichos costes en lugar de en distancia
                     euclídea.
@@ -1315,12 +1313,12 @@
 <p>
 <figure>
 <img alt="Buffer_vectorial_red" src="../img/Buffer_vectorial_red.png" width="70.0%"/>
-<figcaption>
+<figcaption>Figura 17.15: 
                             Zona de influencia de un punto considerando
                             distancias sobre una red en lugar de distancia
                             euclídea.
                         </figcaption>
-                        $$\label{Fig:Buffer_vectorial_red}$$
+                        <a id="Fig:Buffer_vectorial_red"></a>
                     </figure>
 </p>
 <h2 id="Resumen">Resumen</h2>

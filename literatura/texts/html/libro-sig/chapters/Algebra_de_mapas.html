@@ -19,7 +19,7 @@
 <body lang="es">
 <div class="main">
 <div class="g960" id="chapter">
-<h1>Álgebra de mapas</h1>
+<h1 id="Algebra_de_mapas">Álgebra de mapas</h1>
 
 <h2 id="Introducción">Introducción</h2>
 <p id="Introduccion_algebra_de_mapas">
@@ -40,9 +40,7 @@
                     de las operaciones geométricas (incluidas dentro de la
                     geometría computacional), cuyos procesos se tratarán en el
                     capítulo
-                    <a href="Operaciones_geometricas.html#Operaciones_geometricas">
-                        Operaciones_geometricas
-                    </a>
+                    <a href="Operaciones_geometricas.html#Operaciones_geometricas">16</a>
                     .
                 </p>
 <p>
@@ -133,7 +131,7 @@
                     ]
                 </p>
 <p>
-                    \begin{equation} \label{Eq:USLE} A = R\cdot K \cdot LS \cdot
+                    <a id="Eq:USLE"></a>\begin{equation} \label{Eq:USLE} A = R\cdot K \cdot LS \cdot
                     C \cdot P \end{equation}
                 </p>
 <p>
@@ -149,12 +147,12 @@
                     puntos de la zona estudiada, obtendremos una nueva capa de
                     dicha variable, evaluando la anterior expresión para cada
                     una de las celdas de esas capas ráster (Figura
-                    \ref{Fig:USLE}).
+                    <a href="#Fig:USLE">21.1</a>).
                 </p>
 <p>
 <figure>
 <img alt="USLE" src="../img/USLE.png" width="70.0%"/>
-<figcaption>
+<figcaption>Figura 21.1: 
                             Puede extenderse una formula algebraica tal como la
                             de la Ecuación Universal de Pérdidas de Suelo (USLE)
                             a un conjunto de capas. Basta operar celda a celda
@@ -162,7 +160,7 @@
                             implicadas, para obtener una nueva capa resultante
                             con el conjunto de valores calculados.
                         </figcaption>
-                        $$\label{Fig:USLE}$$
+                        <a id="Fig:USLE"></a>
                     </figure>
 </p>
 <p>
@@ -178,7 +176,7 @@
                 </p>
 <p>
                     En este caso, basta con aplicar la expresión mostrada en la
-                    figura \ref{Fig:USLE} celda a celda, y obtener tantos
+                    figura <a href="#Fig:USLE">21.1</a> celda a celda, y obtener tantos
                     valores resultantes como celdas haya, que conformarán una
                     nueva capa con la distribución espacial de las pérdidas de
                     suelo correspondientes.
@@ -195,15 +193,15 @@
                     nos indique las pérdidas medias en cada cuenca, de interés
                     sin duda para localizar las unidades que puedan presentar
                     mayores problemas de erosión (Figura
-                    \ref{Fig:USLE_por_subcuencas}).
+                    <a href="#Fig:USLE_por_subcuencas">21.2</a>).
                 </p>
 <p>
 <figure>
 <img alt="USLE_por_subcuencas" src="../img/USLE_por_subcuencas.png" width="100%"/>
-<figcaption>
+<figcaption>Figura 21.2: 
                             Valores de pérdidas de suelo por subcuencas.
                         </figcaption>
-                        $$\label{Fig:USLE_por_subcuencas}$$
+                        <a id="Fig:USLE_por_subcuencas"></a>
                     </figure>
 </p>
 <p>
@@ -288,14 +286,14 @@
 <p id="Funciones_locales">
 <figure>
 <img alt="Funciones_locales" src="../img/Funciones_locales.png" width="50.0%"/>
-<figcaption>
+<figcaption>Figura 21.3: 
                             Las funciones de análisis local analizan los valores
                             de una celda concreta en una serie de capas para
                             obtener el valor resultante. En rojo, celdas de
                             partida analizadas. En verde, celda que recoge el
                             resultado.
                         </figcaption>
-                        $$\label{Fig:Funciones_locales}$$
+                        <a id="Fig:Funciones_locales"></a>
                     </figure>
 </p>
 <p>
@@ -306,7 +304,7 @@
                     dada es función exclusivamente de lo que se encuentra en
                     dicha localización, no dependiendo en modo alguno de otras
                     localizaciones (otras celdas) (Figura
-                    \ref{Fig:Funciones_locales}).
+                    <a href="#Fig:Funciones_locales">21.3</a>).
                 </p>
 <p>
                     Las funciones locales son las que utilizamos cuando
@@ -346,7 +344,7 @@
                     relación a la media de los valores de la capa) muestran
                     mucha más información si aplicamos una transformación
                     logarítmica. En la figura
-                    \ref{Fig:Transformacion_logaritmica} vemos una capa de área
+                    <a href="#Fig:Transformacion_logaritmica">21.4</a> vemos una capa de área
                     acumulada $a$ (este concepto hidrológico se explicará en el
                     apartado
                     <a href="Geomorfometria.html#Area_acumulada">
@@ -361,13 +359,13 @@
 <p>
 <figure>
 <img alt="Transformacion_logaritmica" src="../img/Transformacion_logaritmica.png" width="90.0%"/>
-<figcaption>
+<figcaption>Figura 21.4: 
                             La aplicación de una transformación logarítmica
                             modifica la representación visual de una capa. a)
                             Capa original, b) capa tras trasformación
                             logarítmica.
                         </figcaption>
-                        $$\label{Fig:Transformacion_logaritmica}$$
+                        <a id="Fig:Transformacion_logaritmica"></a>
                     </figure>
 </p>
 <p>
@@ -401,7 +399,7 @@
                     discreta en la que las celdas serán clasificadas en grupos
                     según el valor de la variable de partida, o bien reconvertir
                     una clasificación ya existente en otra de acuerdo a unas
-                    condiciones establecidas. La figura \ref{Fig:Clases_pdte}
+                    condiciones establecidas. La figura <a href="#Fig:Clases_pdte">21.5</a>
                     muestra una clasificación de los valores de pendiente en
                     clases, práctica habitual en muchas disciplinas a la hora de
                     trabajar con este parámetro. Para ello se ha utilizado el
@@ -420,12 +418,12 @@
 <p>
 <figure>
 <img alt="Clases_pdte" src="../img/Clases_pdte.png" width="100%"/>
-<figcaption>
+<figcaption>Figura 21.5: 
                             Mediante una función local de reclasificación,
                             podemos convertir una capa de valores continuos en
                             una capa de clases con información discreta.
                         </figcaption>
-                        $$\label{Fig:Clases_pdte}$$
+                        <a id="Fig:Clases_pdte"></a>
                     </figure>
 </p>
 <p>
@@ -476,14 +474,14 @@
                         en todas las capas, el código de la capa donde aparece
                         ese valor mayor, o el numero de capas con valores
                         iguales a uno dado. La figura
-                        \ref{Fig:Analisis_local_estadistico} muestra algunos
+                        <a href="#Fig:Analisis_local_estadistico">21.6</a> muestra algunos
                         ejemplos simples basados en estas ideas.
                     </li>
 </ul>
 <p>
 <figure>
 <img alt="Analisis_local_estadistico" src="../img/Analisis_local_estadistico.png" width="60.0%"/>
-<figcaption>
+<figcaption>Figura 21.6: 
                             Algunos ejemplos sencillos de análisis local
                             estadístico con múltiples capas. En la fila
                             superior, capas de origen y su numeración
@@ -495,7 +493,7 @@
                             establecerse un valor resultante por no estar este
                             bien definido.
                         </figcaption>
-                        $$\label{Fig:Analisis_local_estadistico}$$
+                        <a id="Fig:Analisis_local_estadistico"></a>
                     </figure>
 </p>
 <p>
@@ -554,7 +552,7 @@
 <p>
                     Partiendo de una capa de usos de suelo y una de tipos de
                     suelo, podemos obtener una nueva clasificación que combine
-                    ambas (Figura \ref{Fig:Combinacion_capas_categoricas}). Un
+                    ambas (Figura <a href="#Fig:Combinacion_capas_categoricas">21.7</a>). Un
                     proceso como se realiza, por ejemplo, para el cálculo del
                     Número de Curva [
                     <a href="../bib.htm#USDA1986TR55"> USDA1986TR55 </a>
@@ -567,11 +565,11 @@
 <p>
 <figure>
 <img alt="Combinacion_capas_categoricas" src="../img/Combinacion_capas_categoricas.png" width="95.0%"/>
-<figcaption>
+<figcaption>Figura 21.7: 
                             Combinación de dos capas categóricas para crear una
                             nueva clasificación que une ambas.
                         </figcaption>
-                        $$\label{Fig:Combinacion_capas_categoricas}$$
+                        <a id="Fig:Combinacion_capas_categoricas"></a>
                     </figure>
 </p>
 <p>
@@ -612,17 +610,17 @@
 <p>
 <figure>
 <img alt="Combinacion_capas_categoricas_peq" src="../img/Combinacion_capas_categoricas_peq.png" width="90.0%"/>
-<figcaption>
+<figcaption>Figura 21.8: 
                             Ejemplo de combinación de dos capas categóricas. a)
                             capas originales, b) capas reclasificadas, c)
                             resultado.
                         </figcaption>
-                        $$\label{Fig:Combinacion_capas_categoricas_peq}$$
+                        <a id="Fig:Combinacion_capas_categoricas_peq"></a>
                     </figure>
 </p>
 <p>
                     Para ver un ejemplo que sea manejable, en la figura
-                    \ref{Fig:Combinacion_capas_categoricas_peq} se muestran dos
+                    <a href="#Fig:Combinacion_capas_categoricas_peq">21.8</a> se muestran dos
                     capas con su valores originales, las capas reclasificadas
                     según el esquema anterior, y la capa resultante.
                 </p>
@@ -658,7 +656,7 @@
                     análisis. Ese es el caso de la creación de
                     <i> máscaras </i>
                     , que nos permiten restringir la información de la capa a
-                    una parte concreta de la misma. La figura \ref{Fig:Mascara}
+                    una parte concreta de la misma. La figura <a href="#Fig:Mascara">21.9</a>
                     muestra cómo un modelo digital del terreno se recorta para
                     contener información únicamente dentro de una zona definida,
                     en este caso todas las celdas situadas a más de 180 metros
@@ -677,13 +675,13 @@
 <p>
 <figure>
 <img alt="Mascara" src="../img/Mascara.png" width="90.0%"/>
-<figcaption>
+<figcaption>Figura 21.9: 
                             Recorte de una capa empleando una mascara con celdas
                             sin datos. La rampa de colores se ha variado en la
                             capa recortada para ajustarse al nuevo rango de
                             valores de esta.
                         </figcaption>
-                        $$\label{Fig:Mascara}$$
+                        <a id="Fig:Mascara"></a>
                     </figure>
 </p>
 <p>
@@ -697,7 +695,7 @@
                     de datos, asignando a cada celda un valor que deriva de su
                     valor en la capa de partida, así como de los valores de las
                     situadas en un entorno inmediato de esta (Figura
-                    \ref{Fig:Funciones_focales}). La función focal queda así
+                    <a href="#Fig:Funciones_focales">21.10</a>). La función focal queda así
                     definida por las dimensiones y forma del entorno a
                     considerar, así como por la función a aplicar sobre los
                     valores recogidos en este.
@@ -705,14 +703,14 @@
 <p>
 <figure>
 <img alt="Funciones_focales" src="../img/Funciones_focales.png" width="50.0%"/>
-<figcaption>
+<figcaption>Figura 21.10: 
                             Las funciones de análisis focal analizan los valores
                             de una celda y las situadas en un entorno de esta
                             para obtener el valor resultante. En rojo, celdas de
                             partida analizadas. En verde, celda que recoge el
                             resultado.
                         </figcaption>
-                        $$\label{Fig:Funciones_focales}$$
+                        <a id="Fig:Funciones_focales"></a>
                     </figure>
 </p>
 <p>
@@ -739,7 +737,7 @@
 <p>
 <figure>
 <img alt="Notacion_ventana" src="../img/Notacion_ventana.png" width="15.0%"/>
-                        $$\label{Fig:Notacion_ventana}$$
+                        <a id="Fig:Notacion_ventana"></a>
                     </figure>
 </p>
 <p>
@@ -756,19 +754,19 @@
                     ventana no podría quedar centrada sobre la celda a evaluar,
                     sino desplazada. De igual forma, la ventana no ha de ser
                     necesariamente cuadrada, y otras formas distintas son
-                    aplicables. La figura \ref{Fig:Tipos_ventana} muestra
+                    aplicables. La figura <a href="#Fig:Tipos_ventana">21.11</a> muestra
                     algunas de las más comunes, todas ellas también aplicables a
                     distintos tamaños.
                 </p>
 <p>
 <figure>
 <img alt="Tipos_ventana" src="../img/Tipos_ventana.png" width="65.0%"/>
-<figcaption>
+<figcaption>Figura 21.11: 
                             Algunos de los tipos de ventana de análisis más
                             comunes en distintos tamaños. a) cuadrada, b)
                             circular
                         </figcaption>
-                        $$\label{Fig:Tipos_ventana}$$
+                        <a id="Fig:Tipos_ventana"></a>
                     </figure>
 </p>
 <p>
@@ -791,7 +789,7 @@
 <b> Combinaciones lineales </b>
                         . De acuerdo con expresiones de la siguiente forma:
                         <p>
-                            \begin{equation} \label{Eq:VentanaConvolucion}
+                            <a id="Eq:VentanaConvolucion"></a>\begin{equation} \label{Eq:VentanaConvolucion}
                             y=\frac{\sum_{i=1}^n z_i k_i}{\sum_{i=1}^n k_i} \ ;
                             \ k_i \in \mathbb{R} \end{equation}
                         </p>
@@ -881,7 +879,7 @@
                     necesario tener en cuenta el significado del parámetro a
                     calcular para establecer unas dimensiones correctas
                     —dimensiones en unidades reales, no en número de celdas— de
-                    la ventana. La figura \ref{Fig:Comparacion_tamanos_ventana}
+                    la ventana. La figura <a href="#Fig:Comparacion_tamanos_ventana">21.12</a>
                     muestra cómo el efecto de un filtro de media, el cual
                     produce un desenfoque de la imagen, se hace más patente a
                     medida que empleamos ventanas de análisis mayores.
@@ -902,12 +900,12 @@
 <p>
 <figure>
 <img alt="Comparacion_tamanos_ventana" src="../img/Comparacion_tamanos_ventana.png" width="80.0%"/>
-<figcaption>
+<figcaption>Figura 21.12: 
                             Resultados de un filtro de mediana sobre una imagen
                             para distintos tamaños de ventana. a) $5\times5$, b)
                             $10\times10$ c) $20\times20$
                         </figcaption>
-                        $$\label{Fig:Comparacion_tamanos_ventana}$$
+                        <a id="Fig:Comparacion_tamanos_ventana"></a>
                     </figure>
 </p>
 <p>
@@ -917,7 +915,7 @@
                     los bordes de la capa, ya que en su caso siempre habrá
                     algunas celdas de la ventana que caigan fuera y para las
                     cuales no tengamos un valor definido (Figura
-                    \ref{Fig:Analisis_focal_bordes}). En este caso, debe o bien
+                    <a href="#Fig:Analisis_focal_bordes">21.13</a>). En este caso, debe o bien
                     definirse una nueva formulación para estas celdas de borde,
                     o trabajar únicamente con las celdas interiores a la capa, o
                     directamente asignar un valor de sin datos a la capa
@@ -929,13 +927,13 @@
 <p>
 <figure>
 <img alt="Analisis_focal_bordes" src="../img/Analisis_focal_bordes.png" width="50.0%"/>
-<figcaption>
+<figcaption>Figura 21.13: 
                             En las celdas de borde la ventana de análisis no
                             puede definirse en su totalidad. Las celdas en rojo
                             representan celdas fuera de la capa para las cuales
                             no existe información
                         </figcaption>
-                        $$\label{Fig:Analisis_focal_bordes}$$
+                        <a id="Fig:Analisis_focal_bordes"></a>
                     </figure>
 </p>
 
@@ -962,7 +960,7 @@
                     Las funciones de análisis zonal asocian a cada celda valores
                     relativos no a ella misma ni a un entorno fijo alrededor,
                     sino a la clase a la que dicha celda pertenece (Figura
-                    \ref{Fig:Funciones_zonales}). Se necesita, por tanto, una
+                    <a href="#Fig:Funciones_zonales">21.14</a>). Se necesita, por tanto, una
                     capa de apoyo que contenga la pertenencia de cada celda a
                     una u otra clase, ya que la utilización de una celda en el
                     análisis no se establece por posición, como en los casos
@@ -972,13 +970,13 @@
                 </p>
 <figure>
 <img alt="Funciones_zonales" src="../img/Funciones_zonales.png" width="50%"/>
-<figcaption>
+<figcaption>Figura 21.14: 
                         Las funciones de análisis zonal analizan los valores de
                         todas las celdas asociadas a una misma clase cada para
                         obtener el valor resultante. En rojo, celdas de partida
                         analizadas. En verde, celda que recoge el resultado.
                     </figcaption>
-                    $$\label{Fig:Funciones_zonales}$$
+                    <a id="Fig:Funciones_zonales"></a>
                 </figure>
 <p>
                     Lo habitual es emplear esta capa de clases en conjunción con
@@ -993,7 +991,7 @@
 <p>
                     La definición del conjunto de celdas relacionadas con una
                     dada puede realizarse de dos formas distintas (Figura
-                    \ref{Fig:Definicion_clases}):
+                    <a href="#Fig:Definicion_clases">21.15</a>):
                 </p>
 
 <ul>
@@ -1010,14 +1008,14 @@
 <p>
 <figure>
 <img alt="Definicion_clases" src="../img/Definicion_clases.png" width="65.0%"/>
-<figcaption>
+<figcaption>Figura 21.15: 
                             Formas de definir las clases para el análisis zonal.
                             En verde, celda de análisis. En rojo, celdas a
                             considerar en su misma clase para ser empleadas en
                             el cálculo. a) asignación por valor con contigüidad,
                             b) asignación únicamente por valor.
                         </figcaption>
-                        $$\label{Fig:Definicion_clases}$$
+                        <a id="Fig:Definicion_clases"></a>
                     </figure>
 </p>
 <p>
@@ -1055,7 +1053,7 @@
 <p id="Funciones_globales">
                     Las funciones globales son aquellas que utilizan la
                     totalidad de valores de la capa para la obtención del
-                    resultado (Figura \ref{Fig:Funciones_globales}). Por su
+                    resultado (Figura <a href="#Fig:Funciones_globales">21.16</a>). Por su
                     forma de operar, no generan exclusivamente nuevas capas como
                     las anteriores funciones, sino tanto valores concretos como
                     objetos geográficos de diversa índole.
@@ -1063,7 +1061,7 @@
 <p>
 <figure>
 <img alt="Funciones_globales" src="../img/Funciones_globales.png" width="90.0%"/>
-<figcaption>
+<figcaption>Figura 21.16: 
                             Las funciones de análisis global analizan el
                             conjunto de valores de una capa para obtener un
                             valor resultante, que puede ser tanto un objeto
@@ -1071,14 +1069,14 @@
                             escalar sencillo, una tabla u otro tipo de
                             resultado.
                         </figcaption>
-                        $$\label{Fig:Funciones_globales}$$
+                        <a id="Fig:Funciones_globales"></a>
                     </figure>
 </p>
 <p>
                     Por ejemplo, los valores máximo y mínimo de la capa que son
                     necesarios para normalizar esta se obtienen mediante una
                     función global. Asimismo, el cálculo de un perfil entre dos
-                    puntos (Figura \ref{Fig:Perfil}) o el trazado de una ruta
+                    puntos (Figura <a href="#Fig:Perfil">21.17</a>) o el trazado de una ruta
                     óptima sobre una superficie de coste acumulado (que veremos
                     en el apartado
                     <a href="Costes.html#Rutas_optimas"> Rutas_optimas </a>
@@ -1088,12 +1086,12 @@
 <p>
 <figure>
 <img alt="Perfil" src="../img/Perfil.png" width="90.0%"/>
-<figcaption>
+<figcaption>Figura 21.17: 
                             Dada una ruta y una capa, podemos obtener un perfil
                             de valores a lo largo de la ruta mediante una
                             función global.
                         </figcaption>
-                        $$\label{Fig:Perfil}$$
+                        <a id="Fig:Perfil"></a>
                     </figure>
 </p>
 <p>
@@ -1179,9 +1177,7 @@
 <p>
                     El remuestreo en realidad es una interpolación similar a la
                     que veíamos en el capítulo
-                    <a href="Creacion_capas_raster.html#Creacion_capas_raster">
-                        Creacion_capas_raster
-                    </a>
+                    <a href="Creacion_capas_raster.html#Creacion_capas_raster">14</a>
                     , con la diferencia de que en este caso los puntos con datos
                     no están distribuidos irregularmente sino de forma regular
                     en una malla, con lo que podemos dar una expresión para la
@@ -1266,13 +1262,13 @@
 <p>
 <figure>
 <img alt="Tipos_remuestreo" src="../img/Tipos_remuestreo.png" width="75.0%"/>
-<figcaption>
+<figcaption>Figura 21.18: 
                             El remuestreo de capas categóricas solo puede
                             llevarse a cabo por vecindad. a) capa original, b)
                             remuestreo por vecindad, c) remuestreo mediante
                             splines (incorrecto, con valores incoherentes)
                         </figcaption>
-                        $$\label{Fig:Tipos_remuestreo}$$
+                        <a id="Fig:Tipos_remuestreo"></a>
                     </figure>
 </p>
 <p>
@@ -1285,7 +1281,7 @@
                     la capa origen. Ello hace que este sea el único método que
                     puede utilizarse a la hora de remuestrear capas de
                     información categórica. Podemos ver claramente esto en la
-                    figura \ref{Fig:Tipos_remuestreo}. Se aprecia que en la capa
+                    figura <a href="#Fig:Tipos_remuestreo">21.18</a>. Se aprecia que en la capa
                     remuestreada mediante interpolación bicúbica aparece un
                     valor no entero producto de las operaciones matemáticas
                     aplicadas, frente a los valores enteros que representan las
@@ -1317,7 +1313,7 @@
                     como tal sí que puede hacerlo si no se razona en función de
                     la información contenida en la capa. Podemos ver esto
                     claramente en el ejemplo de la figura
-                    \ref{Fig:Remuestreo_conteo}.
+                    <a href="#Fig:Remuestreo_conteo">21.19</a>.
                 </p>
 <p>
                     La capa original contiene información sobre el número de
@@ -1336,7 +1332,7 @@
 <p>
 <figure>
 <img alt="Remuestreo_conteo" src="../img/Remuestreo_conteo.png" width="75.0%"/>
-<figcaption>
+<figcaption>Figura 21.19: 
                             Dependiendo de la variable recogida en la capa, el
                             proceso de remuestreo puede requerir operaciones
                             adicionales para obtener un resultado correcto. a)
@@ -1345,7 +1341,7 @@
                             remuestreo (incorrecta), c) capa tras remuestreo y
                             aplicación de factor de reescala (correcta)
                         </figcaption>
-                        $$\label{Fig:Remuestreo_conteo}$$
+                        <a id="Fig:Remuestreo_conteo"></a>
                     </figure>
 </p>
 
@@ -1373,7 +1369,7 @@
                 </p>
 <p>
                     La propuesta de [
-                    <a href="../bib.htm#Takeyama1997IJGIS">
+                    <a href="../bib.htm#TAkeyama1997IJGIS">
                         Takeyama1997IJGIS
                     </a>
                     ] con su
@@ -1406,9 +1402,7 @@
                     de imágenes, muchos de los cuales comparten una base
                     conceptual común con los empleados en el análisis
                     geográfico, y que veremos en el capítulo
-                    <a href="Imagenes.html#Procesado_imagenes">
-                        Procesado_imagenes
-                    </a>
+                    <a href="Imagenes.html#Procesado_imagenes">19</a>
                     .
                 </p>
 <h2 id="Resumen">Resumen</h2>

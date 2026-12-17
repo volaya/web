@@ -19,7 +19,7 @@
 <body lang="es">
 <div class="main">
 <div class="g960" id="chapter">
-<h1>Fuentes principales de datos espaciales</h1>
+<h1 id="Fuentes_datos">Fuentes principales de datos espaciales</h1>
 
 <h2 id="Introducción">Introducción</h2>
 <p>
@@ -95,7 +95,7 @@
                     serie de valores numéricos, y llegar a ellos a partir de la
                     realidad que se pretende modelizar implica toda una serie de
                     etapas, las cuales ya vimos con detalle en el capítulo
-                    <a href="Tipos_datos.html#Tipos_datos"> Tipos_datos </a>
+                    <a href="Tipos_datos.html#Tipos_datos">5</a>
 </p>
 <p>
                     Gran parte de los datos geográficos que se producen
@@ -356,15 +356,15 @@
                     Para comprenderlos, estudiemos algo más en detalle los
                     elementos del proceso de teledetección, los cuales se
                     representan de forma esquemática en la figura
-                    \ref{Fig:Elementos_teledeteccion}.
+                    <a href="#Fig:Elementos_teledeteccion">6.1</a>.
                 </p>
 <p>
 <figure>
 <img alt="Elementos_teledeteccion" src="../img/Elementos_teledeteccion.png" width="40.0%"/>
-<figcaption>
+<figcaption>Figura 6.1: 
                             Esquema de un sistema de teledetección.
                         </figcaption>
-                        $$\label{Fig:Elementos_teledeteccion}$$
+                        <a id="Fig:Elementos_teledeteccion"></a>
                     </figure>
 </p>
 <p>Estos elementos son los siguientes:</p>
@@ -437,12 +437,12 @@
 <p>
 <figure>
 <img alt="Onde_electromagnetique" src="../img/Onde_electromagnetique.png" width="75.0%"/>
-<figcaption>
+<figcaption>Figura 6.2: 
                             Ondas correspondientes a los campos magnético y
                             eléctrico, ortogonales entre sí (Tomado de
                             Wikipedia).
                         </figcaption>
-                        $$\label{Fig:Radiacion_electromagnetica}$$
+                        <a id="Fig:Radiacion_electromagnetica"></a>
                     </figure>
 </p>
 <h4 id="La radiación electromagnética">
@@ -462,7 +462,7 @@
                     en los campos eléctrico y magnético, que generan dos ondas
                     ortogonales entre sí, correspondientes a cada uno de los
                     campos anteriores (Figura
-                    \ref{Fig:Radiacion_electromagnetica}).
+                    <a href="#Fig:Radiacion_electromagnetica">6.2</a>).
                 </p>
 <p>
                     Estas ondas se desplazan a la velocidad de la luz, y se
@@ -481,18 +481,18 @@
                     espectro, ya que las radiaciones en longitudes de onda
                     cercanas presentan a su vez comportamientos similares en
                     muchos sentidos. En la figura
-                    \ref{Fig:Espectro_electromagnetico} se muestra un esquema
+                    <a href="#Fig:Espectro_electromagnetico">6.3</a> se muestra un esquema
                     del espectro electromágnético y sus principales regiones de
                     interés.
                 </p>
 <p>
 <figure>
 <img alt="Electromagnetic_spectrum-es" src="../img/Electromagnetic_spectrum-es.png" width="100%"/>
-<figcaption>
+<figcaption>Figura 6.3: 
                             Espectro electromagnético y sus principales regiones
                             de interés (Tomado de Wikipedia).
                         </figcaption>
-                        $$\label{Fig:Espectro_electromagnetico}$$
+                        <a id="Fig:Espectro_electromagnetico"></a>
                     </figure>
 </p>
 <p>Dentro de estas regiones, son de destacar las siguientes:</p>
@@ -514,7 +514,7 @@
                         (0.3 $\mu$ - 0.7 $\mu$). Se corresponde con las
                         radiaciones que pueden ser detectadas por el ojo humano
                         o por aparatos tales como una cámara fotográfica común.
-                        Observando la figura \ref{Fig:Espectro_electromagnetico}
+                        Observando la figura <a href="#Fig:Espectro_electromagnetico">6.3</a>
                         puede apreciarse que esta región representa una porción
                         muy pequeña del total del espectro. Existen muchas otras
                         regiones que no podemos «ver» pero que, empleando la
@@ -552,16 +552,14 @@
 </ul>
 <p>
                     En el capítulo
-                    <a href="Imagenes.html#Procesado_imagenes">
-                        Procesado_imagenes
-                    </a>
+                    <a href="Imagenes.html#Procesado_imagenes">19</a>
                     estudiaremos para qué tipo de análisis resulta útil cada una
                     de las regiones del espectro, cuando veamos como analizar
                     las imágenes procedentes de la teledetección.
                 </p>
 <p>
                     Como ya se dijo en el capítulo
-                    <a href="Tipos_datos.html#Tipos_datos"> Tipos_datos </a>
+                    <a href="Tipos_datos.html#Tipos_datos">5</a>
                     , las imágenes como capas ráster presentan habitualmente la
                     particularidad de tener varias bandas. En lugar de un único
                     valor para cada celda, existen $n$ valores, uno por cada
@@ -633,13 +631,9 @@
                     como la respuesta característica de un tipo de objeto dentro
                     del espectro electromagnético. Veremos mucho más al respecto
                     en el capítulo
-                    <a href="Imagenes.html#Procesado_imagenes">
-                        Procesado_imagenes
-                    </a>
+                    <a href="Imagenes.html#Procesado_imagenes">19</a>
                     , así como en el
-                    <a href="Estadistica_avanzada.html#Estadistica_avanzada">
-                        Estadistica_avanzada
-                    </a>
+                    <a href="Estadistica_avanzada.html#Estadistica_avanzada">20</a>
                     , donde estudiaremos una aplicación habitual de dichas
                     firmas espectrales.
                 </p>
@@ -814,16 +808,16 @@
                         similares de iluminación. Para que sea posible realizar
                         una órbita de este tipo, el satélite debe situarse entre
                         300 y 1500 km de altura. La figura
-                        \ref{Fig:Orbita_landsat} muestra un ejemplo de la forma
+                        <a href="#Fig:Orbita_landsat">6.4</a> muestra un ejemplo de la forma
                         en que un satélite con una órbita heliosíncrona barre
                         toda la superficie de la Tierra.
                         <figure>
 <img alt="Orbita" src="../img/Orbita.png" width="80.0%"/>
-<figcaption>
+<figcaption>Figura 6.4: 
                                 Esquema de barrido de un satélite con órbita
                                 heliosíncrona
                             </figcaption>
-                            $$\label{Fig:Orbita_landsat}$$
+                            <a id="Fig:Orbita_landsat"></a>
                         </figure>
                         Debido al movimiento que causa las distintas franjas,
                         los satélites con este tipo de órbitas pueden cubrir
@@ -955,19 +949,19 @@
                     ]. Asimismo, debido a su precisión, permite recoger
                     elementos del terreno que con otros sistemas no resulta
                     posible registrar, tales como edificios. A modo de ejemplo,
-                    la figura \ref{Fig:LiDARWTC} muestra un modelo del World
+                    la figura <a href="#Fig:LiDARWTC">6.5</a> muestra un modelo del World
                     Trade Center el 27 de septiembre de 2001, creado a partir de
                     datos LiDAR.
                 </p>
 <p>
 <figure>
 <img alt="LiDARWTC" src="../img/LiDARWTC.png" width="50.0%"/>
-<figcaption>
+<figcaption>Figura 6.5: 
                             Modelo del World Trade Center realizado a partir de
                             datos LiDAR tomados el día 27 de septiembre de 2001
                             (Fuente: NOAA/U.S. Army JPSD)
                         </figcaption>
-                        $$\label{Fig:LiDARWTC}$$
+                        <a id="Fig:LiDARWTC"></a>
                     </figure>
 </p>
 <p>
@@ -996,7 +990,7 @@
                     a este detector la radiación procedente de los distintos
                     puntos a lo ancho de esa franja, de forma que se van
                     recogiendo los píxeles de la imagen uno a uno, recorriendo
-                    esta de un lado a otro (Figura \ref{Fig:Tipos_sensores}a).
+                    esta de un lado a otro (Figura <a href="#Fig:Tipos_sensores">6.6</a>a).
                     Estos sensores se denominan
                     <i> de barrido </i>
                     .
@@ -1004,7 +998,7 @@
 <p>
                     Los denominados sensores
                     <i> de empuje </i>
-                    (Figura \ref{Fig:Tipos_sensores}b) eliminan la necesidad de
+                    (Figura <a href="#Fig:Tipos_sensores">6.6</a>b) eliminan la necesidad de
                     utilizar espejos móviles, ya que poseen un número mayor de
                     detectores que permiten cubrir todo el ancho de la imagen.
                     Por ello, esta se va registrando no píxel a píxel, sino
@@ -1013,11 +1007,11 @@
 <p>
 <figure>
 <img alt="Tipos_sensores" src="../img/Tipos_sensores.png" width="100.0%"/>
-<figcaption>
+<figcaption>Figura 6.6: 
                             Esquema de funcionamiento de un sensor de barrido
                             (a) y uno de empuje (b)
                         </figcaption>
-                        $$\label{Fig:Tipos_sensores}$$
+                        <a id="Fig:Tipos_sensores"></a>
                     </figure>
 </p>
 <h4 id="Resoluciones">Resoluciones</h4>
@@ -1560,11 +1554,11 @@
 </p>
 <p>
 <img alt="Tableta_digitalizadora" src="../img/Tableta_digitalizadora.png" width="80.0%"/>
-<figcaption>
+<figcaption>Figura 6.7: 
                         Esquema de una tableta digitalizadora y los elementos
                         del proceso de digitalización.
                     </figcaption>
-                    $$\label{Fig:Tableta_digitalizadora}$$
+                    <a id="Fig:Tableta_digitalizadora"></a>
                 </p>
 <h4 id="Con equipo especializado (&lt;i&gt;heads--down&lt;/i&gt;)">
                     Con equipo especializado (
@@ -1576,7 +1570,7 @@
                     de entidades es utilizando equipos y periféricos
                     expresamente diseñados para llevar a cabo esta tarea. La
                     <i> tableta digitalizadora </i>
-                    (Figura \ref{Fig:Tableta_digitalizadora}) es la herramienta
+                    (Figura <a href="#Fig:Tableta_digitalizadora">6.7</a>) es la herramienta
                     fundamental para este trabajo.
                 </p>
 <p>
@@ -1722,7 +1716,7 @@
                     , el cual se tratará en la siguiente sección.
                 </p>
 <p>
-                    En la figura \ref{Fig:Digitalizacion_en_pantalla} puede
+                    En la figura <a href="#Fig:Digitalizacion_en_pantalla">6.8</a> puede
                     verse un ejemplo de la digitalización de una imagen en
                     pantalla. Sobre una imagen aérea en color, se digitalizan
                     las distintas parcelas que pueden distinguirse en esta. Del
@@ -1734,12 +1728,12 @@
 <p>
 <figure>
 <img alt="Digitalizacion_en_pantalla" src="../img/Digitalizacion_en_pantalla.png" width="80.0%"/>
-<figcaption>
+<figcaption>Figura 6.8: 
                             Digitalización en pantalla. En rojo, polígono ya
                             digitalizado. Las líneas rojas indican un nuevo
                             polígono, actualmente en edición
                         </figcaption>
-                        $$\label{Fig:Digitalizacion_en_pantalla}$$
+                        <a id="Fig:Digitalizacion_en_pantalla"></a>
                     </figure>
 </p>
 <p>
@@ -1775,7 +1769,7 @@
                         . Las mismas capacidades que se usan para trazar las
                         distintas entidades pueden emplearse para corregir o
                         modificar estas una vez que han sido digitalizadas
-                        (Figura \ref{Fig:Correccion_digitalizacion}), resultando
+                        (Figura <a href="#Fig:Correccion_digitalizacion">6.9</a>), resultando
                         esto en un proceso de digitalización más flexible.
                     </li>
 <li>
@@ -1816,12 +1810,12 @@
 <p>
 <figure>
 <img alt="Correccion_digitalizacion" src="../img/Correccion_digitalizacion.png" width="80.0%"/>
-<figcaption>
+<figcaption>Figura 6.9: 
                             Corrección de entidades con las funciones de edición
                             de un SIG. El polígono de la derecha se encuentra en
                             edición, siendo modificado uno de sus vértices.
                         </figcaption>
-                        $$\label{Fig:Correccion_digitalizacion}$$
+                        <a id="Fig:Correccion_digitalizacion"></a>
                     </figure>
 </p>
 <p>
@@ -1829,9 +1823,7 @@
                     edición de un SIG, así como las restantes capacidades que
                     contribuyen a su vez a facilitar la labor de edición,
                     consúltese el capitulo
-                    <a href="SIGs_escritorio.html#SIGs_escritorio">
-                        SIGs_escritorio
-                    </a>
+                    <a href="SIGs_escritorio.html#SIGs_escritorio">23</a>
                     .
                 </p>
 <h3 id="Digitalización automática">
@@ -1911,14 +1903,14 @@
                         mayor tamaño. El documento a escanear se sitúa sobre una
                         placa de cristal bajo la que se desplaza la cabeza con
                         el sensor. Puede verse uno de estos escáneres en la
-                        figura \ref{Fig:Escaner_sobremesa}.
+                        figura <a href="#Fig:Escaner_sobremesa">6.10</a>.
                         <p>
 <figure>
 <img alt="Escaner_sobremesa" src="../img/Escaner_sobremesa.png" width="100%"/>
-<figcaption>
+<figcaption>Figura 6.10: 
                                     Escáner de sobremesa (tomado de Wikipedia)
                                 </figcaption>
-                                $$\label{Fig:Escaner_sobremesa}$$
+                                <a id="Fig:Escaner_sobremesa"></a>
                             </figure>
 </p>
 
@@ -1927,14 +1919,14 @@
 <b> De tambor </b>
                         . El mapa se sitúa sobre un tambor que rota, mientras
                         que la cabeza se mantiene fija. La figura
-                        \ref{Fig:Escaner_tambor} muestra uno de estos escáneres.
+                        <a href="#Fig:Escaner_tambor">6.11</a> muestra uno de estos escáneres.
                         <p>
 <figure>
 <img alt="Escaner_tambor" src="../img/Escaner_tambor.png" width="95.0%"/>
-<figcaption>
+<figcaption>Figura 6.11: 
                                     Escáner de tambor (fotografía: Stefan Kuehn)
                                 </figcaption>
-                                $$\label{Fig:Escaner_tambor}$$
+                                <a id="Fig:Escaner_tambor"></a>
                             </figure>
 </p>
 </li>
@@ -2065,9 +2057,7 @@
                     Para el caso de mapas, no deben olvidarse los fundamentos
                     cartográficos en base a los cuales se ha creado dicho mapa,
                     que fueron detallados en el capítulo
-                    <a href="Fundamentos_cartograficos.html#Fundamentos_cartograficos">
-                        Fundamentos_cartograficos
-                    </a>
+                    <a href="Fundamentos_cartograficos.html#Fundamentos_cartograficos">3</a>
                     . Trabajar con una resolución más elevada no hace
                     necesariamente que estemos incorporando más información, ya
                     que esta puede no existir en el mapa original. Tendríamos un
@@ -2202,13 +2192,9 @@
                     georreferenciación, un proceso a llevar a cabo sobre la
                     imagen. Por esta razón, no se trata en este capítulo sino en
                     el capítulo
-                    <a href="Imagenes.html#Procesado_imagenes">
-                        Procesado_imagenes
-                    </a>
+                    <a href="Imagenes.html#Procesado_imagenes">19</a>
                     dedicado al tratamiento de imágenes. Igualmente, el capítulo
-                    <a href="Creacion_capas_vectoriales.html#Creacion_capas_vectoriales">
-                        Creacion_capas_vectoriales
-                    </a>
+                    <a href="Creacion_capas_vectoriales.html#Creacion_capas_vectoriales">15</a>
                     , dedicado a la conversión entre capas ráster y vectoriales,
                     incluye información acerca de procesos de vectorización
                     automática, con particular atención a la conversión de un
@@ -2464,9 +2450,7 @@
                     También lo son los procesos de rectificación que se han
                     citado en su momento, y que analizaremos en detalle más
                     adelante en el capítulo
-                    <a href="Imagenes.html#Procesado_imagenes">
-                        Procesado_imagenes
-                    </a>
+                    <a href="Imagenes.html#Procesado_imagenes">19</a>
                     . Como puedes ver, todas las técnicas están sumamente
                     relacionadas, y las divisiones que hacemos pueden ser unas u
                     otras en función del enfoque que se dé para su estudio
@@ -2560,16 +2544,16 @@
                     segunda imagen mirando «hacia atrás», la cual, combinada con
                     la primera, permite el levantamiento del terreno y la
                     realización de los procesos fotogramétricos (Figura
-                    \ref{Fig:Par_estereo_satelite}).
+                    <a href="#Fig:Par_estereo_satelite">6.12</a>).
                 </p>
 <p>
 <figure>
 <img alt="Par_estereo_satelite" src="../img/Par_estereo_satelite.png" width="85.0%"/>
-<figcaption>
+<figcaption>Figura 6.12: 
                             Toma de pares de imágenes estereosópicas desde un
                             satélite, mediante variación del ángulo de visión.
                         </figcaption>
-                        $$\label{Fig:Par_estereo_satelite}$$
+                        <a id="Fig:Par_estereo_satelite"></a>
                     </figure>
 </p>
 <p>
@@ -2651,18 +2635,18 @@
                     digitalización en sí, un tipo importante de ellos son las
                     discrepancias y coincidencias imperfectas entre las
                     distintas entidades, tal como las que se muestran en la
-                    figura \ref{Fig:Imprecisiones_digitalizacion}
+                    figura <a href="#Fig:Imprecisiones_digitalizacion">6.13</a>
                 </p>
 <p>
 <figure>
 <img alt="Imprecisiones_digitalizacion" src="../img/Imprecisiones_digitalizacion.png" width="80.0%"/>
-<figcaption>
+<figcaption>Figura 6.13: 
                             Errores derivados del proceso de digitalización. a)
                             Versión correcta, con nodos coincidentes. b) y c)
                             Versiones con errores que causan una falsa
                             desconexión entre las líneas.
                         </figcaption>
-                        $$\label{Fig:Imprecisiones_digitalizacion}$$
+                        <a id="Fig:Imprecisiones_digitalizacion"></a>
                     </figure>
 </p>
 <p>
@@ -2670,9 +2654,7 @@
                     tales como la aparición de polígonos espúreos en las
                     operaciones de solape entre capas vectoriales, que veremos
                     en el capítulo
-                    <a href="Operaciones_geometricas.html#Operaciones_geometricas">
-                        Operaciones_geometricas
-                    </a>
+                    <a href="Operaciones_geometricas.html#Operaciones_geometricas">16</a>
                     .
                 </p>
 <p>
@@ -2697,14 +2679,14 @@
                     distinto) definido con la precisión con la que el operador
                     haya podido ajustar ambas entidades visualmente. La
                     coincidencia no es solo visual, sino numérica. La figura
-                    \ref{Fig:Snapping} muestra un ejemplo de la utilización de
+                    <a href="#Fig:Snapping">6.14</a> muestra un ejemplo de la utilización de
                     <i> snapping </i>
                     en un proceso de digitalización.
                 </p>
 <p>
 <figure>
 <img alt="Snapping" src="../img/Snapping.png" width="40.0%"/>
-<figcaption>
+<figcaption>Figura 6.14: 
                             Ajuste automático mediante tolerancia(
                             <i> snapping </i>
                             ). El nodo azul representa el nodo en edición. La
@@ -2715,7 +2697,7 @@
                             se situará en las coordenadas del nodo rojo,
                             garantizándose así la coincidencia.
                         </figcaption>
-                        $$\label{Fig:Snapping}$$
+                        <a id="Fig:Snapping"></a>
                     </figure>
 </p>
 <p>
@@ -2732,7 +2714,7 @@
                     exige que la coincidencia sea correcta y defina
                     perfectamente la relación entre las entidades. Para los
                     ejemplos b) y c) de la figura
-                    \ref{Fig:Imprecisiones_digitalizacion}, las líneas no están
+                    <a href="#Fig:Imprecisiones_digitalizacion">6.13</a>, las líneas no están
                     conectadas ya que no existe coincidencia en el nodo. Si los
                     puntos están suficientemente cercanos, puede «parecer» que
                     son coincidentes, pero el SIG no los detectará como tales y
@@ -2776,9 +2758,7 @@
                     los cuales se incluyen los relacionados con los errores del
                     proceso de digitalización, se tratan con mayor profundidad
                     en el capítulo
-                    <a href="Calidad_datos.html#Calidad_datos">
-                        Calidad_datos
-                    </a>
+                    <a href="Calidad_datos.html#Calidad_datos">7</a>
                     .
                 </p>
 <h2 id="GPS">GPS</h2>
@@ -2995,18 +2975,18 @@
                     <i> dilución de la precisión </i>
                     (DOP). Si los ángulos de los satélites son grandes, la
                     precisión que se obtiene es mayor que si estos son menores
-                    (Figura \ref{Fig:DOP}).
+                    (Figura <a href="#Fig:DOP">6.15</a>).
                 </p>
 <p>
 <figure>
 <img alt="DOP" src="../img/DOP.png" width="100%"/>
-<figcaption>
+<figcaption>Figura 6.15: 
                             Dilución de la precisión. La geometría de los
                             satélites en el ejemplo a) da una mayor precisión en
                             el cálculo de la posición del receptor que la del
                             ejemplo b).
                         </figcaption>
-                        $$\label{Fig:DOP}$$
+                        <a id="Fig:DOP"></a>
                     </figure>
 </p>
 <p>
@@ -3095,16 +3075,16 @@
                     diferencial, esta precisión es de unos 10--20 metros.
                 </p>
 <p>
-                    La figura \ref{Fig:DGPS} muestra un esquema del
+                    La figura <a href="#Fig:DGPS">6.16</a> muestra un esquema del
                     funcionamiento del GPS diferencial.
                 </p>
 <p>
 <figure>
 <img alt="DGPS" src="../img/DGPS.png" width="50.0%"/>
-<figcaption>
+<figcaption>Figura 6.16: 
                             Esquema de funcionamiento del GPS diferencial
                         </figcaption>
-                        $$\label{Fig:DGPS}$$
+                        <a id="Fig:DGPS"></a>
                     </figure>
 </p>
 <h3 id="Tipos de receptores">Tipos de receptores</h3>
@@ -3194,7 +3174,7 @@
                         coche, son capaces de calcular rutas óptimas, combinando
                         la posición calculada con una cartografía de vías
                         previamente incorporada al dispositivo. La figura
-                        \ref{Fig:gps_1}a muestra un receptor GPS de uso general.
+                        <a href="#Fig:gps_1">6.17</a>a muestra un receptor GPS de uso general.
                     </li>
 <li>
                         GPS para la medición topográfica. Unidades de medio
@@ -3205,7 +3185,7 @@
                         zonas bajo arbolado. Están pensados para un uso
                         profesional en levantamientos o replanteos, ofreciendo
                         buena precisión en todas las coordenadas. En la figura
-                        \ref{Fig:gps_1}b puede verse unos de estos receptores.
+                        <a href="#Fig:gps_1">6.17</a>b puede verse unos de estos receptores.
                         Estos son los GPS de mayor interés para el uso dentro de
                         un SIG, ya que ofrecen datos de campo precisos que
                         cumplen con las necesidades que habitualmente se tienen
@@ -3228,12 +3208,12 @@
 <p>
 <figure>
 <img alt="gps" src="../img/gps.png" width="60.0%"/>
-<figcaption>
+<figcaption>Figura 6.17: 
                             Receptor GPS de bajo coste para uso general (a) y
                             receptor GPS de alta precisión con antena externa
                             (b)
                         </figcaption>
-                        $$\label{Fig:gps_1}$$
+                        <a id="Fig:gps_1"></a>
                     </figure>
 </p>
 <h3 id="Operaciones con la unidad GPS">
@@ -3739,9 +3719,7 @@
                 </p>
 <p>
                     Dedicaremos en este libro un capítulo entero, el
-                    <a href="Geomorfometria.html#Geomorfometria">
-                        Geomorfometria
-                    </a>
+                    <a href="Geomorfometria.html#Geomorfometria">18</a>
                     , al conjunto de operaciones de análisis basadas en el MDE,
                     que van desde el simple cálculo de pendientes hasta la
                     extracción de parámetros más complejos. Asimismo, gran
@@ -3749,9 +3727,7 @@
                     dedicada a procesos tienen su principal aplicación sobre
                     datos de elevación, en particular los métodos de
                     interpolación que veremos en el capítulo
-                    <a href="Creacion_capas_raster.html#Creacion_capas_raster">
-                        Creacion_capas_raster
-                    </a>
+                    <a href="Creacion_capas_raster.html#Creacion_capas_raster">14</a>
                     , y que nos permitirán crear cartografía de elevaciones en
                     formato ráster. Este es, como veremos, el formato preferido
                     para el análisis de la cartografía de elevaciones, ya que
@@ -3989,7 +3965,7 @@
                     para el intercambio y almacenamiento de datos SIG, y que
                     presentan una relación estrecha con el contenido de esta
                     sección. El capitulo
-                    <a href="Bases_datos.html#Bases_datos"> Bases_datos </a>
+                    <a href="Bases_datos.html#Bases_datos">8</a>
                     , que veremos dentro de esta misma parte, también guarda
                     relación con este apartado, pues estudia las diferentes
                     formas en que los SIG han solucionado a lo largo del tiempo
@@ -4193,13 +4169,13 @@
                     almacenamiento de datos SIG.
                 </p>
 <p>
-                    En la imagen \ref{Fig:Compresion_con_perdidas} puede verse
+                    En la imagen <a href="#Fig:Compresion_con_perdidas">6.18</a> puede verse
                     el efecto de la utilización de compresión con pérdidas.
                 </p>
 <p>
 <figure>
 <img alt="Compresion_con_perdidas" src="../img/Compresion_con_perdidas.png" width="100%"/>
-<figcaption>
+<figcaption>Figura 6.18: 
                             Efectos de la utilización de algoritmos de
                             compresión con pérdidas. a) Imagen original. b)
                             Imagen almacenada mediante compresión con pérdidas.
@@ -4207,7 +4183,7 @@
                             almacenamiento en un formato de archivo con
                             compresión con pérdidas.
                         </figcaption>
-                        $$\label{Fig:Compresion_con_perdidas}$$
+                        <a id="Fig:Compresion_con_perdidas"></a>
                     </figure>
 </p>
 <h4 id="Formatos para datos SIG">Formatos para datos SIG</h4>
@@ -4274,7 +4250,7 @@
                         cámaras digitales lo utilizan), no es sin embargo
                         adecuado para el trabajo con SIG. Incorpora compresión
                         con pérdidas (el ejemplo de la figura
-                        \ref{Fig:Compresion_con_perdidas} ha sido realizado
+                        <a href="#Fig:Compresion_con_perdidas">6.18</a> ha sido realizado
                         utilizando este formato), y no es apto para almacenar
                         capas ráster que no sean de tipo imagen.
                     </li>
@@ -4405,7 +4381,7 @@
                         arquitectura clásica de esta, con aplicación cliente y
                         un servicio que provee los datos (lo veremos con más
                         detalle en el capítulo
-                        <a href="Bases_datos.html#Bases_datos"> Bases_datos </a>
+                        <a href="Bases_datos.html#Bases_datos">8</a>
                         ), sino que toda ella se encuentra almacenada en un
                         fichero que puede copiarse o eliminarse de la forma
                         habitual. Basado en él, surge el formato GeoPackage, que

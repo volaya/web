@@ -22,7 +22,7 @@
 <body lang="es">
 <div class="main">
 <div class="g960" id="chapter">
-<h1>
+<h1 id="Estadistica_espacial">
      Estadísticas espaciales
     </h1>
 <h2 id="Introducción">
@@ -78,16 +78,12 @@
 </ul>
 <p>
      Otro grupo de procedimientos con componente estadística, los relativos a las técnicas de interpolación, se verán en un capítulo independiente (Capítulo
-     <a href="Creacion_capas_raster.html#Creacion_capas_raster">
-      Creacion_capas_raster
-     </a>
+     <a href="Creacion_capas_raster.html#Creacion_capas_raster">14</a>
      ). De igual modo, aquellos que permiten el calculo de densidades se recogen también en dicho capítulo.
     </p>
 <p>
      Un capítulo dedicado a la aplicación de otras técnicas estadísticas más complejas tales como técnicas de agrupación o regresiones espaciales (Capitulo
-     <a href="Estadistica_avanzada.html#Estadistica_avanzada">
-      Estadistica_avanzada
-     </a>
+     <a href="Estadistica_avanzada.html#Estadistica_avanzada">20</a>
      ) completa este grupo de secciones dedicadas a los elementos estadísticos.
     </p>
 <h2 id="Medidas centrográficas">
@@ -101,14 +97,14 @@
      <i>
       centro medio
      </i>
-     . El centro medio es un punto cuyas coordenadas son la media en cada eje de las coordenadas de los puntos analizados (Figura \ref{Fig:Centro_medio_y_desviacion}).
+     . El centro medio es un punto cuyas coordenadas son la media en cada eje de las coordenadas de los puntos analizados (Figura <a href="#Fig:Centro_medio_y_desviacion">13.1</a>).
     </p>
 <p>
 <img alt="Centro_medio_y_desviacion" src="../img/Centro_medio_y_desviacion.png" width="50.0%"/>
-<figcaption>
+<figcaption>Figura 13.1: 
       Circulo de radio igual a la distancia típica centrado en el centro medio del conjunto.
      </figcaption>
-     $$\label{Fig:Centro_medio_y_desviacion}$$
+     <a id="Fig:Centro_medio_y_desviacion"></a>
      
 </p>
 <p>
@@ -155,15 +151,15 @@
      Puede ser interesante también analizar el centro mediano como una línea en lugar de un punto. Por ejemplo, una línea vertical que pasa por la componente en $x$ del centro mediano. Si trabajamos con una serie de puntos que representan poblaciones y estos se ponderan según su número de habitantes, esta línea divide el territorio en dos zonas igualmente pobladas. La mitad de los habitantes viven a un lado de ella, y la otra mitad al otro lado.
     </p>
 <p>
-     En la figura \ref{Fig:Centro_mediano} puede verse una representación de lo anterior.
+     En la figura <a href="#Fig:Centro_mediano">13.2</a> puede verse una representación de lo anterior.
     </p>
 <p>
 <figure>
 <img alt="Centro_mediano" src="../img/Centro_mediano.png" width="50.0%"/>
-<figcaption>
+<figcaption>Figura 13.2: 
        Centro mediano y líneas de división pasando por este, las cuales dividen el conjunto de puntos en dos partes iguales a Este y Oeste, y Norte y Sur, respectivamente.
       </figcaption>
-      $$\label{Fig:Centro_mediano}$$
+      <a id="Fig:Centro_mediano"></a>
      </figure>
 </p>
 
@@ -218,7 +214,7 @@ s_d = \sqrt{\left(\frac{\sum_{i=1}^N x_i^2}{N} - \overline{x}^2 \right) + \left(
      Es interesante comentar que la distancia a la media en el concepto habitual de desviación típica puede ser positiva o negativa (de ahí que se eleve al cuadrado y después se aplique la raíz), mientras que en el caso espacial es siempre positiva.
     </p>
 <p>
-     Una forma de representar esta distancia típica es mediante un circulo de radio dicha distancia centrado en el centro medio (Figura \ref{Fig:Centro_medio_y_desviacion})
+     Una forma de representar esta distancia típica es mediante un circulo de radio dicha distancia centrado en el centro medio (Figura <a href="#Fig:Centro_medio_y_desviacion">13.1</a>)
     </p>
 <p>
      La distancia típica puede, igualmente, calcularse ponderando los distintos puntos, quedando su expresión como
@@ -290,15 +286,15 @@ s_d = \sqrt{\frac{\sum_{i=1}^n a_i d_i^2}{\sum_{i=1}^N a_i}}
 \end{equation}
     </p>
 <p>
-     En la figura \ref{Fig:Distancia_relativa} puede verse cómo distribuciones espaciales iguales (con la misma distancia típica) representan dispersiones relativas distintas en relación a la zona de estudio.
+     En la figura <a href="#Fig:Distancia_relativa">13.3</a> puede verse cómo distribuciones espaciales iguales (con la misma distancia típica) representan dispersiones relativas distintas en relación a la zona de estudio.
     </p>
 <p>
 <figure>
 <img alt="Distancia_relativa" src="../img/Distancia_relativa.png" width="50.0%"/>
-<figcaption>
+<figcaption>Figura 13.3: 
        Aunque ambas distribuciones tienen la misma distancia típica, la dispersión en relación al área analizada es distinta, con lo que los valores de distancia relativa serán distintos.
       </figcaption>
-      $$\label{Fig:Distancia_relativa}$$
+      <a id="Fig:Distancia_relativa"></a>
      </figure>
 </p>
 <h2 id="Estadísticas sobre líneas. Variables circulares">
@@ -309,9 +305,7 @@ s_d = \sqrt{\frac{\sum_{i=1}^n a_i d_i^2}{\sum_{i=1}^N a_i}}
     </p>
 <p>
      Un ejemplo del uso de variables direccionales lo encontramos, por ejemplo, en el estudio de desplazamientos de animales cuyas rutas hayan sido monitorizadas y se encuentren dentro de un SIG como capas de líneas. Un situación similar se da en el caso de elementos que no representen un movimiento pero tengan dirección, tales como fallas u otros elementos geológicos. Más alla de casos como estos, los conceptos relativos a este tipo de variables también tienen aplicación para cualquier información similar, con independencia de su formato de almacenamiento. Así, son de aplicación, entre otros, para el estudio de orientaciones dentro del análisis geomorfométrico (Capítulo
-     <a href="Geomorfometria.html#Geomorfometria">
-      Geomorfometria
-     </a>
+     <a href="Geomorfometria.html#Geomorfometria">18</a>
      ), el cual se lleva a cabo fundamentalmente sobre capas ráster.
     </p>
 <p>
@@ -335,15 +329,15 @@ s_d = \sqrt{\frac{\sum_{i=1}^n a_i d_i^2}{\sum_{i=1}^N a_i}}
      Una forma correcta de operar con ángulos $\alpha_1,…,\alpha_n$ consiste en hacerlo con las proyecciones del vector unitario según dichos ángulos, es decir $\sin{\alpha_1},….\sin{\alpha_n}$ y $\cos{\alpha_1},….\cos{\alpha_n}$. Aplicando luego los estadísticos habituales sobre estos valores se obtienen unos nuevos valores de senos y cosenos que permiten obtener el ángulo resultante aplicando sobre ellos la función arcotangente.
     </p>
 <p>
-     En el caso de segmentos orientados tales como los que constituyen las líneas dentro de una capa de un SIG, resulta conveniente tratar cada segmento como un vector. La resultante de su suma vectorial será otro vector con la dirección media de todos los segmentos, y cuyo módulo (longitud) aporta información acerca de la tendencia y variación de las direcciones a lo largo de la linea. Si la dirección es uniforme, el módulo será mayor, siendo menor si no lo es (Figura \ref{Fig:Media_vectorial}). El vector resultante puede dividirse por el número total de segmentos iniciales para obtener una media vectorial.
+     En el caso de segmentos orientados tales como los que constituyen las líneas dentro de una capa de un SIG, resulta conveniente tratar cada segmento como un vector. La resultante de su suma vectorial será otro vector con la dirección media de todos los segmentos, y cuyo módulo (longitud) aporta información acerca de la tendencia y variación de las direcciones a lo largo de la linea. Si la dirección es uniforme, el módulo será mayor, siendo menor si no lo es (Figura <a href="#Fig:Media_vectorial">13.4</a>). El vector resultante puede dividirse por el número total de segmentos iniciales para obtener una media vectorial.
     </p>
 <p>
 <figure>
 <img alt="Media_vectorial" src="../img/Media_vectorial.png" width="60.0%"/>
-<figcaption>
+<figcaption>Figura 13.4: 
        Media vectorial (en rojo) de una serie de segmentos.
       </figcaption>
-      $$\label{Fig:Media_vectorial}$$
+      <a id="Fig:Media_vectorial"></a>
      </figure>
 </p>
 <p>
@@ -455,7 +449,7 @@ T_i = \left\{ \begin{array}{ll}
      Podemos encontrar múltiples ejemplos de procesos puntuales, tales como la disposición de individuos de una especie, la disposición de los árboles en un bosque o la aparición de casos de una enfermedad. Cada uno de ellos tiene sus propias características.
     </p>
 <p>
-     Como se puede observar en la figura \ref{Fig:Patrones_puntos}, existen tres tipos de patrones que un proceso de puntos puede generar:
+     Como se puede observar en la figura <a href="#Fig:Patrones_puntos">13.5</a>, existen tres tipos de patrones que un proceso de puntos puede generar:
     </p>
 
 <ul>
@@ -481,10 +475,10 @@ T_i = \left\{ \begin{array}{ll}
 <p>
 <figure>
 <img alt="Patrones_puntos" src="../img/Patrones_puntos.png" width="90.0%"/>
-<figcaption>
+<figcaption>Figura 13.5: 
        De izquierda a derecha, patrones de puntos agregado, aleatorio y regular.
       </figcaption>
-      $$\label{Fig:Patrones_puntos}$$
+      <a id="Fig:Patrones_puntos"></a>
      </figure>
 </p>
 <p>
@@ -564,15 +558,15 @@ T_i = \left\{ \begin{array}{ll}
      El análisis de cuadrantes no es en realidad una medida del patrón, sino de la dispersión. Además, debido al uso de una unidad de análisis (el cuadrante) fija, puede no ser capaz de localizar agrupamientos locales en esta.
     </p>
 <p>
-     Otra debilidad de este método es que no es capaz de diferenciar entre distribuciones tales como las de la figura \ref{Fig:Debilidad_cuadrantes}, claramente distintas pero que arrojan un resultado idéntico al aplicar esta metodología con los cuadrantes mostrados.
+     Otra debilidad de este método es que no es capaz de diferenciar entre distribuciones tales como las de la figura <a href="#Fig:Debilidad_cuadrantes">13.6</a>, claramente distintas pero que arrojan un resultado idéntico al aplicar esta metodología con los cuadrantes mostrados.
     </p>
 <p>
 <figure>
 <img alt="Debilidad_cuadrantes" src="../img/Debilidad_cuadrantes.png" width="50.0%"/>
-<figcaption>
+<figcaption>Figura 13.6: 
        Dos disposiciones de puntos distintas que darían un mismo resultado al analizarse por el método de cuadrantes.
       </figcaption>
-      $$\label{Fig:Debilidad_cuadrantes}$$
+      <a id="Fig:Debilidad_cuadrantes"></a>
      </figure>
 </p>
 <p>
@@ -714,7 +708,7 @@ K(h) = \frac{1}{\lambda} E(n)
      Un estimador de la función K es
     </p>
 <p>
-     \begin{equation}
+     <a id="Eq:Ripley"></a>\begin{equation}
 \label{Eq:Ripley}
 \hat{K}(h) = \frac{1}{\lambda^2 A}\sum_{i=1}^N\sum_{j=1, j\neq i}^N I_h(d_{ij})
 \end{equation}
@@ -739,21 +733,21 @@ I_h(d_{ij} = \left \{
      ] es el siguiente:
     </p>
 <p>
-     \begin{equation}
+     <a id="Eq:Ripley_estimador"></a>\begin{equation}
 \label{Eq:Ripley_estimador}
 \hat{K}(h) = \frac{1}{\lambda^2 A}\sum_{i=1}^N\sum_{j=1, j\neq i}^N \frac{I_h(d_{ij})}{w_{ij}}
 \end{equation}
     </p>
 <p>
-     El valor $w_ij$ pondera los distintos puntos en función de su distancia al borde de la zona de estudio. Para calcularlo se traza una circunferencia por el punto $i$ con radio $d_{ij}$ (es decir, una circunferencia con centro en el punto $i$ y que pasa por el punto $j$), siendo $w_{ij}$ la fracción de dicha circunferencia que queda dentro de la zona de estudio (Figura \ref{Fig:Correcion_Ripley}).
+     El valor $w_ij$ pondera los distintos puntos en función de su distancia al borde de la zona de estudio. Para calcularlo se traza una circunferencia por el punto $i$ con radio $d_{ij}$ (es decir, una circunferencia con centro en el punto $i$ y que pasa por el punto $j$), siendo $w_{ij}$ la fracción de dicha circunferencia que queda dentro de la zona de estudio (Figura <a href="#Fig:Correcion_Ripley">13.7</a>).
     </p>
 <p>
 <figure>
 <img alt="Correccion_Ripley" src="../img/Correccion_Ripley.png" width="35.0%"/>
-<figcaption>
+<figcaption>Figura 13.7: 
        Corrección del estimador $\hat{K}(h)$ en función de los efectos de borde. El parámetro de corrección es el cociente entre la longitud interior (en trazo continuo) y la total de la circunferencia
       </figcaption>
-      $$\label{Fig:Correcion_Ripley}$$
+      <a id="Fig:Correcion_Ripley"></a>
      </figure>
 </p>
 <p>
@@ -792,10 +786,10 @@ I_h(d_{ij} = \left \{
      Frente a este enfoque, existe también la posibilidad de realizar un número $n$ (preferiblemente grande) de simulaciones de un proceso y calcular la media y desviación típica de los valores de la función K obtenidos en ellas. Con ellos puede posteriormente calcularse la probabilidad de que una distribución observada de puntos represente un resultado generado por dicho proceso.
     </p>
 <p>
-     Al igual que los métodos restantes, el empleo de funciones K se realiza con carácter global, asumiendo la estacionaridad de la función $K(h)$. No obstante, puede adaptarse a un uso local, considerando en lugar de una serie de puntos aleatorios, un punto concreto $i$. La expresión \ref{Eq:Ripley_estimador} puede particularizarse para dar un estimador de esta función K local, según
+     Al igual que los métodos restantes, el empleo de funciones K se realiza con carácter global, asumiendo la estacionaridad de la función $K(h)$. No obstante, puede adaptarse a un uso local, considerando en lugar de una serie de puntos aleatorios, un punto concreto $i$. La expresión <a href="#Eq:Ripley_estimador">(31)</a> puede particularizarse para dar un estimador de esta función K local, según
     </p>
 <p>
-     \begin{equation}
+     <a id="Eq:Ripley_estimador_local"></a>\begin{equation}
 \label{Eq:Ripley_estimador_local}
 \hat{K}(h) = \frac{1}{\lambda^2 A}\sum_{j=1, j\neq i}^N \frac{I_h(d_{ij})}{w_{ij}}
 \end{equation}
@@ -812,9 +806,7 @@ I_h(d_{ij} = \left \{
     </p>
 <p>
      El desarrollo realizado entonces se centraba en tratar las implicaciones que la existencia de autocorrelación espacial tiene para el análisis estadístico de datos espaciales. En este apartado veremos índices que permiten evaluar el grado de autocorrelación espacial existente, así como elementos mediante los cuales dicha autocorrelación podrá utilizarse posteriormente como parte integrante de otras formulaciones, en particular las relacionadas con interpolación (Capítulo
-     <a href="Creacion_capas_raster.html#Creacion_capas_raster">
-      Creacion_capas_raster
-     </a>
+     <a href="Creacion_capas_raster.html#Creacion_capas_raster">14</a>
      ).
     </p>
 <h3 id="La matriz de ponderación espacial">
@@ -841,7 +833,7 @@ I_h(d_{ij} = \left \{
      ].
     </p>
 <p>
-     En la función K de Ripley ya vimos en la ecuación \ref{Eq:Ripley} cómo el uso del indicador $I$ definía ese concepto de vecindad «efectiva», ya que tomaba valor cero para los puntos a una distancia mayor que $h$, haciendo que dichos puntos no tuvieran efecto sobre el resultado final de la función. De forma similar, puede extenderse el concepto de este indicador para construir la denominada
+     En la función K de Ripley ya vimos en la ecuación <a href="#Eq:Ripley">(29)</a> cómo el uso del indicador $I$ definía ese concepto de vecindad «efectiva», ya que tomaba valor cero para los puntos a una distancia mayor que $h$, haciendo que dichos puntos no tuvieran efecto sobre el resultado final de la función. De forma similar, puede extenderse el concepto de este indicador para construir la denominada
      <i>
       matriz de ponderación espacial
      </i>
@@ -988,7 +980,7 @@ E(I) = \frac{-1}{N-1}
      La semivarianza es una medida de la autocorrelación espacial de una variable $x$ entre dos puntos $i,j$, y viene expresada por
     </p>
 <p>
-     \begin{equation}
+     <a id="Eq:Semivarianza"></a>\begin{equation}
 \label{Eq:Semivarianza}
  \gamma(x_i,x_j) = \frac12(z_i-z_j)^2
 \end{equation}
@@ -1001,15 +993,15 @@ E(I) = \frac{-1}{N-1}
      .
     </p>
 <p>
-     Puesto que puede calcularse la distancia entre dichos puntos, pueden representarse los valores de $\gamma$ frente a las distancias $h$. Se obtiene una nube de puntos (nube del variograma) como la mostrada en la figura \ref{Fig:Nube_variograma}.
+     Puesto que puede calcularse la distancia entre dichos puntos, pueden representarse los valores de $\gamma$ frente a las distancias $h$. Se obtiene una nube de puntos (nube del variograma) como la mostrada en la figura <a href="#Fig:Nube_variograma">13.8</a>.
     </p>
 <p>
 <figure>
 <img alt="Nube_variograma" src="../img/Nube_variograma.png" width="75.0%"/>
-<figcaption>
+<figcaption>Figura 13.8: 
        Representación de valores de semivarianza frente a distancia, formando la nube del variograma.
       </figcaption>
-      $$\label{Fig:Nube_variograma}$$
+      <a id="Fig:Nube_variograma"></a>
      </figure>
 </p>
 <p>
@@ -1034,15 +1026,15 @@ E(I) = \frac{-1}{N-1}
      .
     </p>
 <p>
-     La nube de puntos de la figura \ref{Fig:Nube_variograma} se resume en el variograma de la figura \ref{Fig:Variograma}.
+     La nube de puntos de la figura <a href="#Fig:Nube_variograma">13.8</a> se resume en el variograma de la figura <a href="#Fig:Variograma">13.9</a>.
     </p>
 <p>
 <figure>
 <img alt="Variograma" src="../img/Variograma.png" width="75.0%"/>
-<figcaption>
+<figcaption>Figura 13.9: 
        Resumen de la nube del variograma en un variograma experimental.
       </figcaption>
-      $$\label{Fig:Variograma}$$
+      <a id="Fig:Variograma"></a>
      </figure>
 </p>
 <p>
@@ -1105,7 +1097,7 @@ E(I) = \frac{-1}{N-1}
      <i>
       variograma teórico
      </i>
-     . En la figura \ref{Fig:Variograma} puede verse junto a los puntos del variograma experimental una curva ajustada a estos que define el variograma teórico. Sobre este último se pueden conocer las semivarianzas para cualquier distancia $h$, no solo para las definidas por los intervalos como en el caso del variograma experimental.
+     . En la figura <a href="#Fig:Variograma">13.9</a> puede verse junto a los puntos del variograma experimental una curva ajustada a estos que define el variograma teórico. Sobre este último se pueden conocer las semivarianzas para cualquier distancia $h$, no solo para las definidas por los intervalos como en el caso del variograma experimental.
     </p>
 <p>
      Existen muchas alternativas para elegir una función para el variograma teórico. Una función apta para este propósito debe cumplir los siguientes requisitos:
@@ -1201,15 +1193,15 @@ E(I) = \frac{-1}{N-1}
      El empleo de uno u otro modelo dependerá del conocimiento que tengamos acerca del proceso modelizado.
     </p>
 <p>
-     La figura \ref{Fig:Variogramas} muestra las gráficas de los tipos de variogramas anteriores.
+     La figura <a href="#Fig:Variogramas">13.10</a> muestra las gráficas de los tipos de variogramas anteriores.
     </p>
 <p>
 <figure>
 <img alt="Variogramas" src="../img/Variogramas.png" width="70.0%"/>
-<figcaption>
+<figcaption>Figura 13.10: 
        Distintos modelos de variograma teórico con los mismos parámetros de forma.
       </figcaption>
-      $$\label{Fig:Variogramas}$$
+      <a id="Fig:Variogramas"></a>
      </figure>
 </p>
 <p>
@@ -1271,15 +1263,15 @@ S_{ij} =  (x_i - \overline{x}) (x_j - \overline{y})
      .
     </p>
 <p>
-     Existe una relación directa entre el variograma y el correlagrama, como puede verse en la figura \ref{Fig:Variograma_correlograma}.
+     Existe una relación directa entre el variograma y el correlagrama, como puede verse en la figura <a href="#Fig:Variograma_correlograma">13.11</a>.
     </p>
 <p>
 <figure>
 <img alt="Variograma_correlograma" src="../img/Variograma_correlograma.png" width="95.0%"/>
-<figcaption>
+<figcaption>Figura 13.11: 
        Relación entre correlograma (a) y variograma (b)
       </figcaption>
-      $$\label{Fig:Variograma_correlograma}$$
+      <a id="Fig:Variograma_correlograma"></a>
      </figure>
 </p>
 <p>

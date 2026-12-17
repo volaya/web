@@ -19,7 +19,7 @@
 <body lang="es">
 <div class="main">
 <div class="g960" id="chapter">
-<h1>Creación de capas vectoriales</h1>
+<h1 id="Creacion_capas_vectoriales">Creación de capas vectoriales</h1>
 
 <h2 id="Introducción">Introducción</h2>
 <p>
@@ -34,7 +34,7 @@
 <p>
                     Las ventajas del modelo ráster, que fueron comentadas con
                     detalle en el capítulo
-                    <a href="Tipos_datos.html#Tipos_datos"> Tipos_datos </a>
+                    <a href="Tipos_datos.html#Tipos_datos">5</a>
                     , lo convierten en la opción preferida a la hora del
                     análisis de variables continuas, pero esta no es, ni mucho
                     menos, la única tarea que podemos realizar en un SIG. Para
@@ -44,9 +44,7 @@
                 </p>
 <p>
                     Si en el capítulo
-                    <a href="Creacion_capas_raster.html#Creacion_capas_raster">
-                        Creacion_capas_raster
-                    </a>
+                    <a href="Creacion_capas_raster.html#Creacion_capas_raster">14</a>
                     estudiábamos como convertir los datos vectoriales en datos
                     ráster, debemos ver de igual forma cómo proceder en sentido
                     inverso cuando esto sea posible, y mostrar qué formas
@@ -82,7 +80,7 @@
                     proyecto SIG, un mismo dato puede emplearse de varias formas
                     distintas con objeto de satisfacer las distintas necesidades
                     que aparezcan. Como muestra la figura
-                    \ref{Fig:Conversiones}, para una capa de elevaciones, las
+                    <a href="#Fig:Conversiones">15.1</a>, para una capa de elevaciones, las
                     conversiones entre modelos de datos aparecen en diversos
                     puntos dentro de un ciclo de trabajo habitual. Una de ellas
                     es una conversión de vectorial a ráster tal y como las que
@@ -93,13 +91,13 @@
 <p>
 <figure>
 <img alt="Conversiones" src="../img/Conversiones.png" width="80.0%"/>
-<figcaption>
+<figcaption>Figura 15.1: 
                             Distintas conversiones de modelo de datos, a lo
                             largo de un proceso de trabajo con una capa de
                             elevaciones: a) mapa escaneado, b) curvas de nivel,
                             c) capa ráster, d) curvas de nivel.
                         </figcaption>
-                        $$\label{Fig:Conversiones}$$
+                        <a id="Fig:Conversiones"></a>
                     </figure>
 </p>
 <p>
@@ -112,9 +110,7 @@
                     análisis debemos vectorizar esas curvas de nivel,
                     convirtiéndolas en una capa vectorial de líneas. Este
                     proceso de vectorización ya se comentó en el capítulo
-                    <a href="Fuentes_datos.html#Fuentes_datos">
-                        Fuentes_datos
-                    </a>
+                    <a href="Fuentes_datos.html#Fuentes_datos">6</a>
                     , cuando vimos las fuentes de datos más habituales.
                 </p>
 <p>
@@ -131,9 +127,7 @@
                     A partir de esa capa de líneas, el siguiente paso es la
                     obtención de una capa ráster. Todo lo necesario para llevar
                     a cabo este proceso ya lo hemos visto en el capítulo
-                    <a href="Creacion_capas_raster.html#Creacion_capas_raster">
-                        Creacion_capas_raster
-                    </a>
+                    <a href="Creacion_capas_raster.html#Creacion_capas_raster">14</a>
                     .
                 </p>
 <p>
@@ -174,16 +168,16 @@
                     modelo de campos, sino un modelo de entidades discretas.
                     Cada una de estas entidades se constituyen mediante
                     conjuntos de celdas contiguas con el mismo valor. Esta idea
-                    se recoge en la figura \ref{Fig:Vectorizacion}
+                    se recoge en la figura <a href="#Fig:Vectorizacion">15.2</a>
                 </p>
 <p>
 <figure>
 <img alt="Vectorizacion" src="../img/Vectorizacion.png" width="70.0%"/>
-<figcaption>
+<figcaption>Figura 15.2: 
                             Vectorización de capas ráster discretas en capas de
                             polígonos (a) y de líneas (b). .
                         </figcaption>
-                        $$\label{Fig:Vectorizacion}$$.
+                        <a id="Fig:Vectorizacion"></a>.
                     </figure>
 </p>
 <p>
@@ -229,9 +223,7 @@
                     delimitación de cuencas vertientes, operaciones ambas que se
                     realizan a partir de un Modelo Digital de Elevaciones, como
                     vimos en el capítulo
-                    <a href="Geomorfometria.html#Geomorfometria">
-                        Geomorfometria
-                    </a>
+                    <a href="Geomorfometria.html#Geomorfometria">18</a>
                     .
                 </p>
 <p>
@@ -247,7 +239,7 @@
                     vectorizar, y requiere procesos previos de tratamiento para
                     que ese mapa escaneado se encuentre en las mejores
                     condiciones antes de proceder a la vectorización. La figura
-                    \ref{Fig:Condiciones_vectorizacion} muestra una imagen que
+                    <a href="#Fig:Condiciones_vectorizacion">15.3</a> muestra una imagen que
                     contiene líneas y polígonos, y junto a ellas las
                     representaciones de estas que resultan óptimas para proceder
                     a vectorizarlas como capas de líneas o capas de polígonos
@@ -256,14 +248,14 @@
 <p>
 <figure>
 <img alt="Condiciones_vectorizacion" src="../img/Condiciones_vectorizacion.png" width="88.0%"/>
-<figcaption>
+<figcaption>Figura 15.3: 
                             b)Imagen con polígonos y líneas para vectorizar. a)
                             y c) La misma imagen tras ser trasformada con objeto
                             de mejorar las condiciones para la vectorización
                             (como capas de líneas y polígonos respectivamente) y
                             aumentar la calidad de esta.
                         </figcaption>
-                        $$\label{Fig:Condiciones_vectorizacion}$$.
+                        <a id="Fig:Condiciones_vectorizacion"></a>.
                     </figure>
 </p>
 <p>
@@ -365,15 +357,13 @@
                     Debe pensarse que el mapa escaneado es habitualmente una
                     imagen en color, más compleja que las imágenes binarias
                     sobre las que se presentaron en el capítulo
-                    <a href="Imagenes.html#Procesado_imagenes">
-                        Procesado_imagenes
-                    </a>
+                    <a href="Imagenes.html#Procesado_imagenes">19</a>
                     las operaciones morfológicas. Por ello, resulta más difícil
                     ajustar estos procesos.
                 </p>
 <p>
                     El paso de una imagen original tal como el mapa escaneado de
-                    la figura \ref{Fig:Condiciones_vectorizacion} a uno más apto
+                    la figura <a href="#Fig:Condiciones_vectorizacion">15.3</a> a uno más apto
                     para la vectorización como el de la imagen $a)$ de dicha
                     figura es un proceso más complejo de lo que puede parecer,
                     ya que comporta las siguientes dificultades:
@@ -537,9 +527,7 @@
                     Algo más complejo que vectorizar curvas de nivel es hacerlo,
                     por ejemplo, con una red de drenaje (recordemos que en el
                     capítulo
-                    <a href="Geomorfometria.html#Geomorfometria">
-                        Geomorfometria
-                    </a>
+                    <a href="Geomorfometria.html#Geomorfometria">18</a>
                     vimos cómo extraer esta en formato ráster a partir de un
                     MDT). En este caso sí que existen intersecciones, pero,
                     puesto que los cauces solo tienen un único sentido, las
@@ -598,9 +586,7 @@
                     delinear la entidad vectorial, el primer paso es, por tanto,
                     su localización. Esta no es difícil si recordamos algunas de
                     las operaciones morfológicas que vimos en el capítulo
-                    <a href="Imagenes.html#Procesado_imagenes">
-                        Procesado_imagenes
-                    </a>
+                    <a href="Imagenes.html#Procesado_imagenes">19</a>
                     . Por supuesto, la aplicación de estas exige que se den, una
                     vez más, una buenas condiciones en la imagen, en particular
                     que la frontera del polígono a vectorizar esté claramente
@@ -615,14 +601,14 @@
 <p>
 <figure>
 <img alt="Erosion_para_vectorizacion" src="../img/Erosion_para_vectorizacion.png" width="98.0%"/>
-<figcaption>
+<figcaption>Figura 15.4: 
                             a) Imagen base con un polígono a vectorizar. Las
                             celdas que forman el contorno se muestran en gris.
                             b) La imagen anterior tras un proceso de dilatación.
                             c) Contorno del polígono obtenido a partir de la
                             diferencia entre las dos imágenes anteriores.
                         </figcaption>
-                        $$\label{Fig:Erosion_para_vectorizacion}$$.
+                        <a id="Fig:Erosion_para_vectorizacion"></a>.
                     </figure>
 </p>
 <p>
@@ -633,7 +619,7 @@
                     celdas que se sitúan en contacto con el fondo y están en el
                     borde del objeto. Estas son exactamente las que nos
                     interesan de cara a la vectorización. Como muestra la figura
-                    \ref{Fig:Erosion_para_vectorizacion}, la diferencia entre
+                    <a href="#Fig:Erosion_para_vectorizacion">15.4</a>, la diferencia entre
                     una imagen binaria y dicha imagen tras un proceso de erosión
                     es el contorno del objeto.
                 </p>
@@ -686,19 +672,19 @@
                     objeto vectorizado. Particularmente, son de interés las
                     coordenadas de aquellos vértices que se sitúan en el lado
                     exterior del contorno. Esto puede comprenderse mejor viendo
-                    la figura \ref{Fig:Vertices_vectorizacion}.
+                    la figura <a href="#Fig:Vertices_vectorizacion">15.5</a>.
                 </p>
 <p>
 <figure>
 <img alt="Vertices_vectorizacion" src="../img/Vertices_vectorizacion.png" width="85.0%"/>
-<figcaption>
+<figcaption>Figura 15.5: 
                             Mientras que en la vectorización de líneas (a) se
                             toman las coordenadas del centro de la celda, en el
                             caso de polígonos (b) se deben utilizar las de los
                             vértices para delinear completo el contorno del
                             objeto.
                         </figcaption>
-                        $$\label{Fig:Vertices_vectorizacion}$$.
+                        <a id="Fig:Vertices_vectorizacion"></a>.
                     </figure>
 </p>
 <p>
@@ -766,9 +752,7 @@
                     sabemos que podemos convertir esos puntos en una capa ráster
                     mediante métodos de interpolación (según lo visto en el
                     capítulo
-                    <a href="Creacion_capas_raster.html#Creacion_capas_raster">
-                        Creacion_capas_raster
-                    </a>
+                    <a href="Creacion_capas_raster.html#Creacion_capas_raster">14</a>
                     ), y después en base a este calcular las curvas de nivel. En
                     esta sección trataremos únicamente la delineación de curvas
                     de nivel a partir de capas ráster.
@@ -900,20 +884,20 @@
                     <i> dentro </i>
                     o
                     <i> fuera </i>
-                    de la curva de nivel. La figura \ref{Fig:Marching_squares}
+                    de la curva de nivel. La figura <a href="#Fig:Marching_squares">15.6</a>
                     muestra esas configuraciones.
                 </p>
 <p>
 <figure>
 <img alt="Marching_squares" src="../img/Marching_squares.png" width="55.0%"/>
-<figcaption>
+<figcaption>Figura 15.6: 
                             Posibles configuraciones de una celda según el
                             algoritmo
                             <i> Marching Squares </i>
                             . Los vértices en negro estan dentro de la curva de
                             nivel, mientras que los blancos se encuentran fuera.
                         </figcaption>
-                        $$\label{Fig:Marching_squares}$$.
+                        <a id="Fig:Marching_squares"></a>.
                     </figure>
 </p>
 <p>
@@ -936,7 +920,7 @@
 <p>
                     Además de este inconveniente, el método presenta algunas
                     ambigüedades, como puede verse en la figura
-                    \ref{Fig:Marching_squares} para los casos 6 y 11. En estos
+                    <a href="#Fig:Marching_squares">15.6</a> para los casos 6 y 11. En estos
                     supuestos no está clara cuál es la forma en que la curva de
                     nivel atraviesa la celda. En los métodos de seguimiento no
                     existe esta deficiencia, ya que se sabe desde qué celda
@@ -947,7 +931,7 @@
                     Ya conocemos los TIN como estructuras vectoriales utilizadas
                     para almacenar una variable continua tal como la elevación.
                     Como vimos en el capítulo
-                    <a href="Tipos_datos.html#Tipos_datos"> Tipos_datos </a>
+                    <a href="Tipos_datos.html#Tipos_datos">5</a>
                     , estos están formados por un conjunto de puntos que,
                     utilizados como vértices de triángulos, dan lugar a una red
                     de triángulos interconectados que cubren toda la superficie
@@ -990,7 +974,7 @@
 <p>
 <figure>
 <img alt="Significancia_TIN" src="../img/Significancia_TIN.png" width="75.0%"/>
-<figcaption>
+<figcaption>Figura 15.7: 
                             La significancia de una celda es la media de las
                             significancias según las cuatro direcciones
                             definidas. Para una dirección definida (en rojo), la
@@ -998,7 +982,7 @@
                             central y la recta que une las celdas de los
                             extremos
                         </figcaption>
-                        $$\label{Fig:Significancia_TIN}$$.
+                        <a id="Fig:Significancia_TIN"></a>.
                     </figure>
 </p>
 <p>
@@ -1022,7 +1006,7 @@
                     La significancia de una celda se obtiene mediante un
                     análisis local con una ventana $3\times 3$, estudiando las
                     cuatro posibles direcciones que pasan por la celda central
-                    (Figura \ref{Fig:Significancia_TIN}).
+                    (Figura <a href="#Fig:Significancia_TIN">15.7</a>).
                 </p>
 <p>
                     En cada dirección se traza una recta que pasa por dos puntos
@@ -1043,9 +1027,7 @@
                     ventana $2\times 2$ es muy similar a lo que vimos en el
                     análisis hidrológico para la localización de celdas
                     cóncavas, en el capítulo
-                    <a href="Geomorfometria.html#Geomorfometria">
-                        Geomorfometria
-                    </a>
+                    <a href="Geomorfometria.html#Geomorfometria">18</a>
                     .
                 </p>
 <p>
@@ -1138,7 +1120,7 @@
                     La triangulación de Delaunay es el dual de otra estructura
                     denominada
                     <i> Teselación de Voronoi </i>
-                    , como puede verse en la figura \ref{Fig:Delaunay_Voronoi}.
+                    , como puede verse en la figura <a href="#Fig:Delaunay_Voronoi">15.8</a>.
                     La teselación de Voronoi asocia a cada punto un polígono que
                     representa el lugar geométrico de las coordenadas que tienen
                     a dicho punto como punto más cercano de todos los del
@@ -1149,12 +1131,12 @@
 <p>
 <figure>
 <img alt="Delaunay_voronoi" src="../img/Delaunay_voronoi.png" width="50.0%"/>
-<figcaption>
+<figcaption>Figura 15.8: 
                             Teselación de Voronoi (en trazo discontinuo) y
                             Triangulación de Delaunay (en trazo continuo) a
                             partir de un conjunto de puntos (en azul)
                         </figcaption>
-                        $$\label{Fig:Delaunay_Voronoi}$$.
+                        <a id="Fig:Delaunay_Voronoi"></a>.
                     </figure>
 </p>
 <p>
@@ -1209,7 +1191,7 @@
                 </p>
 <p>
                     Como se muestra en la figura
-                    \ref{Fig:Simplificacion_triangulacion}, pueden eliminarse
+                    <a href="#Fig:Simplificacion_triangulacion">15.9</a>, pueden eliminarse
                     puntos de una triangulación y rehacer esta con los puntos
                     restantes. Este es el fundamento del proceso de
                     simplificación, eliminando progresivamente vértices y, cada
@@ -1219,11 +1201,11 @@
 <p>
 <figure>
 <img alt="Simplificacion_triangulacion" src="../img/Simplificacion_triangulacion.png" width="60%"/>
-<figcaption>
+<figcaption>Figura 15.9: 
                             Esquema de la eliminación de un vértice (en rojo) en
                             una triangulación
                         </figcaption>
-                        $$\label{Fig:Simplificacion_triangulacion}$$.
+                        <a id="Fig:Simplificacion_triangulacion"></a>.
                     </figure>
 </p>
 <p>
@@ -1235,7 +1217,7 @@
                     comienza con otro calculado según algún otro algoritmo, este
                     puede irse simplificando hasta alcanzar un nuevo nivel de
                     precisión fijado de antemano. La figura
-                    \ref{Fig:TIN_Simplificado} muestra un TIN y dos versiones
+                    <a href="#Fig:TIN_Simplificado">15.10</a> muestra un TIN y dos versiones
                     simplificadas del mismo, de distinto grado de
                     simplificación. Nótese cómo en la imagen, si se eliminan
                     puntos del exterior, varía el contorno de la triangulación.
@@ -1243,11 +1225,11 @@
 <p>
 <figure>
 <img alt="TIN_Simplificado" src="../img/TIN_Simplificado.png" width="100%"/>
-<figcaption>
+<figcaption>Figura 15.10: 
                             TIN original (a) y dos simplificaciones (b, c) en
                             base al anterior.
                         </figcaption>
-                        $$\label{Fig:TIN_Simplificado}$$.
+                        <a id="Fig:TIN_Simplificado"></a>.
                     </figure>
 </p>
 <p>
